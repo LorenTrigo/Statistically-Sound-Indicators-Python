@@ -1,4 +1,0 @@
-[console_scripts]
-pymult = pymult.cli:main
-pypaired = pypaired.cli:main
-pysingle = pysingle.cli:main

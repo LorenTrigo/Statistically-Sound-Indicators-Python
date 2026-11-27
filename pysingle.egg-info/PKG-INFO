@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: pysingle
-Version: 1.0.0
-Summary: Python ports of Timothy Masters' SINGLE (one market), PAIRED (two markets) and MULT (many markets) indicator programs
-Requires-Python: >=3.10
-Requires-Dist: numpy>=1.24
-Requires-Dist: numba>=0.58
-Requires-Dist: pandas>=2.0
