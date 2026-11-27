@@ -1,0 +1,203 @@
+How to run ROC in python:
+
+ROC measures how well one indicator predicts the next day's return. For an indicator (the "signal") and a market it
+writes ROC.LOG with:
+  - a table of profit factors above and below a range of thresholds,
+  - the best long and short thresholds and their profit factors,
+  - p-values from a Monte Carlo permutation test (1000 shuffles): the chance of doing that well by luck.
+
+Inputs:
+  - a market file: Masters' YYYYMMDD Open High Low Close text format, or a CSV such as DATA_SINGLE\OEX_FutRet.csv
+  - a signal file: one "YYYYMMDD value" per line, e.g.
+        19910204 28.79728
+        19910205 31.42717
+    OUTVARS.TXT cannot be used directly: it has a header line and many columns. Make a signal file from one of its
+    columns as shown in section 2, or pass the column itself in Python (section 3).
+
+====
+
+1. Running it from a terminal, from the TimothyMasters folder (the file paths are relative to it):
+
+  from anaconda prompt:
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python -m pyroc DATA_SINGLE\OEX_FutRet.csv tests_roc\data\SIG_CMMA.TXT -o ROC.LOG
+
+  tests_roc\data\SIG_CMMA.TXT is a ready-made signal file, so this command works as it is. The results are in
+  ROC.LOG; the console only shows progress.
+
+  Where SIG_CMMA.TXT comes from: it is one indicator computed by the SINGLE program. Line 16 of
+  DATA_SINGLE\SINGLE_DEMO.TXT is
+
+      CMMA_10_252: CLOSE MINUS MOVING AVERAGE 10 252
+
+  and running SINGLE (python -m pysingle, see SingleInstructions.txt) with that script on DATA_SINGLE\OEX_FutRet.csv
+  writes OUTVARS.TXT with 38 indicator columns, CMMA_10_252 among them. SIG_CMMA.TXT is just the Date column and the
+  CMMA_10_252 column of that OUTVARS.TXT, one "date value" pair per line (7288 lines, 19910204 to 20200108). It is
+  identical to the date and CMMA_10_252 columns of the OUTVARS.TXT in the TimothyMasters folder, and section 2 shows
+  how to make such a file for any column.
+
+  CMMA_10_252 measures how far today's close is above or below its recent average: the log of today's close minus the
+  mean log close of the previous 10 days, divided by the 252-day average true range (of log prices) times
+  sqrt(10 + 1), then squeezed into -50 to 50 with the normal distribution. Positive means the close is above its
+  10-day average.
+
+====
+
+2. Making a signal file from an indicator computed by pysingle (or pymult, pypaired):
+
+  import os, sys
+  from pathlib import Path
+
+  ROOT = Path(r"C:\Users\Vincenzo\Downloads\TimothyMasters")
+  sys.path.insert(0, str(ROOT))   # so "import pysingle" and "import pyroc" work from any folder
+  os.chdir(ROOT)                  # the DATA_SINGLE paths below are relative to this folder
+
+  import pysingle, pyroc
+  res = pysingle.compute("DATA_SINGLE/OEX_FutRet.csv", Path("DATA_SINGLE/SINGLE_DEMO.TXT"))
+  pyroc.write_signal("DATA_SINGLE/SIG_RSI_20.TXT", res.outvars["RSI_20"])
+
+  Then, in the terminal:
+  python -m pyroc DATA_SINGLE\OEX_FutRet.csv DATA_SINGLE\SIG_RSI_20.TXT -o ROC.LOG
+
+====
+
+3. Using it in a notebook or script (same setup lines as in section 2):
+
+  You don't need a signal file: pass a column of res.outvars directly.
+
+  r = pyroc.analyze("DATA_SINGLE/OEX_FutRet.csv", res.outvars["CMMA_10_252"])
+  r.table          # the profit-factor table, one row per threshold bin
+  r.pf_all         # profit factor of being long on every day
+  r.high_thresh, r.pf_high     # best long threshold and its profit factor
+  r.low_thresh, r.pf_low       # best short threshold and its profit factor
+  r.pval_long, r.pval_short, r.pval_best
+  r.n_cases        # number of signal/return pairs
+  print(r.log_text)            # exactly what ROC.LOG contains
+  r.write_log("ROC.LOG")
+
+  A signal file works too: pyroc.analyze("DATA_SINGLE/OEX_FutRet.csv", "DATA_SINGLE/SIG_RSI_20.TXT")
+
+  To test every indicator of a script:
+  for name in res.outvars.columns:
+      r = pyroc.analyze("DATA_SINGLE/OEX_FutRet.csv", res.outvars[name], nreps=200)
+      print(f"{name:15s} long p={r.pval_long:.3f}  short p={r.pval_short:.3f}")
+
+====
+
+4. Reading the results
+
+  - The thresholds are for the NEGATED signal, as in Masters' C++ (it flips the sign before searching). A long
+    threshold of 38.8369 means "go long when the indicator is at or below -38.8369". Pass flip_sign=False to
+    analyze() to search the indicator's own sign.
+  - The target is the next day's log return, log(close[t+1] / close[t]). Signals on dates the market doesn't have
+    are skipped, and so is the market's last day, which has no next day.
+  - A profit factor shown as "infinite" (or "Inf" in the table) means there were no losing days on that side.
+
+  Options of analyze(), with the C++ values as defaults:
+    nreps=1000            number of permutation replications
+    min_kept=None         fewest cases on each side of a threshold (None: n_cases // 100)
+    flip_sign=True        search thresholds on the negated signal
+    bins=None             table bins (None: the 13 standard ones; pyroc.FINE_BINS has 27)
+    seed=1                random seed of the permutation test
+
+  Errors raise exceptions instead of printing and exiting: pyroc.SignalError for a bad signal file, and
+  pyroc.MarketDataError for a bad market file or when no signal dates match the market.
+
+====
+
+5. Testing every signal in OUTVARS.TXT at once (the ROC_RESULTS run):
+
+  ROC_RESULTS\run_roc_on_outvars.py runs ROC on every column of OUTVARS.TXT (in the TimothyMasters folder) against
+  DATA_SINGLE\OEX_FutRet.csv, with the C++ settings (1000 permutations). From the anaconda prompt:
+
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python ROC_RESULTS\run_roc_on_outvars.py
+
+  It prints the three p-values of each signal and writes, in ROC_RESULTS:
+    ROC_<signal>.LOG    one per signal, exactly what ROC.EXE writes for it
+    SUMMARY.csv         one row per signal, sorted by the best-side p-value (p_best): n_cases, pf_all,
+                        long_thresh, pf_long, short_thresh, pf_short, p_long, p_short, p_best
+
+  It takes about 30 s for the 38 signals of SINGLE_DEMO.TXT. Rerun it after making a new OUTVARS.TXT. OUTVARS.TXT
+  must come from the same market: to use another market or OUTVARS file, change MARKET and OUTVARS at the top of the
+  script. Old ROC_<signal>.LOG files of signals no longer in OUTVARS.TXT are not deleted.
+
+  As in section 4, long_thresh and short_thresh in SUMMARY.csv are for the negated signal: long_thresh = -12.0839
+  for SR_14_14_10 means "go long when SR_14_14_10 <= 12.0839".
+
+  Some signals will look good by luck when many are tested: at p <= 0.01 about 1 in 100 signals gets there by
+  chance alone, and related signals (e.g. MACD and PPO) tend to pass or fail together.
+
+
+====
+
+6. What each number in ROC.LOG means
+
+  ROC computes no indicators of its own: it measures one indicator (the signal), such as those explained in
+  SingleInstructions.txt, MultiInstructions.txt and PairedInstructions.txt. The explanations come from Masters'
+  code (C_PROGRAMS\ROC\ROC.CPP). The example is the ROC.LOG of section 1 (CMMA_10_252 on the OEX, 1991 to 2020).
+
+  Terms used below:
+    - Return: the next day's log return, log(close[t+1] / close[t]), paired with the signal of day t.
+    - Profit factor (PF): the sum of the winning returns divided by the sum of the losing returns (as positive
+      numbers). Above 1 means the trades made money. A long trade wins when the return is positive; a short trade
+      wins when it is negative. A day with a zero return counts on the losing side, adding nothing to the loss.
+
+  The first three lines
+
+    Market price history read; 7559 cases from 19900109 to 20200108
+    Signal file read; 7288 cases from 19910204 to 20200108
+    7287 signal/return pairs found
+      The number of bars and signals read, and how many signal dates matched a market date that has a next day
+      (the market's last day never does). Everything below uses these 7287 pairs.
+
+  The table: "Profit factor above and below various thresholds"
+
+    Threshold  Frac Gtr/Eq  Long PF    Short PF      Frac Less  Short PF     Long PF
+       3.630      0.500      1.0115      0.9886        0.500      0.8815      1.1344
+
+    One row per fractile of the signal: 0.01, 0.05, 0.1, 0.2, ... 0.9, 0.95, 0.99, from top to bottom. The
+    signal is sorted, and the row's threshold is the signal value at that fractile (moved down to the first of
+    any tied values). Here the thresholds are in the indicator's own units and sign: nothing is flipped.
+    Threshold     the signal value that splits the days. 3.630 is the median CMMA_10_252.
+    Frac Gtr/Eq   the fraction of days with signal >= threshold (here half of them).
+    Long PF       PF of going long on those days (signal >= threshold): 1.0115.
+    Short PF      PF of going short on those same days: 0.9886. It is 1 / Long PF.
+    Frac Less     the fraction of days with signal < threshold.
+    Short PF      PF of going short on the days with signal < threshold: 0.8815.
+    Long PF       PF of going long on those days: 1.1344. It is 1 / that Short PF.
+    So this row says that after a below-median CMMA the OEX did better (long PF 1.13) than after an above-median
+    one (1.01). Read down the columns to see where the edge is: here long trades after very low values (the
+    0.01 row: long PF 1.80 on the lowest 1% of days).
+    A row is left out when its threshold falls on the first value; the C++ also skips one more row by mistake
+    (a test against the number of bins instead of the number of days), which only shows with tiny files.
+
+  Grand profit factor = 1.083
+    PF of being long on every one of the 7287 days: the baseline. A useful rule must beat it on the long side.
+
+  Upper (long) threshold = 38.8369  profit factor = 1.846
+    The best long rule: of all possible thresholds, the one whose long trades have the highest PF, keeping at
+    least 1% of the days (72 here). The search is on the NEGATED signal (as in the C++), so this means "go long
+    when CMMA_10_252 <= -38.8369": 76 days, PF 1.846.
+
+  Lower (short) threshold = -31.0030  profit factor = 1.458
+    The best short rule, found the same way on the other side: "go short when CMMA_10_252 > 31.0030" (again
+    with the sign undone): 117 days, PF 1.458 for the short trades.
+
+    These two thresholds are chosen on the same data they are scored on, so their profit factors are optimistic.
+    The p-values below allow for that.
+
+  P-values:  Long=0.130  Short=0.185  Best=0.179
+    The Monte Carlo permutation test. The returns are shuffled 999 times, which breaks any link between signal
+    and return, and the threshold search above is rerun on each shuffle. Each p-value is the fraction of the
+    1000 runs (the real one included) that did at least as well as the real data:
+      Long    the best long PF was at least the real 1.846
+      Short   the best short PF was at least the real 1.458
+      Best    the better of the two was at least the better of the real two; use this one when you did not
+              decide in advance which side to trade.
+    Small is good: 0.130 means that 13% of meaningless (shuffled) signals did as well, so CMMA_10_252's best long
+    rule could easily be luck. The smallest possible value is 0.001 (1 in 1000). As a rough guide, 0.05 or
+    less is weak evidence and 0.01 or less is stronger evidence, before allowing for the number of signals tried
+    (see section 5).

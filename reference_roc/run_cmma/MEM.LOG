@@ -1,0 +1,62 @@
+ROC memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_roc\run_cmma\MEM.LOG  11/26/26  14:42:00
+Alloc=1211172704:701  8192 bytes  1 allocs  total memory=0 MB
+Alloc=1211180944:701  8192 bytes  2 allocs  total memory=0 MB
+Alloc=1211189184:701  16384 bytes  3 allocs  total memory=0 MB
+Alloc=1211205616:701  16384 bytes  4 allocs  total memory=0 MB
+Alloc=1211222048:701  16384 bytes  5 allocs  total memory=0 MB
+Alloc=1211238480:701  16384 bytes  6 allocs  total memory=0 MB
+Alloc=1211254912:701  16384 bytes  7 allocs  total memory=0 MB
+Alloc=1211271344:701  16384 bytes  8 allocs  total memory=0 MB
+Alloc=1211287776:701  16384 bytes  9 allocs  total memory=0 MB
+Alloc=1211304208:701  16384 bytes  10 allocs  total memory=0 MB
+Alloc=1211320640:701  16384 bytes  11 allocs  total memory=0 MB
+Alloc=1211337072:701  16384 bytes  12 allocs  total memory=0 MB
+Realloc=1211172704:701 (1211353504:701)  16384 bytes  total=0 MB
+Realloc=1211189184:701 (1211369936:701)  32768 bytes  total=0 MB
+Realloc=1211205616:701 (1211402752:701)  32768 bytes  total=0 MB
+Realloc=1211222048:701 (1211189184:701)  32768 bytes  total=0 MB
+Realloc=1211238480:701 (1211435568:701)  32768 bytes  total=0 MB
+Realloc=1211353504:701 (1211222000:701)  24576 bytes  total=0 MB
+Realloc=1211369936:701 (1211468384:701)  49152 bytes  total=0 MB
+Realloc=1211402752:701 (1211353504:701)  49152 bytes  total=0 MB
+Realloc=1211189184:701 (1211517584:701)  49152 bytes  total=0 MB
+Realloc=1211435568:701 (1211566784:701)  49152 bytes  total=0 MB
+Realloc=1211222000:701 (1211222000:701)  32768 bytes  total=0 MB
+Realloc=1211468384:701 (1211402704:701)  65536 bytes  total=0 MB
+Realloc=1211353504:701 (1211615984:701)  65536 bytes  total=0 MB
+Realloc=1211517584:701 (1211681568:701)  65536 bytes  total=0 MB
+Realloc=1211566784:701 (1211468288:701)  65536 bytes  total=0 MB
+Realloc=1211180944:701 (1211180944:701)  16384 bytes  total=0 MB
+Realloc=1211254912:701 (1211353504:701)  32768 bytes  total=0 MB
+Realloc=1211271344:701 (1211533872:701)  32768 bytes  total=0 MB
+Realloc=1211287776:701 (1211254816:701)  32768 bytes  total=0 MB
+Realloc=1211304208:701 (1211566688:701)  32768 bytes  total=0 MB
+Realloc=1211320640:701 (1211287632:701)  32768 bytes  total=0 MB
+Realloc=1211337072:701 (1211747152:701)  32768 bytes  total=0 MB
+Realloc=1211180944:701 (1211180944:701)  24576 bytes  total=0 MB
+Realloc=1211353504:701 (1211353504:701)  49152 bytes  total=0 MB
+Realloc=1211533872:701 (1211779968:701)  49152 bytes  total=0 MB
+Realloc=1211254816:701 (1211829168:701)  49152 bytes  total=0 MB
+Realloc=1211566688:701 (1211566688:701)  49152 bytes  total=0 MB
+Realloc=1211287632:701 (1211287632:701)  49152 bytes  total=0 MB
+Realloc=1211747152:701 (1211878368:701)  49152 bytes  total=0 MB
+Realloc=1211180944:701 (1211180944:701)  32768 bytes  total=0 MB
+Realloc=1211353504:701 (1211927568:701)  65536 bytes  total=0 MB
+Realloc=1211779968:701 (1211336832:701)  65536 bytes  total=0 MB
+Realloc=1211829168:701 (1211747152:701)  65536 bytes  total=0 MB
+Realloc=1211566688:701 (1211812736:701)  65536 bytes  total=0 MB
+Realloc=1211287632:701 (1211533872:701)  65536 bytes  total=0 MB
+Realloc=1211878368:701 (1211254816:701)  65536 bytes  total=0 MB
+Free=1211222000:701  11 allocs  total memory=0 MB
+Free=1211180944:701  10 allocs  total memory=0 MB
+Free=1211402704:701  9 allocs  total memory=0 MB
+Free=1211615984:701  8 allocs  total memory=0 MB
+Free=1211681568:701  7 allocs  total memory=0 MB
+Free=1211468288:701  6 allocs  total memory=0 MB
+Free=1211927568:701  5 allocs  total memory=0 MB
+Free=1211336832:701  4 allocs  total memory=0 MB
+Free=1211747152:701  3 allocs  total memory=0 MB
+Free=1211812736:701  2 allocs  total memory=0 MB
+Free=1211533872:701  1 allocs  total memory=0 MB
+Free=1211254816:701  0 allocs  total memory=0 MB
+Max memory use=0 MB  Dangling allocs=0

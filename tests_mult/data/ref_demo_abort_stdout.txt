@@ -1,0 +1,224 @@
+
+Reading market file .\DATA_MULTI\AAPL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MSFT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMZN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NVDA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GOOGL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TSLA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GOOG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\XOM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UNH.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\JPM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\JNJ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\META.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\V.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\HD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CVX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MRK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ABBV.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LLY.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PEP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BAC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PFE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AVGO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\KO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\COST.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TMO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\WMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CSCO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MCD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DIS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\WFC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ABT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LIN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ACN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DHR.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\VZ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CRM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CMCSA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TXN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BMY.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADBE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NKE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\RTX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NEE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NFLX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\QCOM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\T.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ORCL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UPS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\COP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\HON.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LOW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMGN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SCHW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CAT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UNP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\INTU.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\IBM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SBUX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SPGI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ELV.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CVS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PLD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MDT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AXP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\INTC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BLK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GILD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\C.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMAT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BKNG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TJX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MDLZ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SYK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CB.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TMUS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NOW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PYPL.txt
+Market price history read; 1954 cases from 20150706 to 20230406
+Reading market file .\DATA_MULTI\PGR.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ISRG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\REGN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MMC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ZTS.txt
+Market price history read; 2563 cases from 20130201 to 20230406
+Reading market file .\DATA_MULTI\TGT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SLB.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DUK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+
+Merged database has 1954 records from date 20150706 to 20230406
+
+VarNum      Variable  N cases    First date   Last date          Mean       Minimum       Maximum    IQ Range     Rng/IQR  Rel Entropy
+   1     TRND_RNK_20    1702      20160705     20230406         7.002       -50.000        50.000     55.556       1.800     0.983
+   2     CMMA_RNK_20    1702      20160705     20230406         6.948       -50.000        50.000     55.556       1.800     0.980
+   3     TRND_MED_20    1702      20160705     20230406         1.076       -45.248        27.570      3.726      19.542     0.470
+   4     CMMA_MED_20    1702      20160705     20230406         2.344       -49.076        33.647     10.339       8.001     0.649
+   5     TRND_RNG_20    1702      20160705     20230406        58.401        27.553        91.273     18.581       3.429     0.907
+   6     CMMA_RNG_20    1702      20160705     20230406        62.738        29.864        96.374     19.084       3.485     0.894
+   7     TRND_IQR_20    1702      20160705     20230406        11.828         1.523        31.500      6.827       4.391     0.835
+   8     CMMA_IQR_20    1702      20160705     20230406        16.148         4.837        40.466      5.575       6.391     0.688
+   9     TRND_CLP_20    1702      20160705     20230406         0.381       -39.442        24.294      1.077      59.196     0.338
+  10     CMMA_CLP_20    1702      20160705     20230406         1.272       -47.694        31.066      5.240      15.032     0.505
+  11     MAHAL_272_5    1682      20160802     20230406         2.744         0.000        11.513      3.768       3.056     0.796
+  12     ABS_RAT_252    1703      20160701     20230406        79.698        71.953        88.425      4.739       3.476     0.929
+  13    ABS_SHFT_252    1452      20170630     20230406         0.086        -2.820         3.721      3.101       2.109     0.934
+  14       COHER_252    1703      20160701     20230406        46.515        20.670        72.609     13.709       3.789     0.850
+
+DELTA COHERENCE requires lookback at least the number of markets
+      and preferably a lot more.  Aborting.  Press any key...
+
+Press any key...

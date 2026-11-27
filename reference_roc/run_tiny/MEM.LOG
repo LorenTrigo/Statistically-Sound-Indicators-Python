@@ -1,0 +1,41 @@
+ROC memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_roc\run_tiny\MEM.LOG  11/26/26  14:42:04
+Alloc=1612777312:366  8192 bytes  1 allocs  total memory=0 MB
+Alloc=1612785552:366  8192 bytes  2 allocs  total memory=0 MB
+Alloc=1612793792:366  16384 bytes  3 allocs  total memory=0 MB
+Alloc=1612810224:366  16384 bytes  4 allocs  total memory=0 MB
+Alloc=1612826656:366  16384 bytes  5 allocs  total memory=0 MB
+Alloc=1612843088:366  16384 bytes  6 allocs  total memory=0 MB
+Alloc=1612859520:366  16384 bytes  7 allocs  total memory=0 MB
+Alloc=1612875952:366  16384 bytes  8 allocs  total memory=0 MB
+Alloc=1612892384:366  16384 bytes  9 allocs  total memory=0 MB
+Alloc=1612908816:366  16384 bytes  10 allocs  total memory=0 MB
+Alloc=1612925248:366  16384 bytes  11 allocs  total memory=0 MB
+Alloc=1612941680:366  16384 bytes  12 allocs  total memory=0 MB
+Realloc=1612777312:366 (1612958112:366)  16384 bytes  total=0 MB
+Realloc=1612793792:366 (1612974544:366)  32768 bytes  total=0 MB
+Realloc=1612810224:366 (1613007360:366)  32768 bytes  total=0 MB
+Realloc=1612826656:366 (1612793792:366)  32768 bytes  total=0 MB
+Realloc=1612843088:366 (1613040176:366)  32768 bytes  total=0 MB
+Realloc=1612958112:366 (1612826608:366)  24576 bytes  total=0 MB
+Realloc=1612974544:366 (1613072992:366)  49152 bytes  total=0 MB
+Realloc=1613007360:366 (1612958112:366)  49152 bytes  total=0 MB
+Realloc=1612793792:366 (1613122192:366)  49152 bytes  total=0 MB
+Realloc=1613040176:366 (1613171392:366)  49152 bytes  total=0 MB
+Realloc=1612826608:366 (1612826608:366)  32768 bytes  total=0 MB
+Realloc=1613072992:366 (1613007312:366)  65536 bytes  total=0 MB
+Realloc=1612958112:366 (1613220592:366)  65536 bytes  total=0 MB
+Realloc=1613122192:366 (1613286176:366)  65536 bytes  total=0 MB
+Realloc=1613171392:366 (1613072896:366)  65536 bytes  total=0 MB
+Free=1612826608:366  11 allocs  total memory=0 MB
+Free=1612785552:366  10 allocs  total memory=0 MB
+Free=1613007312:366  9 allocs  total memory=0 MB
+Free=1613220592:366  8 allocs  total memory=0 MB
+Free=1613286176:366  7 allocs  total memory=0 MB
+Free=1613072896:366  6 allocs  total memory=0 MB
+Free=1612859520:366  5 allocs  total memory=0 MB
+Free=1612875952:366  4 allocs  total memory=0 MB
+Free=1612892384:366  3 allocs  total memory=0 MB
+Free=1612908816:366  2 allocs  total memory=0 MB
+Free=1612925248:366  1 allocs  total memory=0 MB
+Free=1612941680:366  0 allocs  total memory=0 MB
+Max memory use=0 MB  Dangling allocs=0

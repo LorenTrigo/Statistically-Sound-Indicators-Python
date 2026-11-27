@@ -1,0 +1,143 @@
+How to run the MISC routines in python:
+
+C_PROGRAMS\MISC has two routines of Masters' that are not programs on their own (they have no main): pymisc is their
+exact Python port.
+  - BREAK_MEAN.CPP, a stationarity test: has the mean of an indicator changed recently? It compares the most recent
+    cases with the older ones, for every boundary in a range, and gives the strongest break, where it is, and
+    p-values from a Monte Carlo permutation test.
+  - PART.CPP, a routine that splits values into bins of nearly equal size without ever putting tied values in two
+    different bins.
+
+Inputs: BREAK_MEAN tests every column of an indicator file such as the OUTVARS.TXT written by SINGLE, MULT or PAIRED
+(a header line, then one row per date in date order; the Date column is left out). PART takes any list of numbers.
+
+====
+
+1. Running the break-in-mean test from a terminal, from the TimothyMasters folder (the file paths are relative to it):
+
+  from anaconda prompt:
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python -m pymisc OUTVARS.TXT --min 20 --max 250 --lag 5 --reps 100 -o BREAK_MEAN.LOG
+
+  This tests the 38 indicators of the OUTVARS.TXT in the TimothyMasters folder (SINGLE_DEMO.TXT on the OEX, see
+  SingleInstructions.txt). It prints the report and also writes it to BREAK_MEAN.LOG. It takes about 3 minutes; to
+  try it quickly, test only some columns:
+
+  python -m pymisc OUTVARS.TXT --min 20 --max 250 --lag 5 --reps 100 --vars FTI_LP RSI_20 CMMA_10_252
+
+  Options:
+    --min, --max      the range of boundaries tried: the recent side of the break has from --min to --max of the
+                      most recent rows. Required.
+    --lag L           the serial-correlation version (see section 3): L is the largest lag at which neighbouring
+                      rows are still correlated (e.g. the indicator's lookback, or less).
+    --comparisons N   the multiple-comparisons version instead: allows for having run the test on N different
+                      end dates. Give either --lag or --comparisons.
+    --reps            replications of the permutation test, the original included (default 1: no p-values).
+                      100 gives p-values to 0.01; 1000 is better but takes 10 times as long.
+    --vars            only these columns.
+    -o                also write the report to this file.
+
+  A CSV with a header line works too (a Date column is left out). A missing or wrong option prints the usage;
+  other errors (no such file or column, a range too long for the data) print "ERROR: ..." and exit with status 1.
+
+====
+
+2. Using it in a notebook or script:
+
+  import os, sys
+  from pathlib import Path
+
+  ROOT = Path(r"C:\Users\Vincenzo\Downloads\TimothyMasters")
+  sys.path.insert(0, str(ROOT))   # so "import pymisc" and "import pysingle" work from any folder
+  os.chdir(ROOT)                  # the DATA_SINGLE paths below are relative to this folder
+
+  import pysingle, pymisc
+  res = pysingle.compute("DATA_SINGLE/OEX_FutRet.csv", Path("DATA_SINGLE/SINGLE_DEMO.TXT"))
+  ov = res.outvars[["FTI_LP", "RSI_20", "CMMA_10_252"]]
+
+  b = pymisc.break_mean(ov, 20, 250, 5, mult_vs_dep=False, mcpt_reps=100)
+  print(b.report)   # the same report as the --vars command of section 1
+  b.table           # the same results as a DataFrame, strongest break first
+
+  The arguments are (data, min_recent, max_recent, comparisons_or_lag); mult_vs_dep=True (the default) is the
+  multiple-comparisons version and mult_vs_dep=False the serial-correlation version. The data can be a DataFrame,
+  a 2-D array (cases x indicators) or one series. The results are also in b.names, b.crit, b.nrecent, b.p_solo
+  and b.p_unbiased.
+
+  The date of a break: Nrecent counts rows back from the end, so the first date on the recent side is
+
+  for name, n in zip(b.names, b.nrecent):
+      print(name, n, ov.index[-n].date())
+
+====
+
+3. Reading the results
+
+  The report of the first command of section 1 (all 38 indicators) ends with a table; three of its rows are:
+
+       Variable        Z(U)      Nrecent      Solo pval  Unbiased pval
+
+         FTI_LP      10.8985       247         0.0100       0.0100
+         RSI_20       4.0680        46         0.0100       0.0700
+    CMMA_10_252       2.4373        59         0.3300       1.0000
+
+  The explanations come from Masters' code (C_PROGRAMS\MISC\BREAK_MEAN.CPP, and U_test in
+  C_PROGRAMS\Single\STATS.CPP).
+
+  Z(U)           For each boundary, the most recent rows are compared with all the older ones by a Mann-Whitney U
+                 test, which compares ranks, so outliers do not dominate it. Its z is about 0 when the two parts
+                 have the same distribution. Z(U) is the largest |z| over all boundaries from --min to --max.
+  Nrecent        The boundary where Z(U) was found: the number of most recent rows on the recent side. A value at
+                 --max (like FTI_LP's 247 of 250) suggests the break may be further back: try a larger --max.
+  Solo pval      The permutation test: the order of the rows is shuffled, which destroys any break, and the whole
+                 search over boundaries is repeated. The p-value is the fraction of the runs (the original
+                 included) whose largest |z| was at least the real Z(U). It allows for having tried every boundary,
+                 which a plain z does not: the largest of many z values is large even with no break (CMMA_10_252's
+                 2.44 would look significant on its own, but its p-value is 0.33). 0.01 is the smallest value 100
+                 replications can give.
+  Unbiased pval  The same, but each run is scored by the largest Z(U) of all the indicators tested. Use it when you
+                 tested many indicators and want to know whether this one's break could be luck among them all.
+
+  Small p-values mean the recent mean really differs from the earlier one: the indicator is not stationary.
+  A model trained on the older data then sees inputs unlike the ones it learned from. Here FTI_LP's recent values
+  are far from its history, RSI_20's break could just be luck among 38 indicators (unbiased p 0.07), and
+  CMMA_10_252 shows no break.
+
+  The two versions differ in how they shuffle:
+    --lag L            Counting back from the most recent row, the rows are split into L+1 interleaved series (every
+                       (L+1)-th row, starting from the last row, then from the one before it, ...), each tested and
+                       shuffled on its own, and Z(U) is the largest over them all. Rows closer than L+1 apart are
+                       never in the same test, so the correlation between neighbouring rows (every indicator with a
+                       lookback has it) does not make breaks look stronger than they are. This is the version to
+                       use for indicators.
+    --comparisons N    The rows are shuffled together, and each permutation run is scored over N end dates, as if
+                       the test had been run on each of the last N dates and the best one kept. It ignores serial
+                       correlation, so with smooth indicators its p-values can be too small.
+
+====
+
+4. Partitioning values into bins (PART.CPP)
+
+  Same setup lines as in section 2, then:
+
+  x = res.outvars["RSI_20"].to_numpy()
+  npart, bounds, bins = pymisc.partition(x, 10)
+
+  npart     the number of bins found: 10 here, fewer when ties make 10 impossible (it is never more than asked)
+  bounds    the upper bound (inclusive) of each bin, from the lowest bin up
+  bins      the bin (0 to npart-1) of each value of x, in the order of x
+
+  The bins hold equal or nearly equal numbers of values, and equal values always share a bin; asking for at least
+  as many bins as there are distinct values gives one bin per distinct value. Values that differ by less than
+  1e-12 * (1 + |a| + |b|) count as equal. This is useful before counting values in bins (for example a table of
+  an indicator's deciles), where a tie split across two bins would put equal values in different bins.
+
+====
+
+5. Tests
+
+  python -m unittest -v tests_misc.test_pymisc
+
+  About 20 s. Every result is compared with Masters' C++: reference_misc\harness.cpp runs the unchanged MISC files
+  (built by reference_misc\build.bat), and its outputs are in tests_misc\data\ref_*.

@@ -1,0 +1,60 @@
+PAIRED memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_paired\run_mrna\MEM.LOG  11/26/26  13:40:23
+Alloc=4252043104:423  8192 bytes  1 allocs  total memory=0 MB
+Alloc=4252051344:423  16384 bytes  2 allocs  total memory=0 MB
+Alloc=4252067776:423  16384 bytes  3 allocs  total memory=0 MB
+Alloc=4252084208:423  16384 bytes  4 allocs  total memory=0 MB
+Alloc=4252100640:423  16384 bytes  5 allocs  total memory=0 MB
+Alloc=4252117072:423  16384 bytes  6 allocs  total memory=0 MB
+Alloc=4252133504:423  8192 bytes  7 allocs  total memory=0 MB
+Alloc=4252141744:423  16384 bytes  8 allocs  total memory=0 MB
+Alloc=4252158176:423  16384 bytes  9 allocs  total memory=0 MB
+Alloc=4252174608:423  16384 bytes  10 allocs  total memory=0 MB
+Alloc=4252191040:423  16384 bytes  11 allocs  total memory=0 MB
+Alloc=4252207472:423  16384 bytes  12 allocs  total memory=0 MB
+Realloc=4252133504:423 (4252223904:423)  16384 bytes  total=0 MB
+Realloc=4252141744:423 (4252240336:423)  32768 bytes  total=0 MB
+Realloc=4252158176:423 (4252273152:423)  32768 bytes  total=0 MB
+Realloc=4252174608:423 (4252133504:423)  32768 bytes  total=0 MB
+Realloc=4252191040:423 (4252305968:423)  32768 bytes  total=0 MB
+Realloc=4252207472:423 (4252166320:423)  32768 bytes  total=0 MB
+Alloc=4252199136:423  8720 bytes  13 allocs  total memory=0 MB
+Alloc=4252207904:423  8720 bytes  14 allocs  total memory=0 MB
+Alloc=4252338784:423  8720 bytes  15 allocs  total memory=0 MB
+Alloc=4252347552:423  8720 bytes  16 allocs  total memory=0 MB
+Alloc=4252356320:423  8720 bytes  17 allocs  total memory=0 MB
+Alloc=4252365088:423  8720 bytes  18 allocs  total memory=0 MB
+Alloc=4252373856:423  8720 bytes  19 allocs  total memory=0 MB
+Alloc=4252382624:423  8720 bytes  20 allocs  total memory=0 MB
+Alloc=4252391392:423  8720 bytes  21 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=4253087856:423  1008 bytes  22 allocs  total memory=0 MB
+Alloc=4252216672:423  1008 bytes  23 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=4253087856:423  22 allocs  total memory=0 MB
+Free=4252216672:423  21 allocs  total memory=0 MB
+Alloc=4252400160:423  8720 bytes  22 allocs  total memory=0 MB
+Alloc=4252408928:423  8720 bytes  23 allocs  total memory=0 MB
+Free=4252043104:423  22 allocs  total memory=0 MB
+Free=4252051344:423  21 allocs  total memory=0 MB
+Free=4252067776:423  20 allocs  total memory=0 MB
+Free=4252084208:423  19 allocs  total memory=0 MB
+Free=4252100640:423  18 allocs  total memory=0 MB
+Free=4252117072:423  17 allocs  total memory=0 MB
+Free=4252223904:423  16 allocs  total memory=0 MB
+Free=4252240336:423  15 allocs  total memory=0 MB
+Free=4252273152:423  14 allocs  total memory=0 MB
+Free=4252133504:423  13 allocs  total memory=0 MB
+Free=4252305968:423  12 allocs  total memory=0 MB
+Free=4252166320:423  11 allocs  total memory=0 MB
+Free=4252199136:423  10 allocs  total memory=0 MB
+Free=4252207904:423  9 allocs  total memory=0 MB
+Free=4252338784:423  8 allocs  total memory=0 MB
+Free=4252347552:423  7 allocs  total memory=0 MB
+Free=4252356320:423  6 allocs  total memory=0 MB
+Free=4252365088:423  5 allocs  total memory=0 MB
+Free=4252373856:423  4 allocs  total memory=0 MB
+Free=4252382624:423  3 allocs  total memory=0 MB
+Free=4252391392:423  2 allocs  total memory=0 MB
+Free=4252400160:423  1 allocs  total memory=0 MB
+Free=4252408928:423  0 allocs  total memory=0 MB
+Max memory use=0 MB  Dangling allocs=0

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pysingle"
+version = "1.0.0"
+description = "Python ports of Timothy Masters' SINGLE (one market), PAIRED (two markets) and MULT (many markets) indicator programs"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "numba>=0.58", "pandas>=2.0"]
+
+[project.scripts]
+pysingle = "pysingle.cli:main"
+pymult = "pymult.cli:main"
+pypaired = "pypaired.cli:main"
+pyroc = "pyroc.cli:main"
+pymisc = "pymisc.cli:main"
+
+[tool.setuptools]
+packages = ["pysingle", "pymult", "pypaired", "pyroc", "pymisc"]

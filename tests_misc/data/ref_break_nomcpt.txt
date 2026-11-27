@@ -1,0 +1,26 @@
+
+
+******************************************************************
+*                                                                *
+* Computing stationarity test for break in means                 *
+*     5 predictor candidates                                     *
+*    10 Minimum recent history cases                             *
+*    80 Maximum recent history cases                             *
+*    20 Multiple comparisons                                     *
+*       No Monte-Carlo Permutation Test                          *
+*                                                                *
+******************************************************************
+
+
+------------------------------> Mean break test <------------------------------
+
+Z(U) refers to the maximum break across the user's specified range.
+Nrecent is the number of most recent cases this side of the break.
+
+       Variable        Z(U)      Nrecent
+
+        SHIFT60       6.4773        61
+            AR1       3.4584        16
+          TREND       3.4291        80
+           TIES       1.5000        61
+          NOISE       0.7807        73

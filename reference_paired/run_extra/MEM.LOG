@@ -1,0 +1,116 @@
+PAIRED memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_paired\run_extra\MEM.LOG  11/26/26  13:40:21
+Alloc=1999505248:584  8192 bytes  1 allocs  total memory=0 MB
+Alloc=1999513488:584  16384 bytes  2 allocs  total memory=0 MB
+Alloc=1999529920:584  16384 bytes  3 allocs  total memory=0 MB
+Alloc=1999546352:584  16384 bytes  4 allocs  total memory=0 MB
+Alloc=1999562784:584  16384 bytes  5 allocs  total memory=0 MB
+Alloc=1999579216:584  16384 bytes  6 allocs  total memory=0 MB
+Realloc=1999505248:584 (1999595648:584)  16384 bytes  total=0 MB
+Realloc=1999513488:584 (1999612080:584)  32768 bytes  total=0 MB
+Realloc=1999529920:584 (1999644896:584)  32768 bytes  total=0 MB
+Realloc=1999546352:584 (1999505248:584)  32768 bytes  total=0 MB
+Realloc=1999562784:584 (1999677712:584)  32768 bytes  total=0 MB
+Realloc=1999579216:584 (1999538064:584)  32768 bytes  total=0 MB
+Alloc=1999570880:584  8192 bytes  7 allocs  total memory=0 MB
+Alloc=1999579120:584  16384 bytes  8 allocs  total memory=0 MB
+Alloc=1999710528:584  16384 bytes  9 allocs  total memory=0 MB
+Alloc=1999726960:584  16384 bytes  10 allocs  total memory=0 MB
+Alloc=1999743392:584  16384 bytes  11 allocs  total memory=0 MB
+Alloc=1999759824:584  16384 bytes  12 allocs  total memory=0 MB
+Realloc=1999570880:584 (1999776256:584)  16384 bytes  total=0 MB
+Realloc=1999579120:584 (1999792688:584)  32768 bytes  total=0 MB
+Realloc=1999710528:584 (1999825504:584)  32768 bytes  total=0 MB
+Realloc=1999726960:584 (1999858320:584)  32768 bytes  total=0 MB
+Realloc=1999743392:584 (1999710528:584)  32768 bytes  total=0 MB
+Realloc=1999759824:584 (1999891136:584)  32768 bytes  total=0 MB
+Alloc=1999570880:584  20632 bytes  13 allocs  total memory=0 MB
+Alloc=1999743344:584  20632 bytes  14 allocs  total memory=0 MB
+Alloc=1999923952:584  20632 bytes  15 allocs  total memory=0 MB
+Alloc=1999944624:584  20632 bytes  16 allocs  total memory=0 MB
+Alloc=1999965296:584  20632 bytes  17 allocs  total memory=0 MB
+Alloc=1999985968:584  20632 bytes  18 allocs  total memory=0 MB
+Alloc=2000006640:584  20632 bytes  19 allocs  total memory=0 MB
+Alloc=2000027312:584  20632 bytes  20 allocs  total memory=0 MB
+Alloc=2000047984:584  20632 bytes  21 allocs  total memory=0 MB
+Alloc=2000068656:584  20632 bytes  22 allocs  total memory=0 MB
+Alloc=2000089328:584  20632 bytes  23 allocs  total memory=0 MB
+Alloc=2000110000:584  20632 bytes  24 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  400 bytes  25 allocs  total memory=0 MB
+Alloc=2000550448:584  400 bytes  26 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  25 allocs  total memory=0 MB
+Free=2000550448:584  24 allocs  total memory=0 MB
+Alloc=2000130672:584  20632 bytes  25 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  24 bytes  26 allocs  total memory=0 MB
+Alloc=2000550064:584  24 bytes  27 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  26 allocs  total memory=0 MB
+Free=2000550064:584  25 allocs  total memory=0 MB
+Alloc=2000151344:584  20632 bytes  26 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  480 bytes  27 allocs  total memory=0 MB
+Alloc=2000550528:584  480 bytes  28 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  27 allocs  total memory=0 MB
+Free=2000550528:584  26 allocs  total memory=0 MB
+Alloc=2000172016:584  20632 bytes  27 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  320 bytes  28 allocs  total memory=0 MB
+Alloc=2000550368:584  320 bytes  29 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  28 allocs  total memory=0 MB
+Free=2000550368:584  27 allocs  total memory=0 MB
+Alloc=2000192688:584  20632 bytes  28 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  240 bytes  29 allocs  total memory=0 MB
+Alloc=2000550288:584  240 bytes  30 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  29 allocs  total memory=0 MB
+Free=2000550288:584  28 allocs  total memory=0 MB
+Alloc=2000213360:584  20632 bytes  29 allocs  total memory=0 MB
+Purify: Purify constructor
+Alloc=2000550000:584  1600 bytes  30 allocs  total memory=0 MB
+Alloc=1999591552:584  1600 bytes  31 allocs  total memory=0 MB
+Purify: Purify destructor
+Free=2000550000:584  30 allocs  total memory=0 MB
+Free=1999591552:584  29 allocs  total memory=0 MB
+Alloc=2000234032:584  20632 bytes  30 allocs  total memory=0 MB
+Alloc=2000254704:584  20632 bytes  31 allocs  total memory=0 MB
+Alloc=2000275376:584  20632 bytes  32 allocs  total memory=0 MB
+Alloc=2000296048:584  20632 bytes  33 allocs  total memory=0 MB
+Free=1999595648:584  32 allocs  total memory=0 MB
+Free=1999612080:584  31 allocs  total memory=0 MB
+Free=1999644896:584  30 allocs  total memory=0 MB
+Free=1999505248:584  29 allocs  total memory=0 MB
+Free=1999677712:584  28 allocs  total memory=0 MB
+Free=1999538064:584  27 allocs  total memory=0 MB
+Free=1999776256:584  26 allocs  total memory=0 MB
+Free=1999792688:584  25 allocs  total memory=0 MB
+Free=1999825504:584  24 allocs  total memory=0 MB
+Free=1999858320:584  23 allocs  total memory=0 MB
+Free=1999710528:584  22 allocs  total memory=0 MB
+Free=1999891136:584  21 allocs  total memory=0 MB
+Free=1999570880:584  20 allocs  total memory=0 MB
+Free=1999743344:584  19 allocs  total memory=0 MB
+Free=1999923952:584  18 allocs  total memory=0 MB
+Free=1999944624:584  17 allocs  total memory=0 MB
+Free=1999965296:584  16 allocs  total memory=0 MB
+Free=1999985968:584  15 allocs  total memory=0 MB
+Free=2000006640:584  14 allocs  total memory=0 MB
+Free=2000027312:584  13 allocs  total memory=0 MB
+Free=2000047984:584  12 allocs  total memory=0 MB
+Free=2000068656:584  11 allocs  total memory=0 MB
+Free=2000089328:584  10 allocs  total memory=0 MB
+Free=2000110000:584  9 allocs  total memory=0 MB
+Free=2000130672:584  8 allocs  total memory=0 MB
+Free=2000151344:584  7 allocs  total memory=0 MB
+Free=2000172016:584  6 allocs  total memory=0 MB
+Free=2000192688:584  5 allocs  total memory=0 MB
+Free=2000213360:584  4 allocs  total memory=0 MB
+Free=2000234032:584  3 allocs  total memory=0 MB
+Free=2000254704:584  2 allocs  total memory=0 MB
+Free=2000275376:584  1 allocs  total memory=0 MB
+Free=2000296048:584  0 allocs  total memory=0 MB
+Max memory use=0 MB  Dangling allocs=0

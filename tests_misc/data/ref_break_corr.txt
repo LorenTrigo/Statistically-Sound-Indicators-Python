@@ -1,0 +1,28 @@
+
+
+******************************************************************
+*                                                                *
+* Computing stationarity test for break in means                 *
+*     5 predictor candidates                                     *
+*    10 Minimum recent history cases                             *
+*    60 Maximum recent history cases                             *
+*     2 Maximum serial correlation lag                           *
+*    50 replications of complete Monte-Carlo Permutation Test    *
+*                                                                *
+******************************************************************
+
+
+------------------------------> Mean break test <------------------------------
+
+Z(U) refers to the maximum break across the user's specified range.
+Nrecent is the number of most recent cases this side of the break.
+Solo pval takes into account all tries across the specified range.
+Unbiased pval takes into account all variables tested.
+
+       Variable        Z(U)      Nrecent      Solo pval  Unbiased pval
+
+        SHIFT60       4.4853        57         0.0200       0.0200
+           TIES       2.9360        37         0.0200       0.1400
+          TREND       2.8395        57         0.0400       0.1600
+            AR1       2.1871        15         0.2200       0.9200
+          NOISE       1.8976        14         0.6200       0.9800

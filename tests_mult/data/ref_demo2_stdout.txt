@@ -1,0 +1,313 @@
+
+Reading market file .\DATA_MULTI\AAPL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MSFT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMZN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NVDA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GOOGL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TSLA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GOOG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\XOM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UNH.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\JPM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\JNJ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\META.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\V.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\HD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CVX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MRK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ABBV.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LLY.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PEP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BAC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PFE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AVGO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\KO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\COST.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TMO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\WMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CSCO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MCD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DIS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\WFC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ABT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LIN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ACN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DHR.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\VZ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CRM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CMCSA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TXN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BMY.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADBE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NKE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\RTX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NEE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NFLX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\QCOM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\T.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ORCL.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UPS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\COP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\HON.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LOW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMGN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SCHW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CAT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\UNP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\INTU.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\IBM.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SBUX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SPGI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ELV.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CVS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\LMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PLD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BA.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MDT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AXP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\INTC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BLK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GILD.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\C.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMAT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\BKNG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ADP.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\GE.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\AMT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CI.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TJX.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MDLZ.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SYK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\CB.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\TMUS.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\NOW.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MO.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\PYPL.txt
+Market price history read; 1954 cases from 20150706 to 20230406
+Reading market file .\DATA_MULTI\PGR.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ISRG.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\REGN.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\MMC.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\ZTS.txt
+Market price history read; 2563 cases from 20130201 to 20230406
+Reading market file .\DATA_MULTI\TGT.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\SLB.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+Reading market file .\DATA_MULTI\DUK.txt
+Market price history read; 2579 cases from 20130109 to 20230406
+
+Merged database has 1954 records from date 20150706 to 20230406
+
+VarNum      Variable  N cases    First date   Last date          Mean       Minimum       Maximum    IQ Range     Rng/IQR  Rel Entropy
+   1     J_INDEX_MKT    1854      20151124     20230406         0.458        -0.107         0.873      0.490       1.999     0.964
+   2 J_RS_LEADEQ_100    1854      20151124     20230406         0.756        -0.165         1.506      0.905       1.847     0.903
+   3  J_RS_LAGEQ_100    1854      20151124     20230406         0.489        -0.190         1.023      0.431       2.816     0.943
+   4    J_DOM_M0_100    1854      20151124     20230406         0.257        -0.120         0.594      0.315       2.266     0.968
+   5       J_FR_RS_1    1854      20151124     20230406         0.601         0.020         0.990      0.505       1.920     0.959
+   6       J_FR_RS_2    1854      20151124     20230406         0.644         0.051         0.990      0.354       2.657     0.940
+   7       J_FR_RS_3    1854      20151124     20230406         0.548         0.000         1.000      0.636       1.571     0.960
+   8       J_FR_RS_4    1854      20151124     20230406         0.721         0.000         1.000      0.535       1.868     0.682
+   9       J_FR_RS_5    1854      20151124     20230406         0.543         0.020         0.980      0.404       2.375     0.974
+  10       J_FR_RS_6    1854      20151124     20230406         0.528         0.000         1.000      0.879       1.138     0.834
+  11       J_FR_RS_7    1854      20151124     20230406         0.552         0.030         1.000      0.384       2.526     0.973
+  12       J_FR_RS_8    1854      20151124     20230406         0.415         0.000         1.000      0.596       1.678     0.921
+  13       J_FR_RS_9    1854      20151124     20230406         0.609         0.030         0.980      0.313       3.032     0.935
+  14      J_FR_RS_10    1854      20151124     20230406         0.483         0.051         0.949      0.455       1.978     0.987
+  15      J_FR_RS_11    1854      20151124     20230406         0.440         0.030         0.939      0.394       2.308     0.980
+  16      J_FR_RS_12    1854      20151124     20230406         0.512         0.000         1.000      0.576       1.737     0.980
+  17      J_FR_RS_13    1854      20151124     20230406         0.557         0.030         0.949      0.303       3.033     0.918
+  18      J_FR_RS_14    1854      20151124     20230406         0.451         0.010         1.000      0.384       2.579     0.976
+  19      J_FR_RS_15    1854      20151124     20230406         0.515         0.051         0.949      0.394       2.282     0.986
+  20      J_FR_RS_16    1854      20151124     20230406         0.590         0.020         0.980      0.354       2.714     0.962
+  21      J_FR_RS_17    1854      20151124     20230406         0.465         0.010         1.000      0.485       2.042     0.994
+  22      J_FR_RS_18    1854      20151124     20230406         0.467         0.010         0.990      0.495       1.980     0.981
+  23      J_FR_RS_19    1854      20151124     20230406         0.485         0.000         1.000      0.556       1.800     0.989
+  24      J_FR_RS_20    1854      20151124     20230406         0.539         0.010         1.000      0.616       1.607     0.967
+  25      J_FR_RS_21    1854      20151124     20230406         0.444         0.040         0.919      0.364       2.417     0.950
+  26      J_FR_RS_22    1854      20151124     20230406         0.475         0.010         0.990      0.535       1.830     0.987
+  27      J_FR_RS_23    1854      20151124     20230406         0.407         0.010         0.990      0.374       2.622     0.963
+  28      J_FR_RS_24    1854      20151124     20230406         0.601         0.010         1.000      0.495       2.000     0.968
+  29      J_FR_RS_25    1854      20151124     20230406         0.414         0.030         0.939      0.364       2.500     0.962
+  30      J_FR_RS_26    1854      20151124     20230406         0.536         0.020         0.980      0.465       2.065     0.994
+  31      J_FR_RS_27    1854      20151124     20230406         0.594         0.020         0.970      0.323       2.938     0.940
+  32      J_FR_RS_28    1854      20151124     20230406         0.461         0.000         0.990      0.384       2.579     0.982
+  33      J_FR_RS_29    1854      20151124     20230406         0.489         0.000         0.970      0.404       2.400     0.989
+  34      J_FR_RS_30    1854      20151124     20230406         0.502         0.000         1.000      0.394       2.538     0.987
+  35      J_FR_RS_31    1854      20151124     20230406         0.365         0.010         0.980      0.424       2.286     0.939
+  36      J_FR_RS_32    1854      20151124     20230406         0.387         0.000         1.000      0.535       1.868     0.955
+  37      J_FR_RS_33    1854      20151124     20230406         0.497         0.020         0.980      0.333       2.879     0.962
+  38      J_FR_RS_34    1854      20151124     20230406         0.541         0.071         0.939      0.242       3.583     0.911
+  39      J_FR_RS_35    1854      20151124     20230406         0.529         0.081         0.960      0.303       2.900     0.946
+  40      J_FR_RS_36    1854      20151124     20230406         0.558         0.030         1.000      0.394       2.462     0.974
+  41      J_FR_RS_37    1854      20151124     20230406         0.332         0.010         0.980      0.313       3.097     0.912
+  42      J_FR_RS_38    1854      20151124     20230406         0.519         0.000         0.990      0.586       1.690     0.986
+  43      J_FR_RS_39    1854      20151124     20230406         0.420         0.010         0.990      0.414       2.366     0.955
+  44      J_FR_RS_40    1854      20151124     20230406         0.581         0.061         0.990      0.364       2.556     0.974
+  45      J_FR_RS_41    1854      20151124     20230406         0.411         0.000         0.980      0.465       2.109     0.978
+  46      J_FR_RS_42    1854      20151124     20230406         0.398         0.000         1.000      0.515       1.941     0.966
+  47      J_FR_RS_43    1854      20151124     20230406         0.616         0.020         0.990      0.485       2.000     0.943
+  48      J_FR_RS_44    1854      20151124     20230406         0.473         0.000         0.970      0.545       1.778     0.990
+  49      J_FR_RS_45    1854      20151124     20230406         0.477         0.020         0.939      0.303       3.033     0.956
+  50      J_FR_RS_46    1854      20151124     20230406         0.529         0.010         0.990      0.354       2.771     0.966
+  51      J_FR_RS_47    1854      20151124     20230406         0.554         0.000         1.000      0.798       1.253     0.856
+  52      J_FR_RS_48    1854      20151124     20230406         0.499         0.000         1.000      0.758       1.320     0.924
+  53      J_FR_RS_49    1854      20151124     20230406         0.350         0.000         0.980      0.455       2.156     0.931
+  54      J_FR_RS_50    1854      20151124     20230406         0.484         0.051         1.000      0.374       2.541     0.979
+  55      J_FR_RS_51    1854      20151124     20230406         0.449         0.000         0.990      0.434       2.279     0.985
+  56      J_FR_RS_52    1854      20151124     20230406         0.500         0.000         1.000      0.747       1.338     0.937
+  57      J_FR_RS_53    1854      20151124     20230406         0.492         0.051         0.970      0.303       3.033     0.955
+  58      J_FR_RS_54    1854      20151124     20230406         0.518         0.000         1.000      0.586       1.707     0.990
+  59      J_FR_RS_55    1854      20151124     20230406         0.682         0.000         1.000      0.727       1.375     0.699
+  60      J_FR_RS_56    1854      20151124     20230406         0.516         0.010         0.990      0.475       2.064     0.983
+  61      J_FR_RS_57    1854      20151124     20230406         0.439         0.000         0.970      0.475       2.043     0.988
+  62      J_FR_RS_58    1854      20151124     20230406         0.458         0.000         0.990      0.505       1.960     0.978
+  63      J_FR_RS_59    1854      20151124     20230406         0.495         0.000         0.980      0.687       1.426     0.950
+  64      J_FR_RS_60    1854      20151124     20230406         0.551         0.000         1.000      0.576       1.737     0.982
+  65      J_FR_RS_61    1854      20151124     20230406         0.502         0.000         0.980      0.404       2.425     0.970
+  66      J_FR_RS_62    1854      20151124     20230406         0.609         0.020         1.000      0.333       2.939     0.953
+  67      J_FR_RS_63    1854      20151124     20230406         0.384         0.000         0.949      0.404       2.350     0.961
+  68      J_FR_RS_64    1854      20151124     20230406         0.447         0.000         1.000      0.495       2.020     0.970
+  69      J_FR_RS_65    1854      20151124     20230406         0.578         0.000         1.000      0.545       1.833     0.978
+  70      J_FR_RS_66    1854      20151124     20230406         0.581         0.000         0.970      0.495       1.959     0.961
+  71      J_FR_RS_67    1854      20151124     20230406         0.559         0.000         1.000      0.465       2.152     0.981
+  72      J_FR_RS_68    1854      20151124     20230406         0.390         0.000         0.970      0.576       1.684     0.948
+  73      J_FR_RS_69    1854      20151124     20230406         0.490         0.000         0.980      0.434       2.256     0.991
+  74      J_FR_RS_70    1854      20151124     20230406         0.544         0.010         0.970      0.444       2.159     0.984
+  75      J_FR_RS_71    1854      20151124     20230406         0.508         0.000         1.000      0.717       1.394     0.946
+  76      J_FR_RS_72    1854      20151124     20230406         0.410         0.000         0.990      0.404       2.450     0.963
+  77      J_FR_RS_73    1854      20151124     20230406         0.509         0.000         1.000      0.434       2.302     0.962
+  78      J_FR_RS_74    1854      20151124     20230406         0.430         0.000         0.990      0.677       1.463     0.945
+  79      J_FR_RS_75    1854      20151124     20230406         0.516         0.010         0.949      0.364       2.583     0.972
+  80      J_FR_RS_76    1854      20151124     20230406         0.341         0.000         1.000      0.404       2.475     0.912
+  81      J_FR_RS_77    1854      20151124     20230406         0.405         0.010         0.970      0.475       2.021     0.973
+  82      J_FR_RS_78    1854      20151124     20230406         0.665         0.000         1.000      0.475       2.106     0.885
+  83      J_FR_RS_79    1854      20151124     20230406         0.471         0.000         0.970      0.535       1.811     0.981
+  84      J_FR_RS_80    1854      20151124     20230406         0.546         0.051         1.000      0.364       2.611     0.966
+  85      J_FR_RS_81    1854      20151124     20230406         0.534         0.051         1.000      0.323       2.937     0.961
+  86      J_FR_RS_82    1854      20151124     20230406         0.366         0.000         1.000      0.646       1.547     0.862
+  87      J_FR_RS_83    1854      20151124     20230406         0.500         0.010         0.990      0.596       1.644     0.984
+  88      J_FR_RS_84    1854      20151124     20230406         0.525         0.000         1.000      0.677       1.478     0.946
+  89      J_FR_RS_85    1854      20151124     20230406         0.483         0.030         0.990      0.424       2.262     0.985
+  90      J_FR_RS_86    1854      20151124     20230406         0.406         0.020         0.939      0.354       2.600     0.949
+  91      J_FR_RS_87    1854      20151124     20230406         0.529         0.010         0.990      0.303       3.233     0.944
+  92      J_FR_RS_88    1854      20151124     20230406         0.459         0.020         0.949      0.384       2.421     0.974
+  93      J_FR_RS_89    1854      20151124     20230406         0.548         0.000         1.000      0.505       1.980     0.989
+  94      J_FR_RS_90    1854      20151124     20230406         0.618         0.010         1.000      0.616       1.607     0.911
+  95      J_FR_RS_91    1854      20151124     20230406         0.354         0.000         0.949      0.444       2.136     0.954
+  96      J_FR_RS_92    1854      20151124     20230406         0.563         0.000         1.000      0.626       1.597     0.952
+  97      J_FR_RS_93    1854      20151124     20230406         0.579         0.000         1.000      0.414       2.415     0.956
+  98      J_FR_RS_94    1854      20151124     20230406         0.633         0.030         1.000      0.485       2.000     0.941
+  99      J_FR_RS_95    1854      20151124     20230406         0.459         0.000         1.000      0.798       1.253     0.883
+ 100      J_FR_RS_96    1854      20151124     20230406         0.531         0.081         0.980      0.293       3.069     0.945
+ 101      J_FR_RS_97    1854      20151124     20230406         0.559         0.030         0.990      0.354       2.714     0.972
+ 102      J_FR_RS_98    1854      20151124     20230406         0.474         0.000         1.000      0.596       1.678     0.984
+ 103      J_FR_RS_99    1854      20151124     20230406         0.394         0.000         1.000      0.657       1.523     0.902
+ 104     J_FR_RS_100    1854      20151124     20230406         0.394         0.010         0.970      0.333       2.879     0.953
+Finished processing variable script file.  Writing output file...
+Success
+
+Press any key...

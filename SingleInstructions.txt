@@ -1,0 +1,274 @@
+ How to run Single in python:
+
+pysingle is a folder, not a single script file. A folder of Python files with an __init__.py is called a package. It's  in your project folder:
+
+  C:\Users\Vincenzo\Downloads\TimothyMasters\pysingle\
+      __init__.py      makes the folder importable (import pysingle)
+      __main__.py      lets you run it with python -m pysingle
+      cli.py           the command-line program
+      api.py           compute() and the result object
+      script.py        the script-file parser
+      market.py        reads the market data (text file, CSV, DataFrame)
+      indicators.py    the indicator calculations (from COMP_VAR.CPP)
+      _fti.py          the FTI indicator (from FTI.CPP)
+      _inform.py       entropy and mutual information (from INFORM.CPP)
+      _numerics.py     math helpers (from STATS, LEGENDRE, QSORTD)
+      summary.py       the statistics table (from TESTS.CPP)
+
+Running it from a terminal: use -m with the package name, not a file path. Run it from the TimothyMasters folder so
+  Python can find pysingle:
+
+  from anaconda prompt:
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python -m pysingle DATA_SINGLE\OEX_FutRet.csv DATA_SINGLE\SINGLE_DEMO.TXT -o OUTVARS.TXT
+
+  The market file can be Masters' YYYYMMDD O H L C V text format or a CSV; extra columns
+  such as FutRet are ignored.
+
+  To run the tests:
+  python -m unittest -v tests.test_pysingle
+
+
+====
+
+ If you'd rather run it by file path, python pysingle\cli.py ... won't work. The files import each other as parts of
+  the package, and that only works when they're loaded through -m or import.
+
+  Using it in a notebook or script: it works directly as long as the notebook or script is in the TimothyMasters folder:
+
+  import pysingle
+  res = pysingle.compute("DATA_SINGLE/OEX_FutRet.csv", open("DATA_SINGLE/SINGLE_DEMO.TXT").read())
+  res.outvars   # same rows as OUTVARS.TXT
+  res.values    # every row, including warm-up rows
+  res.summary   # the statistics table
+
+  The market can also be a pandas DataFrame instead of a file path.
+
+  To use it from any other folder, run this once in the TimothyMasters folder with the environment active:
+
+  pip install -e .
+
+  After that, import pysingle and the pysingle command work from anywhere in that environment. Edits to the files take
+  effect without reinstalling.
+
+
+====
+
+The indicators in DATA_SINGLE\SINGLE_DEMO.TXT
+
+  SINGLE_DEMO.TXT uses all 38 indicators the SINGLE program knows. Each script line is
+
+      NAME: KEYWORD parameters
+
+  NAME becomes a column of OUTVARS.TXT. The explanations below come from Masters' code
+  (C_PROGRAMS\Single\COMP_VAR.CPP, FTI.CPP and INFORM.CPP). The ranges are the minimum and maximum SINGLE printed for the OEX, 1990 to 2020.
+
+  Terms used below:
+    - "log" prices: most indicators work on the logarithm of the close, so that a move is measured in percent.
+    - ATR: average true range, the average daily high-to-low range (extended to the prior close when there is a
+      gap). Many indicators divide by it so that their size does not depend on the market's volatility.
+    - EMA(n): exponential moving average with smoothing 2 / (n + 1).
+    - "Compressed": the raw value x is turned into 100 * normal_cdf(c * x) - 50. The result runs from -50 to 50
+      and is 0 when x is 0; c is a constant chosen by Masters to spread the values well.
+    - Each indicator needs some history before its first valid value (the warm-up). OUTVARS.TXT starts on the
+      first date on which every indicator is valid (19910204 here).
+
+  Momentum and oscillators
+
+  RSI_20: RSI 20
+    Wilder's Relative Strength Index over 20 days: the average up move divided by the average up plus down move
+    (Wilder's smoothing), times 100. Above 50 means up moves have dominated. Range 0 to 100 (OEX: 19.9 to 86.1).
+
+  DT_RSI_2_20: DETRENDED RSI 2 20 252
+    The part of a fast RSI that a slow RSI does not explain. A 2-day RSI (stretched with a log formula, because a
+    2-day RSI piles up near 0 and 100) is regressed on the 20-day RSI over the last 252 days; the output is today's
+    2-day value minus what the regression predicts. Positive means a short-term up move beyond what the
+    20-day trend implies. Not bounded; centered on 0 (OEX: -54.9 to 47.2).
+
+  STO_20_1: STOCHASTIC 20 1
+    Where today's close is within the high-low range of the last 20 days: 0 at the lowest low, 100 at the highest
+    high. The second parameter is the smoothing: 0 is the raw value, 1 is %K (smoothed once, weight 1/3), 2 is %D
+    (smoothed twice). Range 0 to 100 (OEX: 4.1 to 98.8).
+
+  SR_14_14_10: STOCHRSI 14 14 10
+    The stochastic of the RSI: the 14-day RSI is computed, then the position of today's RSI within its own
+    range over the last 14 days (0 = lowest, 100 = highest), then smoothed with an EMA(10). Range 0 to 100
+    (OEX: 6.3 to 100).
+
+  MADIFF_10_100: MA DIFFERENCE 10 100 10
+    The 10-day moving average of the close minus the 100-day moving average, the long one lagged by 10 days.
+    The difference is divided by the ATR over the 110 days, times the square root of the distance between the
+    centers of the two averages, then compressed. Positive means recent prices are above older prices.
+    Range -50 to 50 (OEX: -48.0 to 50.0).
+
+  MACD_10_100_5: MACD 10 100 5
+    MACD: EMA(10) of the close minus EMA(100), divided by the ATR (in price units, over 105 days) times the
+    square root of the distance between the averages' centers, and compressed. The third parameter subtracts the
+    EMA(5) of that line (the "signal line"), so the output is the MACD histogram: how fast the MACD is changing.
+    Small values near 0 (OEX: -10.7 to 6.1). With 0 or 1 as the third parameter the output is MACD itself.
+
+  PPO_10_100_5: PPO 10 100 5
+    Percentage Price Oscillator: 100 * (EMA(10) - EMA(100)) / EMA(100), the MACD in percent of price, compressed.
+    As for MACD, the third parameter subtracts its EMA(5), giving the histogram. Small values near 0
+    (OEX: -14.1 to 10.4).
+
+  PR_INT_20: PRICE INTENSITY 20
+    For each day, (close - open) divided by that day's true range: +1 when the day opened at its low and closed at
+    its high. Smoothed with an EMA(20), then compressed. Positive means days have tended to close above their
+    open. Range -50 to 50 (OEX: -49.9 to 44.5).
+
+  CMMA_10_252: CLOSE MINUS MOVING AVERAGE 10 252
+    How far today's close is above or below its recent average: the log of today's close minus the mean log close
+    of the previous 10 days, divided by the 252-day ATR (of log prices) times sqrt(10 + 1), then compressed.
+    Positive means the close is above its 10-day average. Range -50 to 50 (OEX: -50.0 to 43.5).
+
+  REACT_10_8: REACTIVITY 10 8
+    Gietzen's reactivity: the 10-day price change, multiplied by the "aspect ratio" (the 11-day high-low range
+    relative to its smoothed value, divided by today's volume relative to its smoothed volume), and divided by
+    the smoothed range. The smoothing is an EMA over 10 * 8 = 80 days. Large values mean a big price move on
+    light volume. Compressed; range -50 to 50.
+
+  Trend
+
+  LINTRND_10: LINEAR TREND 10 252
+    The straight line that best fits the log closes of the last 10 days. Its rise over the window is divided by
+    what 9 days of average true range (252-day ATR, log prices) would give, then multiplied by the R-square of the
+    fit, so that a ragged path counts less than a clean one. Compressed. Positive means up-trend.
+    Range -50 to 50 (OEX: -49.9 to 44.1).
+
+  QUADTRND_10: QUADRATIC TREND 10 252
+    The same with the quadratic (curvature) term of a fit to the last 10 log closes: positive when the path
+    bends upward (accelerating up or decelerating down). Mostly near 0 (OEX: -30.8 to 39.3).
+
+  CUBETRND_10: CUBIC TREND 10 252
+    The same with the cubic (S-shape) term of the fit. Mostly near 0 (OEX: -23.8 to 29.9).
+
+  ADX_14: ADX 14
+    Wilder's Average Directional Index over 14 days: how strongly prices are trending, up or down alike. It
+    compares the smoothed upward moves of the highs with the downward moves of the lows, relative to the true
+    range. High means a strong trend, low means a sideways market; it does not tell the direction.
+    Range 0 to 100 (OEX: 7.5 to 64.1).
+
+  AROON_UP_100: AROON UP 100
+    How recently the highest high of the last 101 days happened: 100 if it is today, 0 if it is 100 days ago,
+    falling by 1 per day. High means the market is making new highs. Range 0 to 100, whole numbers.
+
+  AROON_DN_100: AROON DOWN 100
+    The same for the lowest low. High means the market is making new lows. Range 0 to 100, whole numbers.
+
+  AROON_DF_100: AROON DIFF 100
+    AROON UP minus AROON DOWN. Positive means the recent high is more recent than the recent low.
+    Range -100 to 100.
+
+  Deviation from a fitted curve
+
+  LINDEV_10: LINEAR DEVIATION 10
+    How far today's log close is from the straight line fitted to the last 10 log closes (today included), in
+    units of the RMS error of that fit, then compressed. Positive means today is above the line.
+    Range -50 to 50 (OEX: -43.2 to 43.2).
+
+  QUADDEV_10: QUADRATIC DEVIATION 10
+    The same with a quadratic curve fitted instead of a line (OEX: -37.4 to 37.5).
+
+  CUBEDEV_10: CUBIC DEVIATION 10
+    The same with a cubic curve (OEX: -28.0 to 28.3).
+
+  Volatility
+
+  PCO_10_5: PRICE CHANGE OSCILLATOR 10 5
+    The average size of the daily moves (absolute log change) over the last 10 days minus that over the last
+    10 * 5 = 50 days, divided by the 50-day ATR (scaled for the two lengths), then compressed. Positive means the
+    market has recently become more volatile. Range -50 to 50 (OEX: -48.0 to 50.0).
+
+  PVR_20_5: PRICE VARIANCE RATIO 20 5
+    The variance of the log closes over the last 20 days divided by their variance over 20 * 5 = 100 days,
+    converted to -50 to 50 with the F distribution. Positive means prices have spread out more than usual
+    recently, as in a strong recent move.
+
+  CVR_20_5: CHANGE VARIANCE RATIO 20 5
+    The same with the daily log changes instead of the log prices: recent volatility of the daily changes
+    compared with the longer-term volatility. Range -50 to 50.
+
+  Volume
+
+  II_1_50: INTRADAY INTENSITY 1 50
+    For each day, where the close is within the day's range (+100 at the high, -100 at the low, 0 in the middle),
+    multiplied by the day's volume. The first parameter is the averaging length (1 = no averaging); the second
+    divides by the EMA(50) of volume, so that the value does not depend on the market's volume level. Positive
+    means closes near the high on heavy volume. Not bounded (OEX: -184 to 210).
+
+  MF_21: MONEY FLOW 21
+    Chaikin's Money Flow: the 21-day average of the intraday intensity times volume (as above), divided by the
+    21-day average volume. Positive means closes have tended to be near the day's high, especially on heavy
+    volume. Range -100 to 100 (OEX: -34.9 to 60.9).
+
+  PVFIT_20: PRICE VOLUME FIT 20
+    The slope of a regression of the log close on log(volume + 1) over the last 20 days, compressed. Positive
+    means prices have been higher on days with higher volume. Range -50 to 50 (OEX: -49.9 to 47.6).
+
+  VWR_20: VOLUME WEIGHTED MA RATIO 20
+    The log of the volume-weighted 20-day average close divided by the plain 20-day average close, scaled and
+    compressed. Positive means the higher closes came on the heavier-volume days. Range -50 to 50.
+
+  NOBV_20: NORMALIZED ON BALANCE VOLUME 20
+    On-balance volume over the last 20 days: the volume of up days minus the volume of down days, divided by the
+    total volume, times sqrt(20), then compressed. Positive means more volume on up days.
+    Range -50 to 50 (OEX: -47.0 to 47.9).
+
+  DOBV_20: DELTA ON BALANCE VOLUME 20 20
+    NORMALIZED ON BALANCE VOLUME 20 minus its own value 20 days earlier: whether the volume balance is
+    improving. Range -100 to 100 (OEX: -79.8 to 80.1).
+
+  PVI_100: NORMALIZED POSITIVE VOLUME INDEX 100
+    The sum of the daily log changes over the last 100 days, counting only the days on which volume rose from the
+    day before, divided by sqrt(100) and by the standard deviation of daily changes over the last 250 days
+    (2 * 100, but at least 250), then compressed. Positive means prices rose on rising-volume days.
+    Range -50 to 50 (OEX: -42.2 to 38.8).
+
+  NVI_100: NORMALIZED NEGATIVE VOLUME INDEX 100
+    The same, counting only the days on which volume fell. Positive means prices rose on quiet days.
+    Range -50 to 50 (OEX: -35.9 to 41.6).
+
+  V_MOM_10_20: VOLUME MOMENTUM 10 20
+    The log of the average volume over the last 10 days divided by the average over 10 * 20 = 200 days, divided by
+    the cube root of 20, then compressed. Positive means volume has recently been above its long-term level.
+    Range -50 to 50 (OEX: -35.2 to 24.1).
+
+  Information theory (up/down patterns of the close)
+
+  ENT_2_10: ENTROPY 2 10
+    Each day is coded as up or down. Over the last 41 days (2^2 patterns * 10 + 1), the program counts how
+    often each 2-day pattern (up-up, up-down, down-up, down-down) occurs and computes their entropy: 1 when all
+    four are equally common (random-looking), less when some patterns dominate. Rescaled and compressed. Positive
+    means more random than usual. Range -50 to 50 (OEX: -49.4 to 33.8).
+
+  MI_3_10: MUTUAL INFORMATION 3 10
+    How much the pattern of the 3 previous up/down days tells about whether today was up or down, measured over
+    the last 161 days (2 * 2^3 * 10 + 1). Rescaled and compressed. Higher means the recent pattern has been more
+    predictive. Range -50 to 50 (OEX: -36.3 to 50.0).
+
+  FTI (Khalsa's Follow-Through Index): FTI ... 50 12 10 20
+    The four FTI indicators share the same calculation, with these parameters: a 50-day window, a filter
+    half-length of 12 (25 coefficients), and periods 10 to 20. For each period from 10 to 20, the log closes of
+    the last 50 days are smoothed with a zero-lag lowpass filter (the last 12 days are extended with a fitted
+    straight line, so that today can be filtered). The channel width is the 95th percentile of the distance
+    between the closes and the filtered line, and the FTI is the average size of the filtered line's swings
+    (ignoring those under 20% of the largest) divided by that width: high means smooth, large swings relative to
+    the noise. The "best period" is the period with the highest FTI among the local peaks. Then:
+
+  FTI_LP: FTI LOWPASS 50 12 10 20
+    Today's value of the filtered (smoothed) price at the best period, in price units (OEX: 141 to 1454).
+
+  FTI_BP: FTI BEST PERIOD 50 12 10 20
+    The best period itself, a whole number from 10 to 20.
+
+  FTI_WD: FTI BEST WIDTH 50 12 10 20
+    The channel half-width at the best period, in price units (OEX: 0.9 to 35.0).
+
+  FTI_BF: FTI BEST FTI 50 12 10 20
+    The FTI at the best period, converted to -50 to 50 with the incomplete gamma function. High means a strong,
+    clean trend relative to the noise (OEX: -48.6 to 47.6).
+
+  Note that FTI_LP and FTI_WD are in price units, so their level depends on the market's price; most of the others
+  are scaled to -50..50 or 0..100 and can be compared across markets.

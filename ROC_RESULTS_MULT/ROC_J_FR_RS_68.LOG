@@ -1,0 +1,26 @@
+
+Market price history read; 2579 cases from 20130109 to 20230406
+Signal file read; 1854 cases from 20151124 to 20230406
+1853 signal/return pairs found
+
+Profit factor above and below various thresholds
+
+Threshold  Frac Gtr/Eq  Long PF    Short PF      Frac Less  Short PF     Long PF
+   0.010      0.978      0.9821      1.0183        0.022      0.8969      1.1149
+   0.030      0.907      0.9657      1.0355        0.093      0.8251      1.2119
+   0.071      0.808      0.9798      1.0206        0.192      0.9955      1.0045
+   0.141      0.709      0.9995      1.0005        0.291      1.0578      0.9454
+   0.222      0.609      1.0016      0.9984        0.391      1.0447      0.9572
+   0.303      0.508      0.9404      1.0633        0.492      0.9675      1.0336
+   0.465      0.405      0.9638      1.0375        0.595      1.0011      0.9989
+   0.616      0.309      0.9804      1.0200        0.691      1.0143      0.9859
+   0.717      0.204      0.9197      1.0873        0.796      0.9994      1.0006
+   0.848      0.104      1.0684      0.9360        0.896      1.0246      0.9760
+   0.919      0.054      1.0939      0.9141        0.946      1.0218      0.9787
+   0.960      0.012      1.1839      0.8447        0.988      1.0179      0.9824
+
+Grand profit factor = 0.984
+Upper (long) threshold = -0.0101  profit factor = 1.358
+Lower (short) threshold = -0.7576  profit factor = 1.213
+
+P-values:  Long=0.335  Short=0.638  Best=0.650

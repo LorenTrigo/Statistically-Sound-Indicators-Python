@@ -1,0 +1,1858 @@
+PAIRED memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_mult\run_demo_orig\MEM.LOG  11/26/26  11:14:06
+Alloc=2768111456:462  15360 bytes  1 allocs  total memory=0 MB
+Alloc=2768126864:462  8192 bytes  2 allocs  total memory=0 MB
+Alloc=2768135104:462  4096 bytes  3 allocs  total memory=0 MB
+Alloc=2768139248:462  4096 bytes  4 allocs  total memory=0 MB
+Alloc=2768143392:462  8192 bytes  5 allocs  total memory=0 MB
+Alloc=2768151632:462  8192 bytes  6 allocs  total memory=0 MB
+Alloc=2768159872:462  8192 bytes  7 allocs  total memory=0 MB
+Alloc=2768168112:462  8192 bytes  8 allocs  total memory=0 MB
+Alloc=2768176352:462  8192 bytes  9 allocs  total memory=0 MB
+Alloc=2768184592:462  8192 bytes  10 allocs  total memory=0 MB
+Alloc=2768192832:462  16384 bytes  11 allocs  total memory=0 MB
+Alloc=2768209264:462  16384 bytes  12 allocs  total memory=0 MB
+Alloc=2768225696:462  16384 bytes  13 allocs  total memory=0 MB
+Alloc=2768242128:462  16384 bytes  14 allocs  total memory=0 MB
+Alloc=2768258560:462  16384 bytes  15 allocs  total memory=0 MB
+Realloc=2768184592:462 (2768274992:462)  16384 bytes  total=0 MB
+Realloc=2768192832:462 (2768291424:462)  32768 bytes  total=0 MB
+Realloc=2768209264:462 (2768324240:462)  32768 bytes  total=0 MB
+Realloc=2768225696:462 (2768184592:462)  32768 bytes  total=0 MB
+Realloc=2768242128:462 (2768357056:462)  32768 bytes  total=0 MB
+Realloc=2768258560:462 (2768217408:462)  32768 bytes  total=0 MB
+Alloc=2768250224:462  8192 bytes  16 allocs  total memory=0 MB
+Alloc=2768258464:462  16384 bytes  17 allocs  total memory=0 MB
+Alloc=2768389872:462  16384 bytes  18 allocs  total memory=0 MB
+Alloc=2768406304:462  16384 bytes  19 allocs  total memory=0 MB
+Alloc=2768422736:462  16384 bytes  20 allocs  total memory=0 MB
+Alloc=2768439168:462  16384 bytes  21 allocs  total memory=0 MB
+Realloc=2768250224:462 (2768455600:462)  16384 bytes  total=0 MB
+Realloc=2768258464:462 (2768472032:462)  32768 bytes  total=0 MB
+Realloc=2768389872:462 (2768504848:462)  32768 bytes  total=0 MB
+Realloc=2768406304:462 (2768537664:462)  32768 bytes  total=0 MB
+Realloc=2768422736:462 (2768389872:462)  32768 bytes  total=0 MB
+Realloc=2768439168:462 (2768570480:462)  32768 bytes  total=0 MB
+Alloc=2768250224:462  8192 bytes  22 allocs  total memory=0 MB
+Alloc=2768258464:462  16384 bytes  23 allocs  total memory=0 MB
+Alloc=2768422688:462  16384 bytes  24 allocs  total memory=0 MB
+Alloc=2768439120:462  16384 bytes  25 allocs  total memory=0 MB
+Alloc=2768603296:462  16384 bytes  26 allocs  total memory=0 MB
+Alloc=2768619728:462  16384 bytes  27 allocs  total memory=0 MB
+Realloc=2768250224:462 (2768636160:462)  16384 bytes  total=0 MB
+Realloc=2768258464:462 (2768652592:462)  32768 bytes  total=0 MB
+Realloc=2768422688:462 (2768685408:462)  32768 bytes  total=0 MB
+Realloc=2768439120:462 (2768718224:462)  32768 bytes  total=0 MB
+Realloc=2768603296:462 (2768422688:462)  32768 bytes  total=0 MB
+Realloc=2768619728:462 (2768751040:462)  32768 bytes  total=0 MB
+Alloc=2768250224:462  8192 bytes  28 allocs  total memory=0 MB
+Alloc=2768258464:462  16384 bytes  29 allocs  total memory=0 MB
+Alloc=2768603296:462  16384 bytes  30 allocs  total memory=0 MB
+Alloc=2768619728:462  16384 bytes  31 allocs  total memory=0 MB
+Alloc=2768783856:462  16384 bytes  32 allocs  total memory=0 MB
+Alloc=2768800288:462  16384 bytes  33 allocs  total memory=0 MB
+Realloc=2768250224:462 (2768816720:462)  16384 bytes  total=0 MB
+Realloc=2768258464:462 (2768833152:462)  32768 bytes  total=0 MB
+Realloc=2768603296:462 (2768865968:462)  32768 bytes  total=0 MB
+Realloc=2768619728:462 (2768898784:462)  32768 bytes  total=0 MB
+Realloc=2768783856:462 (2768603296:462)  32768 bytes  total=0 MB
+Realloc=2768800288:462 (2768931600:462)  32768 bytes  total=0 MB
+Alloc=2768250224:462  8192 bytes  34 allocs  total memory=0 MB
+Alloc=2768258464:462  16384 bytes  35 allocs  total memory=0 MB
+Alloc=2768783856:462  16384 bytes  36 allocs  total memory=0 MB
+Alloc=2768800288:462  16384 bytes  37 allocs  total memory=0 MB
+Alloc=2768964416:462  16384 bytes  38 allocs  total memory=0 MB
+Alloc=2768980848:462  16384 bytes  39 allocs  total memory=0 MB
+Realloc=2768250224:462 (2768997280:462)  16384 bytes  total=0 MB
+Realloc=2768258464:462 (2769013712:462)  32768 bytes  total=0 MB
+Realloc=2768783856:462 (2769046528:462)  32768 bytes  total=0 MB
+Realloc=2768800288:462 (2769079344:462)  32768 bytes  total=0 MB
+Realloc=2768964416:462 (2768783856:462)  32768 bytes  total=0 MB
+Realloc=2768980848:462 (2769112160:462)  32768 bytes  total=0 MB
+Alloc=2769144976:462  8192 bytes  40 allocs  total memory=0 MB
+Alloc=2768250224:462  16384 bytes  41 allocs  total memory=0 MB
+Alloc=2768964416:462  16384 bytes  42 allocs  total memory=0 MB
+Alloc=2768980848:462  16384 bytes  43 allocs  total memory=0 MB
+Alloc=2769156208:462  16384 bytes  44 allocs  total memory=0 MB
+Alloc=2769172640:462  16384 bytes  45 allocs  total memory=1 MB
+Realloc=2769144976:462 (2769189072:462)  16384 bytes  total=1 MB
+Realloc=2768250224:462 (2763391120:462)  32768 bytes  total=1 MB
+Realloc=2768964416:462 (2763423936:462)  32768 bytes  total=1 MB
+Realloc=2768980848:462 (2763456752:462)  32768 bytes  total=1 MB
+Realloc=2769156208:462 (2768964416:462)  32768 bytes  total=1 MB
+Realloc=2769172640:462 (2763489568:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  46 allocs  total memory=1 MB
+Alloc=2763522384:462  16384 bytes  47 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  48 allocs  total memory=1 MB
+Alloc=2769156208:462  16384 bytes  49 allocs  total memory=1 MB
+Alloc=2769172640:462  16384 bytes  50 allocs  total memory=1 MB
+Alloc=2763538816:462  16384 bytes  51 allocs  total memory=1 MB
+Realloc=2769144976:462 (2763555248:462)  16384 bytes  total=1 MB
+Realloc=2763522384:462 (2763571680:462)  32768 bytes  total=1 MB
+Realloc=2768250224:462 (2763604496:462)  32768 bytes  total=1 MB
+Realloc=2769156208:462 (2763637312:462)  32768 bytes  total=1 MB
+Realloc=2769172640:462 (2763670128:462)  32768 bytes  total=1 MB
+Realloc=2763538816:462 (2769156208:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  52 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  53 allocs  total memory=1 MB
+Alloc=2763702944:462  16384 bytes  54 allocs  total memory=1 MB
+Alloc=2763522384:462  16384 bytes  55 allocs  total memory=1 MB
+Alloc=2763538816:462  16384 bytes  56 allocs  total memory=1 MB
+Alloc=2763719376:462  16384 bytes  57 allocs  total memory=1 MB
+Realloc=2769144976:462 (2763735808:462)  16384 bytes  total=1 MB
+Realloc=2768250224:462 (2763752240:462)  32768 bytes  total=1 MB
+Realloc=2763702944:462 (2763785056:462)  32768 bytes  total=1 MB
+Realloc=2763522384:462 (2763817872:462)  32768 bytes  total=1 MB
+Realloc=2763538816:462 (2763850688:462)  32768 bytes  total=1 MB
+Realloc=2763719376:462 (2763522384:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  58 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  59 allocs  total memory=1 MB
+Alloc=2763702944:462  16384 bytes  60 allocs  total memory=1 MB
+Alloc=2763719376:462  16384 bytes  61 allocs  total memory=1 MB
+Alloc=2763883504:462  16384 bytes  62 allocs  total memory=1 MB
+Alloc=2763899936:462  16384 bytes  63 allocs  total memory=1 MB
+Realloc=2769144976:462 (2763916368:462)  16384 bytes  total=1 MB
+Realloc=2768250224:462 (2763932800:462)  32768 bytes  total=1 MB
+Realloc=2763702944:462 (2763965616:462)  32768 bytes  total=1 MB
+Realloc=2763719376:462 (2763998432:462)  32768 bytes  total=1 MB
+Realloc=2763883504:462 (2763702944:462)  32768 bytes  total=1 MB
+Realloc=2763899936:462 (2764031248:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  64 allocs  total memory=1 MB
+Alloc=2764064064:462  16384 bytes  65 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  66 allocs  total memory=1 MB
+Alloc=2763883504:462  16384 bytes  67 allocs  total memory=1 MB
+Alloc=2763899936:462  16384 bytes  68 allocs  total memory=1 MB
+Alloc=2764080496:462  16384 bytes  69 allocs  total memory=1 MB
+Realloc=2769144976:462 (2764096928:462)  16384 bytes  total=1 MB
+Realloc=2764064064:462 (2764113360:462)  32768 bytes  total=1 MB
+Realloc=2768250224:462 (2764146176:462)  32768 bytes  total=1 MB
+Realloc=2763883504:462 (2764178992:462)  32768 bytes  total=1 MB
+Realloc=2763899936:462 (2764211808:462)  32768 bytes  total=1 MB
+Realloc=2764080496:462 (2763883504:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  70 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  71 allocs  total memory=1 MB
+Alloc=2764244624:462  16384 bytes  72 allocs  total memory=1 MB
+Alloc=2764064064:462  16384 bytes  73 allocs  total memory=1 MB
+Alloc=2764080496:462  16384 bytes  74 allocs  total memory=1 MB
+Alloc=2764261056:462  16384 bytes  75 allocs  total memory=1 MB
+Realloc=2769144976:462 (2764277488:462)  16384 bytes  total=1 MB
+Realloc=2768250224:462 (2764293920:462)  32768 bytes  total=1 MB
+Realloc=2764244624:462 (2764326736:462)  32768 bytes  total=1 MB
+Realloc=2764064064:462 (2764359552:462)  32768 bytes  total=1 MB
+Realloc=2764080496:462 (2769223824:462)  32768 bytes  total=1 MB
+Realloc=2764261056:462 (2764064064:462)  32768 bytes  total=1 MB
+Alloc=2769144976:462  8192 bytes  76 allocs  total memory=1 MB
+Alloc=2768250224:462  16384 bytes  77 allocs  total memory=1 MB
+Alloc=2764244624:462  16384 bytes  78 allocs  total memory=1 MB
+Alloc=2764261056:462  16384 bytes  79 allocs  total memory=2 MB
+Alloc=2764392368:462  16384 bytes  80 allocs  total memory=2 MB
+Alloc=2764408800:462  16384 bytes  81 allocs  total memory=2 MB
+Realloc=2769144976:462 (2769256640:462)  16384 bytes  total=2 MB
+Realloc=2768250224:462 (2769273072:462)  32768 bytes  total=2 MB
+Realloc=2764244624:462 (2769305888:462)  32768 bytes  total=2 MB
+Realloc=2764261056:462 (2769338704:462)  32768 bytes  total=2 MB
+Realloc=2764392368:462 (2764244624:462)  32768 bytes  total=2 MB
+Realloc=2764408800:462 (2769371520:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  82 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  83 allocs  total memory=2 MB
+Alloc=2769404336:462  16384 bytes  84 allocs  total memory=2 MB
+Alloc=2764392368:462  16384 bytes  85 allocs  total memory=2 MB
+Alloc=2764408800:462  16384 bytes  86 allocs  total memory=2 MB
+Alloc=2769420768:462  16384 bytes  87 allocs  total memory=2 MB
+Realloc=2769144976:462 (2769437200:462)  16384 bytes  total=2 MB
+Realloc=2768250224:462 (2769453632:462)  32768 bytes  total=2 MB
+Realloc=2769404336:462 (2769486448:462)  32768 bytes  total=2 MB
+Realloc=2764392368:462 (2769519264:462)  32768 bytes  total=2 MB
+Realloc=2764408800:462 (2769552080:462)  32768 bytes  total=2 MB
+Realloc=2769420768:462 (2764392368:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  88 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  89 allocs  total memory=2 MB
+Alloc=2769404336:462  16384 bytes  90 allocs  total memory=2 MB
+Alloc=2769420768:462  16384 bytes  91 allocs  total memory=2 MB
+Alloc=2769584896:462  16384 bytes  92 allocs  total memory=2 MB
+Alloc=2769601328:462  16384 bytes  93 allocs  total memory=2 MB
+Realloc=2769144976:462 (2769617760:462)  16384 bytes  total=2 MB
+Realloc=2768250224:462 (2769634192:462)  32768 bytes  total=2 MB
+Realloc=2769404336:462 (2769667008:462)  32768 bytes  total=2 MB
+Realloc=2769420768:462 (2769699824:462)  32768 bytes  total=2 MB
+Realloc=2769584896:462 (2769404336:462)  32768 bytes  total=2 MB
+Realloc=2769601328:462 (2769732640:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  94 allocs  total memory=2 MB
+Alloc=2769765456:462  16384 bytes  95 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  96 allocs  total memory=2 MB
+Alloc=2769584896:462  16384 bytes  97 allocs  total memory=2 MB
+Alloc=2769601328:462  16384 bytes  98 allocs  total memory=2 MB
+Alloc=2769781888:462  16384 bytes  99 allocs  total memory=2 MB
+Realloc=2769144976:462 (2769798320:462)  16384 bytes  total=2 MB
+Realloc=2769765456:462 (2769814752:462)  32768 bytes  total=2 MB
+Realloc=2768250224:462 (2769847568:462)  32768 bytes  total=2 MB
+Realloc=2769584896:462 (2769880384:462)  32768 bytes  total=2 MB
+Realloc=2769601328:462 (2769913200:462)  32768 bytes  total=2 MB
+Realloc=2769781888:462 (2769584896:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  100 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  101 allocs  total memory=2 MB
+Alloc=2769946016:462  16384 bytes  102 allocs  total memory=2 MB
+Alloc=2769765456:462  16384 bytes  103 allocs  total memory=2 MB
+Alloc=2769781888:462  16384 bytes  104 allocs  total memory=2 MB
+Alloc=2769962448:462  16384 bytes  105 allocs  total memory=2 MB
+Realloc=2769144976:462 (2769978880:462)  16384 bytes  total=2 MB
+Realloc=2768250224:462 (2769995312:462)  32768 bytes  total=2 MB
+Realloc=2769946016:462 (2770028128:462)  32768 bytes  total=2 MB
+Realloc=2769765456:462 (2770060944:462)  32768 bytes  total=2 MB
+Realloc=2769781888:462 (2770093760:462)  32768 bytes  total=2 MB
+Realloc=2769962448:462 (2769765456:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  106 allocs  total memory=2 MB
+Alloc=2770126576:462  16384 bytes  107 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  108 allocs  total memory=2 MB
+Alloc=2769946016:462  16384 bytes  109 allocs  total memory=2 MB
+Alloc=2769962448:462  16384 bytes  110 allocs  total memory=2 MB
+Alloc=2770143008:462  16384 bytes  111 allocs  total memory=2 MB
+Realloc=2769144976:462 (2770159440:462)  16384 bytes  total=2 MB
+Realloc=2770126576:462 (2770175872:462)  32768 bytes  total=2 MB
+Realloc=2768250224:462 (2770208688:462)  32768 bytes  total=2 MB
+Realloc=2769946016:462 (2770241504:462)  32768 bytes  total=2 MB
+Realloc=2769962448:462 (2770274320:462)  32768 bytes  total=2 MB
+Realloc=2770143008:462 (2769946016:462)  32768 bytes  total=2 MB
+Alloc=2769144976:462  8192 bytes  112 allocs  total memory=2 MB
+Alloc=2768250224:462  16384 bytes  113 allocs  total memory=3 MB
+Alloc=2770307136:462  16384 bytes  114 allocs  total memory=3 MB
+Alloc=2770126576:462  16384 bytes  115 allocs  total memory=3 MB
+Alloc=2770143008:462  16384 bytes  116 allocs  total memory=3 MB
+Alloc=2770323568:462  16384 bytes  117 allocs  total memory=3 MB
+Realloc=2769144976:462 (2770340000:462)  16384 bytes  total=3 MB
+Realloc=2768250224:462 (2770356432:462)  32768 bytes  total=3 MB
+Realloc=2770307136:462 (2770389248:462)  32768 bytes  total=3 MB
+Realloc=2770126576:462 (2770422064:462)  32768 bytes  total=3 MB
+Realloc=2770143008:462 (2770454880:462)  32768 bytes  total=3 MB
+Realloc=2770323568:462 (2770126576:462)  32768 bytes  total=3 MB
+Alloc=2769144976:462  8192 bytes  118 allocs  total memory=3 MB
+Alloc=2768250224:462  16384 bytes  119 allocs  total memory=3 MB
+Alloc=2770307136:462  16384 bytes  120 allocs  total memory=3 MB
+Alloc=2770323568:462  16384 bytes  121 allocs  total memory=3 MB
+Alloc=2770487696:462  16384 bytes  122 allocs  total memory=3 MB
+Alloc=2770504128:462  16384 bytes  123 allocs  total memory=3 MB
+Realloc=2769144976:462 (2770520560:462)  16384 bytes  total=3 MB
+Realloc=2768250224:462 (2770536992:462)  32768 bytes  total=3 MB
+Realloc=2770307136:462 (2770569808:462)  32768 bytes  total=3 MB
+Realloc=2770323568:462 (2770602624:462)  32768 bytes  total=3 MB
+Realloc=2770487696:462 (2770307136:462)  32768 bytes  total=3 MB
+Realloc=2770504128:462 (2770635440:462)  32768 bytes  total=3 MB
+Alloc=2769144976:462  8192 bytes  124 allocs  total memory=3 MB
+Alloc=2770668256:462  16384 bytes  125 allocs  total memory=3 MB
+Alloc=2768250224:462  16384 bytes  126 allocs  total memory=3 MB
+Alloc=2770487696:462  16384 bytes  127 allocs  total memory=3 MB
+Alloc=2770504128:462  16384 bytes  128 allocs  total memory=3 MB
+Alloc=2770684688:462  16384 bytes  129 allocs  total memory=3 MB
+Realloc=2769144976:462 (2770701120:462)  16384 bytes  total=3 MB
+Realloc=2770668256:462 (2770717552:462)  32768 bytes  total=3 MB
+Realloc=2768250224:462 (2770750368:462)  32768 bytes  total=3 MB
+Realloc=2770487696:462 (2770783184:462)  32768 bytes  total=3 MB
+Realloc=2770504128:462 (2770816000:462)  32768 bytes  total=3 MB
+Realloc=2770684688:462 (2770487696:462)  32768 bytes  total=3 MB
+Alloc=2769144976:462  8192 bytes  130 allocs  total memory=3 MB
+Alloc=2768250224:462  16384 bytes  131 allocs  total memory=3 MB
+Alloc=2770848816:462  16384 bytes  132 allocs  total memory=3 MB
+Alloc=2770668256:462  16384 bytes  133 allocs  total memory=3 MB
+Alloc=2770684688:462  16384 bytes  134 allocs  total memory=3 MB
+Alloc=2770865248:462  16384 bytes  135 allocs  total memory=3 MB
+Realloc=2769144976:462 (2770881680:462)  16384 bytes  total=3 MB
+Realloc=2768250224:462 (2770898112:462)  32768 bytes  total=3 MB
+Realloc=2770848816:462 (2770930928:462)  32768 bytes  total=3 MB
+Realloc=2770668256:462 (2770963744:462)  32768 bytes  total=3 MB
+Realloc=2770684688:462 (2770996560:462)  32768 bytes  total=3 MB
+Realloc=2770865248:462 (2770668256:462)  32768 bytes  total=3 MB
+Alloc=2769144976:462  8192 bytes  136 allocs  total memory=3 MB
+Alloc=2771029376:462  16384 bytes  137 allocs  total memory=3 MB
+Alloc=2768250224:462  16384 bytes  138 allocs  total memory=3 MB
+Alloc=2770848816:462  16384 bytes  139 allocs  total memory=3 MB
+Alloc=2770865248:462  16384 bytes  140 allocs  total memory=3 MB
+Alloc=2771045808:462  16384 bytes  141 allocs  total memory=3 MB
+Realloc=2769144976:462 (2771062240:462)  16384 bytes  total=3 MB
+Realloc=2771029376:462 (2771078672:462)  32768 bytes  total=3 MB
+Realloc=2768250224:462 (2771111488:462)  32768 bytes  total=3 MB
+Realloc=2770848816:462 (2771144304:462)  32768 bytes  total=3 MB
+Realloc=2770865248:462 (2771177120:462)  32768 bytes  total=3 MB
+Realloc=2771045808:462 (2770848816:462)  32768 bytes  total=3 MB
+Alloc=2769144976:462  8192 bytes  142 allocs  total memory=3 MB
+Alloc=2768250224:462  16384 bytes  143 allocs  total memory=3 MB
+Alloc=2771209936:462  16384 bytes  144 allocs  total memory=3 MB
+Alloc=2771029376:462  16384 bytes  145 allocs  total memory=3 MB
+Alloc=2771045808:462  16384 bytes  146 allocs  total memory=3 MB
+Alloc=2771226368:462  16384 bytes  147 allocs  total memory=3 MB
+Realloc=2769144976:462 (2771242800:462)  16384 bytes  total=3 MB
+Realloc=2768250224:462 (2771259232:462)  32768 bytes  total=3 MB
+Realloc=2771209936:462 (2771320976:462)  32768 bytes  total=3 MB
+Realloc=2771029376:462 (2771353792:462)  32768 bytes  total=3 MB
+Realloc=2771045808:462 (2771386608:462)  32768 bytes  total=4 MB
+Realloc=2771226368:462 (2771029376:462)  32768 bytes  total=4 MB
+Alloc=2769205504:462  8192 bytes  148 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  149 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  150 allocs  total memory=4 MB
+Alloc=2771209936:462  16384 bytes  151 allocs  total memory=4 MB
+Alloc=2771226368:462  16384 bytes  152 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  153 allocs  total memory=4 MB
+Realloc=2769205504:462 (2771435856:462)  16384 bytes  total=4 MB
+Realloc=2771292048:462 (2771452288:462)  32768 bytes  total=4 MB
+Realloc=2768250224:462 (2771485104:462)  32768 bytes  total=4 MB
+Realloc=2771209936:462 (2771517920:462)  32768 bytes  total=4 MB
+Realloc=2771226368:462 (2771550736:462)  32768 bytes  total=4 MB
+Realloc=2771419424:462 (2771209936:462)  32768 bytes  total=4 MB
+Alloc=2769205504:462  8192 bytes  154 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  155 allocs  total memory=4 MB
+Alloc=2771583552:462  16384 bytes  156 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  157 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  158 allocs  total memory=4 MB
+Alloc=2771599984:462  16384 bytes  159 allocs  total memory=4 MB
+Realloc=2769205504:462 (2771616416:462)  16384 bytes  total=4 MB
+Realloc=2771419424:462 (2771632848:462)  32768 bytes  total=4 MB
+Realloc=2771583552:462 (2771665664:462)  32768 bytes  total=4 MB
+Realloc=2771292048:462 (2771698480:462)  32768 bytes  total=4 MB
+Realloc=2768250224:462 (2771731296:462)  32768 bytes  total=4 MB
+Realloc=2771599984:462 (2771764112:462)  32768 bytes  total=4 MB
+Alloc=2769205504:462  8192 bytes  160 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  161 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  162 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  163 allocs  total memory=4 MB
+Alloc=2771796928:462  16384 bytes  164 allocs  total memory=4 MB
+Alloc=2771583552:462  16384 bytes  165 allocs  total memory=4 MB
+Realloc=2769205504:462 (2771599984:462)  16384 bytes  total=4 MB
+Realloc=2771419424:462 (2771813360:462)  32768 bytes  total=4 MB
+Realloc=2771292048:462 (2771846176:462)  32768 bytes  total=4 MB
+Realloc=2768250224:462 (2771878992:462)  32768 bytes  total=4 MB
+Realloc=2771796928:462 (2771911808:462)  32768 bytes  total=4 MB
+Realloc=2771583552:462 (2771944624:462)  32768 bytes  total=4 MB
+Alloc=2771986240:462  8192 bytes  166 allocs  total memory=4 MB
+Alloc=2771583552:462  16384 bytes  167 allocs  total memory=4 MB
+Alloc=2771796928:462  16384 bytes  168 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  169 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  170 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  171 allocs  total memory=4 MB
+Realloc=2771986240:462 (2772108528:462)  16384 bytes  total=4 MB
+Realloc=2771583552:462 (2772124960:462)  32768 bytes  total=4 MB
+Realloc=2771796928:462 (2772157776:462)  32768 bytes  total=4 MB
+Realloc=2771419424:462 (2772190592:462)  32768 bytes  total=4 MB
+Realloc=2771292048:462 (2772223408:462)  32768 bytes  total=4 MB
+Realloc=2768250224:462 (2772256224:462)  32768 bytes  total=4 MB
+Alloc=2772038560:462  8192 bytes  172 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  173 allocs  total memory=4 MB
+Alloc=2771796928:462  16384 bytes  174 allocs  total memory=4 MB
+Alloc=2771583552:462  16384 bytes  175 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  176 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  177 allocs  total memory=4 MB
+Realloc=2772038560:462 (2772289040:462)  16384 bytes  total=4 MB
+Realloc=2771419424:462 (2772305472:462)  32768 bytes  total=4 MB
+Realloc=2771796928:462 (2772338288:462)  32768 bytes  total=4 MB
+Realloc=2771583552:462 (2772371104:462)  32768 bytes  total=4 MB
+Realloc=2771292048:462 (2772403920:462)  32768 bytes  total=4 MB
+Realloc=2768250224:462 (2772436736:462)  32768 bytes  total=4 MB
+Alloc=2771994960:462  8192 bytes  178 allocs  total memory=4 MB
+Alloc=2771583552:462  16384 bytes  179 allocs  total memory=4 MB
+Alloc=2771796928:462  16384 bytes  180 allocs  total memory=4 MB
+Alloc=2771419424:462  16384 bytes  181 allocs  total memory=4 MB
+Alloc=2771292048:462  16384 bytes  182 allocs  total memory=4 MB
+Alloc=2768250224:462  16384 bytes  183 allocs  total memory=4 MB
+Realloc=2771994960:462 (2772469552:462)  16384 bytes  total=4 MB
+Realloc=2771583552:462 (2772485984:462)  32768 bytes  total=4 MB
+Realloc=2771796928:462 (2772518800:462)  32768 bytes  total=5 MB
+Realloc=2771419424:462 (2772551616:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2772584432:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2772617248:462)  32768 bytes  total=5 MB
+Alloc=2772029840:462  8192 bytes  184 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  185 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  186 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  187 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  188 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  189 allocs  total memory=5 MB
+Realloc=2772029840:462 (2772650064:462)  16384 bytes  total=5 MB
+Realloc=2771419424:462 (2772666496:462)  32768 bytes  total=5 MB
+Realloc=2771796928:462 (2772699312:462)  32768 bytes  total=5 MB
+Realloc=2771583552:462 (2772732128:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2772764944:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2772797760:462)  32768 bytes  total=5 MB
+Alloc=2772012400:462  8192 bytes  190 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  191 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  192 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  193 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  194 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  195 allocs  total memory=5 MB
+Realloc=2772012400:462 (2772830576:462)  16384 bytes  total=5 MB
+Realloc=2771583552:462 (2772847008:462)  32768 bytes  total=5 MB
+Realloc=2771796928:462 (2772879824:462)  32768 bytes  total=5 MB
+Realloc=2771419424:462 (2772912640:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2772945456:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2772978272:462)  32768 bytes  total=5 MB
+Alloc=2771986240:462  8192 bytes  196 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  197 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  198 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  199 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  200 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  201 allocs  total memory=5 MB
+Realloc=2771986240:462 (2773011088:462)  16384 bytes  total=5 MB
+Realloc=2771419424:462 (2773027520:462)  32768 bytes  total=5 MB
+Realloc=2771796928:462 (2773060336:462)  32768 bytes  total=5 MB
+Realloc=2771583552:462 (2773093152:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2773125968:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2773158784:462)  32768 bytes  total=5 MB
+Alloc=2772003680:462  8192 bytes  202 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  203 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  204 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  205 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  206 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  207 allocs  total memory=5 MB
+Realloc=2772003680:462 (2773191600:462)  16384 bytes  total=5 MB
+Realloc=2771583552:462 (2773208032:462)  32768 bytes  total=5 MB
+Realloc=2771796928:462 (2773240848:462)  32768 bytes  total=5 MB
+Realloc=2771419424:462 (2773273664:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2773306480:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2773339296:462)  32768 bytes  total=5 MB
+Alloc=2771986240:462  8192 bytes  208 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  209 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  210 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  211 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  212 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  213 allocs  total memory=5 MB
+Realloc=2771986240:462 (2773372112:462)  16384 bytes  total=5 MB
+Realloc=2771419424:462 (2773388544:462)  32768 bytes  total=5 MB
+Realloc=2771796928:462 (2773421360:462)  32768 bytes  total=5 MB
+Realloc=2771583552:462 (2773454176:462)  32768 bytes  total=5 MB
+Realloc=2771292048:462 (2773486992:462)  32768 bytes  total=5 MB
+Realloc=2768250224:462 (2773519808:462)  32768 bytes  total=5 MB
+Alloc=2771977520:462  8192 bytes  214 allocs  total memory=5 MB
+Alloc=2771583552:462  16384 bytes  215 allocs  total memory=5 MB
+Alloc=2771796928:462  16384 bytes  216 allocs  total memory=5 MB
+Alloc=2771419424:462  16384 bytes  217 allocs  total memory=5 MB
+Alloc=2771292048:462  16384 bytes  218 allocs  total memory=5 MB
+Alloc=2768250224:462  16384 bytes  219 allocs  total memory=5 MB
+Realloc=2771977520:462 (2773552624:462)  16384 bytes  total=6 MB
+Realloc=2771583552:462 (2773569056:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2773601872:462)  32768 bytes  total=6 MB
+Realloc=2771419424:462 (2773634688:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2773667504:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2773700320:462)  32768 bytes  total=6 MB
+Alloc=2772021120:462  8192 bytes  220 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  221 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  222 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  223 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  224 allocs  total memory=6 MB
+Alloc=2768250224:462  16384 bytes  225 allocs  total memory=6 MB
+Realloc=2772021120:462 (2773733136:462)  16384 bytes  total=6 MB
+Realloc=2771419424:462 (2773749568:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2773782384:462)  32768 bytes  total=6 MB
+Realloc=2771583552:462 (2773815200:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2773848016:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2773880832:462)  32768 bytes  total=6 MB
+Alloc=2771977520:462  8192 bytes  226 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  227 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  228 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  229 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  230 allocs  total memory=6 MB
+Alloc=2768250224:462  16384 bytes  231 allocs  total memory=6 MB
+Realloc=2771977520:462 (2773913648:462)  16384 bytes  total=6 MB
+Realloc=2771583552:462 (2773930080:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2773962896:462)  32768 bytes  total=6 MB
+Realloc=2771419424:462 (2773995712:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2774028528:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2774061344:462)  32768 bytes  total=6 MB
+Alloc=2771994960:462  8192 bytes  232 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  233 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  234 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  235 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  236 allocs  total memory=6 MB
+Alloc=2768250224:462  16384 bytes  237 allocs  total memory=6 MB
+Realloc=2771994960:462 (2774094160:462)  16384 bytes  total=6 MB
+Realloc=2771419424:462 (2774110592:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2774143408:462)  32768 bytes  total=6 MB
+Realloc=2771583552:462 (2774176224:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2774209040:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2774241856:462)  32768 bytes  total=6 MB
+Alloc=2772021120:462  8192 bytes  238 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  239 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  240 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  241 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  242 allocs  total memory=6 MB
+Alloc=2768250224:462  16384 bytes  243 allocs  total memory=6 MB
+Realloc=2772021120:462 (2774274672:462)  16384 bytes  total=6 MB
+Realloc=2771583552:462 (2774291104:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2774323920:462)  32768 bytes  total=6 MB
+Realloc=2771419424:462 (2774356736:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2774389552:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2774422368:462)  32768 bytes  total=6 MB
+Alloc=2772021120:462  8192 bytes  244 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  245 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  246 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  247 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  248 allocs  total memory=6 MB
+Alloc=2768250224:462  16384 bytes  249 allocs  total memory=6 MB
+Realloc=2772021120:462 (2774455184:462)  16384 bytes  total=6 MB
+Realloc=2771419424:462 (2774471616:462)  32768 bytes  total=6 MB
+Realloc=2771796928:462 (2774504432:462)  32768 bytes  total=6 MB
+Realloc=2771583552:462 (2774537248:462)  32768 bytes  total=6 MB
+Realloc=2771292048:462 (2774570064:462)  32768 bytes  total=6 MB
+Realloc=2768250224:462 (2774602880:462)  32768 bytes  total=6 MB
+Alloc=2771994960:462  8192 bytes  250 allocs  total memory=6 MB
+Alloc=2771583552:462  16384 bytes  251 allocs  total memory=6 MB
+Alloc=2771796928:462  16384 bytes  252 allocs  total memory=6 MB
+Alloc=2771419424:462  16384 bytes  253 allocs  total memory=6 MB
+Alloc=2771292048:462  16384 bytes  254 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  255 allocs  total memory=7 MB
+Realloc=2771994960:462 (2774635696:462)  16384 bytes  total=7 MB
+Realloc=2771583552:462 (2774652128:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2774684944:462)  32768 bytes  total=7 MB
+Realloc=2771419424:462 (2774717760:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2774750576:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2774783392:462)  32768 bytes  total=7 MB
+Alloc=2772003680:462  8192 bytes  256 allocs  total memory=7 MB
+Alloc=2771419424:462  16384 bytes  257 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  258 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  259 allocs  total memory=7 MB
+Alloc=2771292048:462  16384 bytes  260 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  261 allocs  total memory=7 MB
+Realloc=2772003680:462 (2774816208:462)  16384 bytes  total=7 MB
+Realloc=2771419424:462 (2774832640:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2774865456:462)  32768 bytes  total=7 MB
+Realloc=2771583552:462 (2774898272:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2774931088:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2774963904:462)  32768 bytes  total=7 MB
+Alloc=2772012400:462  8192 bytes  262 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  263 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  264 allocs  total memory=7 MB
+Alloc=2771419424:462  16384 bytes  265 allocs  total memory=7 MB
+Alloc=2771292048:462  16384 bytes  266 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  267 allocs  total memory=7 MB
+Realloc=2772012400:462 (2774996720:462)  16384 bytes  total=7 MB
+Realloc=2771583552:462 (2775013152:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2775045968:462)  32768 bytes  total=7 MB
+Realloc=2771419424:462 (2775078784:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2775111600:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2775144416:462)  32768 bytes  total=7 MB
+Alloc=2771986240:462  8192 bytes  268 allocs  total memory=7 MB
+Alloc=2771419424:462  16384 bytes  269 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  270 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  271 allocs  total memory=7 MB
+Alloc=2771292048:462  16384 bytes  272 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  273 allocs  total memory=7 MB
+Realloc=2771986240:462 (2775177232:462)  16384 bytes  total=7 MB
+Realloc=2771419424:462 (2775193664:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2775226480:462)  32768 bytes  total=7 MB
+Realloc=2771583552:462 (2775259296:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2775292112:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2775324928:462)  32768 bytes  total=7 MB
+Alloc=2772021120:462  8192 bytes  274 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  275 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  276 allocs  total memory=7 MB
+Alloc=2771419424:462  16384 bytes  277 allocs  total memory=7 MB
+Alloc=2771292048:462  16384 bytes  278 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  279 allocs  total memory=7 MB
+Realloc=2772021120:462 (2775357744:462)  16384 bytes  total=7 MB
+Realloc=2771583552:462 (2775374176:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2775406992:462)  32768 bytes  total=7 MB
+Realloc=2771419424:462 (2775439808:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2775472624:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2775515280:462)  32768 bytes  total=7 MB
+Alloc=2771994960:462  8192 bytes  280 allocs  total memory=7 MB
+Alloc=2771419424:462  16384 bytes  281 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  282 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  283 allocs  total memory=7 MB
+Alloc=2771292048:462  16384 bytes  284 allocs  total memory=7 MB
+Alloc=2768250224:462  16384 bytes  285 allocs  total memory=7 MB
+Realloc=2771994960:462 (2775548096:462)  16384 bytes  total=7 MB
+Realloc=2771419424:462 (2775564528:462)  32768 bytes  total=7 MB
+Realloc=2771796928:462 (2775597344:462)  32768 bytes  total=7 MB
+Realloc=2771583552:462 (2775630160:462)  32768 bytes  total=7 MB
+Realloc=2771292048:462 (2775662976:462)  32768 bytes  total=7 MB
+Realloc=2768250224:462 (2775695792:462)  32768 bytes  total=7 MB
+Alloc=2772029840:462  8192 bytes  286 allocs  total memory=7 MB
+Alloc=2771583552:462  16384 bytes  287 allocs  total memory=7 MB
+Alloc=2771796928:462  16384 bytes  288 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  289 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  290 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  291 allocs  total memory=8 MB
+Realloc=2772029840:462 (2775728608:462)  16384 bytes  total=8 MB
+Realloc=2771583552:462 (2775745040:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2775777856:462)  32768 bytes  total=8 MB
+Realloc=2771419424:462 (2775810672:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2775843488:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2775876304:462)  32768 bytes  total=8 MB
+Alloc=2772021120:462  8192 bytes  292 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  293 allocs  total memory=8 MB
+Alloc=2771796928:462  16384 bytes  294 allocs  total memory=8 MB
+Alloc=2771583552:462  16384 bytes  295 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  296 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  297 allocs  total memory=8 MB
+Realloc=2772021120:462 (2775909120:462)  16384 bytes  total=8 MB
+Realloc=2771419424:462 (2775925552:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2775958368:462)  32768 bytes  total=8 MB
+Realloc=2771583552:462 (2775991184:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2776024000:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2776056816:462)  32768 bytes  total=8 MB
+Alloc=2772038560:462  8192 bytes  298 allocs  total memory=8 MB
+Alloc=2771583552:462  16384 bytes  299 allocs  total memory=8 MB
+Alloc=2771796928:462  16384 bytes  300 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  301 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  302 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  303 allocs  total memory=8 MB
+Realloc=2772038560:462 (2776089632:462)  16384 bytes  total=8 MB
+Realloc=2771583552:462 (2776106064:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2776138880:462)  32768 bytes  total=8 MB
+Realloc=2771419424:462 (2776171696:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2776204512:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2776237328:462)  32768 bytes  total=8 MB
+Alloc=2771977520:462  8192 bytes  304 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  305 allocs  total memory=8 MB
+Alloc=2771796928:462  16384 bytes  306 allocs  total memory=8 MB
+Alloc=2771583552:462  16384 bytes  307 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  308 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  309 allocs  total memory=8 MB
+Realloc=2771977520:462 (2776270144:462)  16384 bytes  total=8 MB
+Realloc=2771419424:462 (2776286576:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2776319392:462)  32768 bytes  total=8 MB
+Realloc=2771583552:462 (2776352208:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2776385024:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2776417840:462)  32768 bytes  total=8 MB
+Alloc=2772003680:462  8192 bytes  310 allocs  total memory=8 MB
+Alloc=2771583552:462  16384 bytes  311 allocs  total memory=8 MB
+Alloc=2771796928:462  16384 bytes  312 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  313 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  314 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  315 allocs  total memory=8 MB
+Realloc=2772003680:462 (2776450656:462)  16384 bytes  total=8 MB
+Realloc=2771583552:462 (2776467088:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2776499904:462)  32768 bytes  total=8 MB
+Realloc=2771419424:462 (2776532720:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2776565536:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2776598352:462)  32768 bytes  total=8 MB
+Alloc=2772029840:462  8192 bytes  316 allocs  total memory=8 MB
+Alloc=2771419424:462  16384 bytes  317 allocs  total memory=8 MB
+Alloc=2771796928:462  16384 bytes  318 allocs  total memory=8 MB
+Alloc=2771583552:462  16384 bytes  319 allocs  total memory=8 MB
+Alloc=2771292048:462  16384 bytes  320 allocs  total memory=8 MB
+Alloc=2768250224:462  16384 bytes  321 allocs  total memory=8 MB
+Realloc=2772029840:462 (2776631168:462)  16384 bytes  total=8 MB
+Realloc=2771419424:462 (2776647600:462)  32768 bytes  total=8 MB
+Realloc=2771796928:462 (2776680416:462)  32768 bytes  total=8 MB
+Realloc=2771583552:462 (2776713232:462)  32768 bytes  total=8 MB
+Realloc=2771292048:462 (2776746048:462)  32768 bytes  total=8 MB
+Realloc=2768250224:462 (2776778864:462)  32768 bytes  total=9 MB
+Alloc=2772038560:462  8192 bytes  322 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  323 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  324 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  325 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  326 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  327 allocs  total memory=9 MB
+Realloc=2772038560:462 (2776811680:462)  16384 bytes  total=9 MB
+Realloc=2771583552:462 (2776828112:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2776860928:462)  32768 bytes  total=9 MB
+Realloc=2771419424:462 (2776893744:462)  32768 bytes  total=9 MB
+Realloc=2771292048:462 (2776926560:462)  32768 bytes  total=9 MB
+Realloc=2768250224:462 (2776959376:462)  32768 bytes  total=9 MB
+Alloc=2771977520:462  8192 bytes  328 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  329 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  330 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  331 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  332 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  333 allocs  total memory=9 MB
+Realloc=2771977520:462 (2776992192:462)  16384 bytes  total=9 MB
+Realloc=2771419424:462 (2777008624:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2777041440:462)  32768 bytes  total=9 MB
+Realloc=2771583552:462 (2777074256:462)  32768 bytes  total=9 MB
+Realloc=2771292048:462 (2777107072:462)  32768 bytes  total=9 MB
+Realloc=2768250224:462 (2777139888:462)  32768 bytes  total=9 MB
+Alloc=2771986240:462  8192 bytes  334 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  335 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  336 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  337 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  338 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  339 allocs  total memory=9 MB
+Realloc=2771986240:462 (2777172704:462)  16384 bytes  total=9 MB
+Realloc=2771583552:462 (2777189136:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2777221952:462)  32768 bytes  total=9 MB
+Realloc=2771419424:462 (2777254768:462)  32768 bytes  total=9 MB
+Realloc=2771292048:462 (2777287584:462)  32768 bytes  total=9 MB
+Realloc=2768250224:462 (2777320400:462)  32768 bytes  total=9 MB
+Alloc=2771986240:462  8192 bytes  340 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  341 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  342 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  343 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  344 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  345 allocs  total memory=9 MB
+Realloc=2771986240:462 (2777353216:462)  16384 bytes  total=9 MB
+Realloc=2771419424:462 (2777369648:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2777402464:462)  32768 bytes  total=9 MB
+Realloc=2771583552:462 (2777435280:462)  32768 bytes  total=9 MB
+Realloc=2771292048:462 (2777468096:462)  32768 bytes  total=9 MB
+Realloc=2768250224:462 (2777500912:462)  32768 bytes  total=9 MB
+Alloc=2771994960:462  8192 bytes  346 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  347 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  348 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  349 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  350 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  351 allocs  total memory=9 MB
+Realloc=2771994960:462 (2777533728:462)  16384 bytes  total=9 MB
+Realloc=2771583552:462 (2777550160:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2777582976:462)  32768 bytes  total=9 MB
+Realloc=2771419424:462 (2777615792:462)  32768 bytes  total=9 MB
+Realloc=2771292048:462 (2777648608:462)  32768 bytes  total=9 MB
+Realloc=2768250224:462 (2777681424:462)  32768 bytes  total=9 MB
+Alloc=2771994960:462  8192 bytes  352 allocs  total memory=9 MB
+Alloc=2771419424:462  16384 bytes  353 allocs  total memory=9 MB
+Alloc=2771796928:462  16384 bytes  354 allocs  total memory=9 MB
+Alloc=2771583552:462  16384 bytes  355 allocs  total memory=9 MB
+Alloc=2771292048:462  16384 bytes  356 allocs  total memory=9 MB
+Alloc=2768250224:462  16384 bytes  357 allocs  total memory=9 MB
+Realloc=2771994960:462 (2777714240:462)  16384 bytes  total=9 MB
+Realloc=2771419424:462 (2777730672:462)  32768 bytes  total=9 MB
+Realloc=2771796928:462 (2777763488:462)  32768 bytes  total=9 MB
+Realloc=2771583552:462 (2777796304:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2777829120:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2777861936:462)  32768 bytes  total=10 MB
+Alloc=2771994960:462  8192 bytes  358 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  359 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  360 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  361 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  362 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  363 allocs  total memory=10 MB
+Realloc=2771994960:462 (2777894752:462)  16384 bytes  total=10 MB
+Realloc=2771583552:462 (2777911184:462)  32768 bytes  total=10 MB
+Realloc=2771796928:462 (2777944000:462)  32768 bytes  total=10 MB
+Realloc=2771419424:462 (2777976816:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2778009632:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2778042448:462)  32768 bytes  total=10 MB
+Alloc=2771994960:462  8192 bytes  364 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  365 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  366 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  367 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  368 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  369 allocs  total memory=10 MB
+Realloc=2771994960:462 (2778075264:462)  16384 bytes  total=10 MB
+Realloc=2771419424:462 (2778091696:462)  32768 bytes  total=10 MB
+Realloc=2771796928:462 (2778124512:462)  32768 bytes  total=10 MB
+Realloc=2771583552:462 (2778157328:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2778190144:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2778222960:462)  32768 bytes  total=10 MB
+Alloc=2772029840:462  8192 bytes  370 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  371 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  372 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  373 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  374 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  375 allocs  total memory=10 MB
+Realloc=2772029840:462 (2778255776:462)  16384 bytes  total=10 MB
+Realloc=2771583552:462 (2778272208:462)  32768 bytes  total=10 MB
+Realloc=2771796928:462 (2778305024:462)  32768 bytes  total=10 MB
+Realloc=2771419424:462 (2778337840:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2778370656:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2778403472:462)  32768 bytes  total=10 MB
+Alloc=2772012400:462  8192 bytes  376 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  377 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  378 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  379 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  380 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  381 allocs  total memory=10 MB
+Realloc=2772012400:462 (2778436288:462)  16384 bytes  total=10 MB
+Realloc=2771419424:462 (2778452720:462)  32768 bytes  total=10 MB
+Realloc=2771796928:462 (2778485536:462)  32768 bytes  total=10 MB
+Realloc=2771583552:462 (2778518352:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2778551168:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2778583984:462)  32768 bytes  total=10 MB
+Alloc=2771986240:462  8192 bytes  382 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  383 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  384 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  385 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  386 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  387 allocs  total memory=10 MB
+Realloc=2771986240:462 (2778616800:462)  16384 bytes  total=10 MB
+Realloc=2771583552:462 (2778633232:462)  32768 bytes  total=10 MB
+Realloc=2771796928:462 (2778666048:462)  32768 bytes  total=10 MB
+Realloc=2771419424:462 (2778698864:462)  32768 bytes  total=10 MB
+Realloc=2771292048:462 (2778731680:462)  32768 bytes  total=10 MB
+Realloc=2768250224:462 (2778764496:462)  32768 bytes  total=10 MB
+Alloc=2772021120:462  8192 bytes  388 allocs  total memory=10 MB
+Alloc=2771419424:462  16384 bytes  389 allocs  total memory=10 MB
+Alloc=2771796928:462  16384 bytes  390 allocs  total memory=10 MB
+Alloc=2771583552:462  16384 bytes  391 allocs  total memory=10 MB
+Alloc=2771292048:462  16384 bytes  392 allocs  total memory=10 MB
+Alloc=2768250224:462  16384 bytes  393 allocs  total memory=10 MB
+Realloc=2772021120:462 (2778797312:462)  16384 bytes  total=10 MB
+Realloc=2771419424:462 (2778813744:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2778846560:462)  32768 bytes  total=11 MB
+Realloc=2771583552:462 (2778879376:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2778912192:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2778945008:462)  32768 bytes  total=11 MB
+Alloc=2772038560:462  8192 bytes  394 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  395 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  396 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  397 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  398 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  399 allocs  total memory=11 MB
+Realloc=2772038560:462 (2778977824:462)  16384 bytes  total=11 MB
+Realloc=2771583552:462 (2778994256:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2779027072:462)  32768 bytes  total=11 MB
+Realloc=2771419424:462 (2779059888:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2779092704:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2779125520:462)  32768 bytes  total=11 MB
+Alloc=2771994960:462  8192 bytes  400 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  401 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  402 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  403 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  404 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  405 allocs  total memory=11 MB
+Realloc=2771994960:462 (2779158336:462)  16384 bytes  total=11 MB
+Realloc=2771419424:462 (2779174768:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2779207584:462)  32768 bytes  total=11 MB
+Realloc=2771583552:462 (2779240400:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2779273216:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2779306032:462)  32768 bytes  total=11 MB
+Alloc=2772012400:462  8192 bytes  406 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  407 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  408 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  409 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  410 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  411 allocs  total memory=11 MB
+Realloc=2772012400:462 (2779338848:462)  16384 bytes  total=11 MB
+Realloc=2771583552:462 (2779355280:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2779388096:462)  32768 bytes  total=11 MB
+Realloc=2771419424:462 (2779420912:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2779453728:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2779486544:462)  32768 bytes  total=11 MB
+Alloc=2771994960:462  8192 bytes  412 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  413 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  414 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  415 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  416 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  417 allocs  total memory=11 MB
+Realloc=2771994960:462 (2779519360:462)  16384 bytes  total=11 MB
+Realloc=2771419424:462 (2779535792:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2779568608:462)  32768 bytes  total=11 MB
+Realloc=2771583552:462 (2779601424:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2779634240:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2779667056:462)  32768 bytes  total=11 MB
+Alloc=2771986240:462  8192 bytes  418 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  419 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  420 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  421 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  422 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  423 allocs  total memory=11 MB
+Realloc=2771986240:462 (2779699872:462)  16384 bytes  total=11 MB
+Realloc=2771583552:462 (2779716304:462)  32768 bytes  total=11 MB
+Realloc=2771796928:462 (2779749120:462)  32768 bytes  total=11 MB
+Realloc=2771419424:462 (2779781936:462)  32768 bytes  total=11 MB
+Realloc=2771292048:462 (2779814752:462)  32768 bytes  total=11 MB
+Realloc=2768250224:462 (2779847568:462)  32768 bytes  total=11 MB
+Alloc=2772029840:462  8192 bytes  424 allocs  total memory=11 MB
+Alloc=2771419424:462  16384 bytes  425 allocs  total memory=11 MB
+Alloc=2771796928:462  16384 bytes  426 allocs  total memory=11 MB
+Alloc=2771583552:462  16384 bytes  427 allocs  total memory=11 MB
+Alloc=2771292048:462  16384 bytes  428 allocs  total memory=11 MB
+Alloc=2768250224:462  16384 bytes  429 allocs  total memory=12 MB
+Realloc=2772029840:462 (2779880384:462)  16384 bytes  total=12 MB
+Realloc=2771419424:462 (2779896816:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2779929632:462)  32768 bytes  total=12 MB
+Realloc=2771583552:462 (2779962448:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2779995264:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780028080:462)  32768 bytes  total=12 MB
+Alloc=2771977520:462  8192 bytes  430 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  431 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  432 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  433 allocs  total memory=12 MB
+Alloc=2771292048:462  16384 bytes  434 allocs  total memory=12 MB
+Alloc=2768250224:462  16384 bytes  435 allocs  total memory=12 MB
+Realloc=2771977520:462 (2780060896:462)  16384 bytes  total=12 MB
+Realloc=2771583552:462 (2780077328:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2780110144:462)  32768 bytes  total=12 MB
+Realloc=2771419424:462 (2780142960:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2780175776:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780208592:462)  32768 bytes  total=12 MB
+Alloc=2772038560:462  8192 bytes  436 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  437 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  438 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  439 allocs  total memory=12 MB
+Alloc=2771292048:462  16384 bytes  440 allocs  total memory=12 MB
+Alloc=2768250224:462  16384 bytes  441 allocs  total memory=12 MB
+Realloc=2772038560:462 (2780241408:462)  16384 bytes  total=12 MB
+Realloc=2771419424:462 (2780257840:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2780290656:462)  32768 bytes  total=12 MB
+Realloc=2771583552:462 (2780323472:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2780356288:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780389104:462)  32768 bytes  total=12 MB
+Alloc=2772012400:462  8192 bytes  442 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  443 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  444 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  445 allocs  total memory=12 MB
+Alloc=2771292048:462  16384 bytes  446 allocs  total memory=12 MB
+Alloc=2768250224:462  16384 bytes  447 allocs  total memory=12 MB
+Realloc=2772012400:462 (2780421920:462)  16384 bytes  total=12 MB
+Realloc=2771583552:462 (2780438352:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2780471168:462)  32768 bytes  total=12 MB
+Realloc=2771419424:462 (2780503984:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2780536800:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780569616:462)  32768 bytes  total=12 MB
+Alloc=2772012400:462  8192 bytes  448 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  449 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  450 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  451 allocs  total memory=12 MB
+Alloc=2771292048:462  16384 bytes  452 allocs  total memory=12 MB
+Alloc=2768250224:462  16384 bytes  453 allocs  total memory=12 MB
+Realloc=2772012400:462 (2780602432:462)  16384 bytes  total=12 MB
+Realloc=2771419424:462 (2780618864:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2780651680:462)  32768 bytes  total=12 MB
+Realloc=2771583552:462 (2780684496:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2780717312:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780750128:462)  32768 bytes  total=12 MB
+Alloc=2772021120:462  8192 bytes  454 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  455 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  456 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  457 allocs  total memory=12 MB
+Alloc=2771292048:462  16384 bytes  458 allocs  total memory=12 MB
+Alloc=2768250224:462  16384 bytes  459 allocs  total memory=12 MB
+Realloc=2772021120:462 (2780782944:462)  16384 bytes  total=12 MB
+Realloc=2771583552:462 (2780799376:462)  32768 bytes  total=12 MB
+Realloc=2771796928:462 (2780832192:462)  32768 bytes  total=12 MB
+Realloc=2771419424:462 (2780865008:462)  32768 bytes  total=12 MB
+Realloc=2771292048:462 (2780897824:462)  32768 bytes  total=12 MB
+Realloc=2768250224:462 (2780930640:462)  32768 bytes  total=12 MB
+Alloc=2771994960:462  8192 bytes  460 allocs  total memory=12 MB
+Alloc=2771419424:462  16384 bytes  461 allocs  total memory=12 MB
+Alloc=2771796928:462  16384 bytes  462 allocs  total memory=12 MB
+Alloc=2771583552:462  16384 bytes  463 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  464 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  465 allocs  total memory=13 MB
+Realloc=2771994960:462 (2780963456:462)  16384 bytes  total=13 MB
+Realloc=2771419424:462 (2780979888:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781012704:462)  32768 bytes  total=13 MB
+Realloc=2771583552:462 (2781045520:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781078336:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2781111152:462)  32768 bytes  total=13 MB
+Alloc=2771977520:462  8192 bytes  466 allocs  total memory=13 MB
+Alloc=2771583552:462  16384 bytes  467 allocs  total memory=13 MB
+Alloc=2771796928:462  16384 bytes  468 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  469 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  470 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  471 allocs  total memory=13 MB
+Realloc=2771977520:462 (2781143968:462)  16384 bytes  total=13 MB
+Realloc=2771583552:462 (2781160400:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781193216:462)  32768 bytes  total=13 MB
+Realloc=2771419424:462 (2781226032:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781258848:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2781291664:462)  32768 bytes  total=13 MB
+Alloc=2772012400:462  8192 bytes  472 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  473 allocs  total memory=13 MB
+Alloc=2771796928:462  16384 bytes  474 allocs  total memory=13 MB
+Alloc=2771583552:462  16384 bytes  475 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  476 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  477 allocs  total memory=13 MB
+Realloc=2772012400:462 (2781324480:462)  16384 bytes  total=13 MB
+Realloc=2771419424:462 (2781340912:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781373728:462)  32768 bytes  total=13 MB
+Realloc=2771583552:462 (2781406544:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781439360:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2781472176:462)  32768 bytes  total=13 MB
+Alloc=2771994960:462  8192 bytes  478 allocs  total memory=13 MB
+Alloc=2771583552:462  16384 bytes  479 allocs  total memory=13 MB
+Alloc=2771796928:462  16384 bytes  480 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  481 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  482 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  483 allocs  total memory=13 MB
+Realloc=2771994960:462 (2781504992:462)  16384 bytes  total=13 MB
+Realloc=2771583552:462 (2781521424:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781554240:462)  32768 bytes  total=13 MB
+Realloc=2771419424:462 (2781587056:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781619872:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2781652688:462)  32768 bytes  total=13 MB
+Alloc=2771977520:462  8192 bytes  484 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  485 allocs  total memory=13 MB
+Alloc=2771796928:462  16384 bytes  486 allocs  total memory=13 MB
+Alloc=2771583552:462  16384 bytes  487 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  488 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  489 allocs  total memory=13 MB
+Realloc=2771977520:462 (2781685504:462)  16384 bytes  total=13 MB
+Realloc=2771419424:462 (2781701936:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781734752:462)  32768 bytes  total=13 MB
+Realloc=2771583552:462 (2781767568:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781800384:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2781833200:462)  32768 bytes  total=13 MB
+Alloc=2771986240:462  8192 bytes  490 allocs  total memory=13 MB
+Alloc=2771583552:462  16384 bytes  491 allocs  total memory=13 MB
+Alloc=2771796928:462  16384 bytes  492 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  493 allocs  total memory=13 MB
+Alloc=2771292048:462  16384 bytes  494 allocs  total memory=13 MB
+Alloc=2768250224:462  16384 bytes  495 allocs  total memory=13 MB
+Realloc=2771986240:462 (2781866016:462)  16384 bytes  total=13 MB
+Realloc=2771583552:462 (2781882448:462)  32768 bytes  total=13 MB
+Realloc=2771796928:462 (2781915264:462)  32768 bytes  total=13 MB
+Realloc=2771419424:462 (2781948080:462)  32768 bytes  total=13 MB
+Realloc=2771292048:462 (2781980896:462)  32768 bytes  total=13 MB
+Realloc=2768250224:462 (2782013712:462)  32768 bytes  total=13 MB
+Alloc=2772012400:462  8192 bytes  496 allocs  total memory=13 MB
+Alloc=2771419424:462  16384 bytes  497 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  498 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  499 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  500 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  501 allocs  total memory=14 MB
+Realloc=2772012400:462 (2782046528:462)  16384 bytes  total=14 MB
+Realloc=2771419424:462 (2782062960:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782095776:462)  32768 bytes  total=14 MB
+Realloc=2771583552:462 (2782128592:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2782161408:462)  32768 bytes  total=14 MB
+Realloc=2768250224:462 (2782194224:462)  32768 bytes  total=14 MB
+Alloc=2771994960:462  8192 bytes  502 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  503 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  504 allocs  total memory=14 MB
+Alloc=2771419424:462  16384 bytes  505 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  506 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  507 allocs  total memory=14 MB
+Realloc=2771994960:462 (2782227040:462)  16384 bytes  total=14 MB
+Realloc=2771583552:462 (2782243472:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782276288:462)  32768 bytes  total=14 MB
+Realloc=2771419424:462 (2782309104:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2782341920:462)  32768 bytes  total=14 MB
+Realloc=2768250224:462 (2782374736:462)  32768 bytes  total=14 MB
+Alloc=2772012400:462  8192 bytes  508 allocs  total memory=14 MB
+Alloc=2771419424:462  16384 bytes  509 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  510 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  511 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  512 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  513 allocs  total memory=14 MB
+Realloc=2772012400:462 (2782407552:462)  16384 bytes  total=14 MB
+Realloc=2771419424:462 (2782423984:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782456800:462)  32768 bytes  total=14 MB
+Realloc=2771583552:462 (2782489616:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2782522432:462)  32768 bytes  total=14 MB
+Realloc=2768250224:462 (2782555248:462)  32768 bytes  total=14 MB
+Alloc=2772029840:462  8192 bytes  514 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  515 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  516 allocs  total memory=14 MB
+Alloc=2771419424:462  16384 bytes  517 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  518 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  519 allocs  total memory=14 MB
+Realloc=2772029840:462 (2782588064:462)  16384 bytes  total=14 MB
+Realloc=2771583552:462 (2782604496:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782637312:462)  32768 bytes  total=14 MB
+Realloc=2771419424:462 (2782670128:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2782702944:462)  32768 bytes  total=14 MB
+Realloc=2768250224:462 (2782735760:462)  32768 bytes  total=14 MB
+Alloc=2771994960:462  8192 bytes  520 allocs  total memory=14 MB
+Alloc=2771419424:462  16384 bytes  521 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  522 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  523 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  524 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  525 allocs  total memory=14 MB
+Realloc=2771994960:462 (2782768576:462)  16384 bytes  total=14 MB
+Realloc=2771419424:462 (2782785008:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782817824:462)  32768 bytes  total=14 MB
+Realloc=2771583552:462 (2782850640:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2782883456:462)  32768 bytes  total=14 MB
+Realloc=2768250224:462 (2782916272:462)  32768 bytes  total=14 MB
+Alloc=2772021120:462  8192 bytes  526 allocs  total memory=14 MB
+Alloc=2771583552:462  16384 bytes  527 allocs  total memory=14 MB
+Alloc=2771796928:462  16384 bytes  528 allocs  total memory=14 MB
+Alloc=2771419424:462  16384 bytes  529 allocs  total memory=14 MB
+Alloc=2771292048:462  16384 bytes  530 allocs  total memory=14 MB
+Alloc=2768250224:462  16384 bytes  531 allocs  total memory=14 MB
+Realloc=2772021120:462 (2782949088:462)  16384 bytes  total=14 MB
+Realloc=2771583552:462 (2782965520:462)  32768 bytes  total=14 MB
+Realloc=2771796928:462 (2782998336:462)  32768 bytes  total=14 MB
+Realloc=2771419424:462 (2783031152:462)  32768 bytes  total=14 MB
+Realloc=2771292048:462 (2783063968:462)  32768 bytes  total=15 MB
+Realloc=2768250224:462 (2783096784:462)  32768 bytes  total=15 MB
+Alloc=2771994960:462  8192 bytes  532 allocs  total memory=15 MB
+Alloc=2771419424:462  16384 bytes  533 allocs  total memory=15 MB
+Alloc=2771796928:462  16384 bytes  534 allocs  total memory=15 MB
+Alloc=2771583552:462  16384 bytes  535 allocs  total memory=15 MB
+Alloc=2783129600:462  16384 bytes  536 allocs  total memory=15 MB
+Alloc=2771292048:462  16384 bytes  537 allocs  total memory=15 MB
+Realloc=2771994960:462 (2768250224:462)  16384 bytes  total=15 MB
+Realloc=2771419424:462 (2783146032:462)  32768 bytes  total=15 MB
+Realloc=2771796928:462 (2783178848:462)  32768 bytes  total=15 MB
+Realloc=2771583552:462 (2783211664:462)  32768 bytes  total=15 MB
+Realloc=2783129600:462 (2783244480:462)  32768 bytes  total=15 MB
+Realloc=2771292048:462 (2783277296:462)  32768 bytes  total=15 MB
+Alloc=2772012400:462  8192 bytes  538 allocs  total memory=15 MB
+Alloc=2783129600:462  16384 bytes  539 allocs  total memory=15 MB
+Alloc=2771583552:462  16384 bytes  540 allocs  total memory=15 MB
+Alloc=2771796928:462  16384 bytes  541 allocs  total memory=15 MB
+Alloc=2771419424:462  16384 bytes  542 allocs  total memory=15 MB
+Alloc=2771292048:462  16384 bytes  543 allocs  total memory=15 MB
+Realloc=2772012400:462 (2783310112:462)  16384 bytes  total=15 MB
+Realloc=2783129600:462 (2783326544:462)  32768 bytes  total=15 MB
+Realloc=2771583552:462 (2783359360:462)  32768 bytes  total=15 MB
+Realloc=2771796928:462 (2783392176:462)  32768 bytes  total=15 MB
+Realloc=2771419424:462 (2783424992:462)  32768 bytes  total=15 MB
+Realloc=2771292048:462 (2783457808:462)  32768 bytes  total=15 MB
+Alloc=2771977520:462  8192 bytes  544 allocs  total memory=15 MB
+Alloc=2771419424:462  16384 bytes  545 allocs  total memory=15 MB
+Alloc=2771796928:462  16384 bytes  546 allocs  total memory=15 MB
+Alloc=2771583552:462  16384 bytes  547 allocs  total memory=15 MB
+Alloc=2783129600:462  16384 bytes  548 allocs  total memory=15 MB
+Alloc=2771292048:462  16384 bytes  549 allocs  total memory=15 MB
+Realloc=2771977520:462 (2783490624:462)  16384 bytes  total=15 MB
+Realloc=2771419424:462 (2783507056:462)  32768 bytes  total=15 MB
+Realloc=2771796928:462 (2783539872:462)  32768 bytes  total=15 MB
+Realloc=2771583552:462 (2783572688:462)  32768 bytes  total=15 MB
+Realloc=2783129600:462 (2783605504:462)  32768 bytes  total=15 MB
+Realloc=2771292048:462 (2783638320:462)  32768 bytes  total=15 MB
+Alloc=2772029840:462  8192 bytes  550 allocs  total memory=15 MB
+Alloc=2783129600:462  16384 bytes  551 allocs  total memory=15 MB
+Alloc=2771583552:462  16384 bytes  552 allocs  total memory=15 MB
+Alloc=2771796928:462  16384 bytes  553 allocs  total memory=15 MB
+Alloc=2771419424:462  16384 bytes  554 allocs  total memory=15 MB
+Alloc=2771292048:462  16384 bytes  555 allocs  total memory=15 MB
+Realloc=2772029840:462 (2783671136:462)  16384 bytes  total=15 MB
+Realloc=2783129600:462 (2783687568:462)  32768 bytes  total=15 MB
+Realloc=2771583552:462 (2783720384:462)  32768 bytes  total=15 MB
+Realloc=2771796928:462 (2783753200:462)  32768 bytes  total=15 MB
+Realloc=2771419424:462 (2783786016:462)  32768 bytes  total=15 MB
+Realloc=2771292048:462 (2783818832:462)  32768 bytes  total=15 MB
+Alloc=2772029840:462  8192 bytes  556 allocs  total memory=15 MB
+Alloc=2771419424:462  16384 bytes  557 allocs  total memory=15 MB
+Alloc=2771796928:462  16384 bytes  558 allocs  total memory=15 MB
+Alloc=2771583552:462  16384 bytes  559 allocs  total memory=15 MB
+Alloc=2783129600:462  16384 bytes  560 allocs  total memory=15 MB
+Alloc=2771292048:462  16384 bytes  561 allocs  total memory=15 MB
+Alloc=2772038560:462  8192 bytes  562 allocs  total memory=15 MB
+Alloc=2783851648:462  16384 bytes  563 allocs  total memory=15 MB
+Alloc=2783868080:462  16384 bytes  564 allocs  total memory=15 MB
+Alloc=2783903888:462  16384 bytes  565 allocs  total memory=15 MB
+Alloc=2783920320:462  16384 bytes  566 allocs  total memory=15 MB
+Alloc=2783936752:462  16384 bytes  567 allocs  total memory=15 MB
+Realloc=2772038560:462 (2783953184:462)  16384 bytes  total=15 MB
+Realloc=2783851648:462 (2783969616:462)  32768 bytes  total=15 MB
+Realloc=2783868080:462 (2784002432:462)  32768 bytes  total=15 MB
+Realloc=2783903888:462 (2783851648:462)  32768 bytes  total=15 MB
+Realloc=2783920320:462 (2784035248:462)  32768 bytes  total=15 MB
+Realloc=2783936752:462 (2783903888:462)  32768 bytes  total=15 MB
+Alloc=2772021120:462  8192 bytes  568 allocs  total memory=15 MB
+Alloc=2783936704:462  16384 bytes  569 allocs  total memory=15 MB
+Alloc=2784068064:462  16384 bytes  570 allocs  total memory=16 MB
+Alloc=2784084496:462  16384 bytes  571 allocs  total memory=16 MB
+Alloc=2784100928:462  16384 bytes  572 allocs  total memory=16 MB
+Alloc=2784117360:462  16384 bytes  573 allocs  total memory=16 MB
+Realloc=2772021120:462 (2784133792:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2784150224:462)  32768 bytes  total=16 MB
+Realloc=2784068064:462 (2784183040:462)  32768 bytes  total=16 MB
+Realloc=2784084496:462 (2784215856:462)  32768 bytes  total=16 MB
+Realloc=2784100928:462 (2784068064:462)  32768 bytes  total=16 MB
+Realloc=2784117360:462 (2784248672:462)  32768 bytes  total=16 MB
+Alloc=2771994960:462  8192 bytes  574 allocs  total memory=16 MB
+Alloc=2783936704:462  16384 bytes  575 allocs  total memory=16 MB
+Alloc=2784281488:462  16384 bytes  576 allocs  total memory=16 MB
+Alloc=2784100880:462  16384 bytes  577 allocs  total memory=16 MB
+Alloc=2784117312:462  16384 bytes  578 allocs  total memory=16 MB
+Alloc=2784297920:462  16384 bytes  579 allocs  total memory=16 MB
+Realloc=2771994960:462 (2784314352:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2784330784:462)  32768 bytes  total=16 MB
+Realloc=2784281488:462 (2784363600:462)  32768 bytes  total=16 MB
+Realloc=2784100880:462 (2784396416:462)  32768 bytes  total=16 MB
+Realloc=2784117312:462 (2784429232:462)  32768 bytes  total=16 MB
+Realloc=2784297920:462 (2784100880:462)  32768 bytes  total=16 MB
+Alloc=2772021120:462  8192 bytes  580 allocs  total memory=16 MB
+Alloc=2783936704:462  16384 bytes  581 allocs  total memory=16 MB
+Alloc=2784281488:462  16384 bytes  582 allocs  total memory=16 MB
+Alloc=2784297920:462  16384 bytes  583 allocs  total memory=16 MB
+Alloc=2784462048:462  16384 bytes  584 allocs  total memory=16 MB
+Alloc=2784478480:462  16384 bytes  585 allocs  total memory=16 MB
+Realloc=2772021120:462 (2784494912:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2784511344:462)  32768 bytes  total=16 MB
+Realloc=2784281488:462 (2784544160:462)  32768 bytes  total=16 MB
+Realloc=2784297920:462 (2784576976:462)  32768 bytes  total=16 MB
+Realloc=2784462048:462 (2784281488:462)  32768 bytes  total=16 MB
+Realloc=2784478480:462 (2784609792:462)  32768 bytes  total=16 MB
+Alloc=2772012400:462  8192 bytes  586 allocs  total memory=16 MB
+Alloc=2783936704:462  16384 bytes  587 allocs  total memory=16 MB
+Alloc=2784642608:462  16384 bytes  588 allocs  total memory=16 MB
+Alloc=2784462048:462  16384 bytes  589 allocs  total memory=16 MB
+Alloc=2784478480:462  16384 bytes  590 allocs  total memory=16 MB
+Alloc=2784659040:462  16384 bytes  591 allocs  total memory=16 MB
+Realloc=2772012400:462 (2784675472:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2784691904:462)  32768 bytes  total=16 MB
+Realloc=2784642608:462 (2784724720:462)  32768 bytes  total=16 MB
+Realloc=2784462048:462 (2784757536:462)  32768 bytes  total=16 MB
+Realloc=2784478480:462 (2784790352:462)  32768 bytes  total=16 MB
+Realloc=2784659040:462 (2784462048:462)  32768 bytes  total=16 MB
+Alloc=2771977520:462  8192 bytes  592 allocs  total memory=16 MB
+Alloc=2783936704:462  16384 bytes  593 allocs  total memory=16 MB
+Alloc=2784823168:462  16384 bytes  594 allocs  total memory=16 MB
+Alloc=2784642608:462  16384 bytes  595 allocs  total memory=16 MB
+Alloc=2784659040:462  16384 bytes  596 allocs  total memory=16 MB
+Alloc=2784839600:462  16384 bytes  597 allocs  total memory=16 MB
+Realloc=2771977520:462 (2784856032:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2784872464:462)  32768 bytes  total=16 MB
+Realloc=2784823168:462 (2784905280:462)  32768 bytes  total=16 MB
+Realloc=2784642608:462 (2784938096:462)  32768 bytes  total=16 MB
+Realloc=2784659040:462 (2784970912:462)  32768 bytes  total=16 MB
+Realloc=2784839600:462 (2784642608:462)  32768 bytes  total=16 MB
+Alloc=2771977520:462  8192 bytes  598 allocs  total memory=16 MB
+Alloc=2783936704:462  16384 bytes  599 allocs  total memory=16 MB
+Alloc=2785003728:462  16384 bytes  600 allocs  total memory=16 MB
+Alloc=2784823168:462  16384 bytes  601 allocs  total memory=16 MB
+Alloc=2784839600:462  16384 bytes  602 allocs  total memory=16 MB
+Alloc=2785020160:462  16384 bytes  603 allocs  total memory=16 MB
+Realloc=2771977520:462 (2785036592:462)  16384 bytes  total=16 MB
+Realloc=2783936704:462 (2785053024:462)  32768 bytes  total=16 MB
+Realloc=2785003728:462 (2785085840:462)  32768 bytes  total=16 MB
+Realloc=2784823168:462 (2785118656:462)  32768 bytes  total=16 MB
+Realloc=2784839600:462 (2785151472:462)  32768 bytes  total=16 MB
+Realloc=2785020160:462 (2784823168:462)  32768 bytes  total=16 MB
+Alloc=2771986240:462  8192 bytes  604 allocs  total memory=17 MB
+Alloc=2783936704:462  16384 bytes  605 allocs  total memory=17 MB
+Alloc=2785184288:462  16384 bytes  606 allocs  total memory=17 MB
+Alloc=2785003728:462  16384 bytes  607 allocs  total memory=17 MB
+Alloc=2785020160:462  16384 bytes  608 allocs  total memory=17 MB
+Alloc=2785200720:462  16384 bytes  609 allocs  total memory=17 MB
+Realloc=2771986240:462 (2785217152:462)  16384 bytes  total=17 MB
+Realloc=2783936704:462 (2785233584:462)  32768 bytes  total=17 MB
+Realloc=2785184288:462 (2785266400:462)  32768 bytes  total=17 MB
+Realloc=2785003728:462 (2785299216:462)  32768 bytes  total=17 MB
+Realloc=2785020160:462 (2785332032:462)  32768 bytes  total=17 MB
+Realloc=2785200720:462 (2785003728:462)  32768 bytes  total=17 MB
+Free=2768139248:462  608 allocs  total memory=17 MB
+Free=2768135104:462  607 allocs  total memory=17 MB
+Alloc=2783936704:462  15632 bytes  608 allocs  total memory=17 MB
+Alloc=2785184288:462  15632 bytes  609 allocs  total memory=17 MB
+Alloc=2785199968:462  15632 bytes  610 allocs  total memory=17 MB
+Alloc=2785364848:462  15632 bytes  611 allocs  total memory=17 MB
+Alloc=2800492624:462  1563200 bytes  612 allocs  total memory=18 MB
+Alloc=2785380528:462  80000 bytes  613 allocs  total memory=18 MB
+Alloc=2785460576:462  81600 bytes  614 allocs  total memory=18 MB
+Alloc=2783952384:462  400 bytes  615 allocs  total memory=18 MB
+Alloc=2785542224:462  15632 bytes  616 allocs  total memory=18 MB
+Alloc=2785557904:462  15632 bytes  617 allocs  total memory=18 MB
+Alloc=2785573584:462  15632 bytes  618 allocs  total memory=18 MB
+Alloc=2785589264:462  15632 bytes  619 allocs  total memory=18 MB
+Alloc=2785604944:462  15632 bytes  620 allocs  total memory=18 MB
+Alloc=2785620624:462  15632 bytes  621 allocs  total memory=18 MB
+Alloc=2785636304:462  15632 bytes  622 allocs  total memory=18 MB
+Alloc=2785651984:462  15632 bytes  623 allocs  total memory=18 MB
+Alloc=2785667664:462  15632 bytes  624 allocs  total memory=19 MB
+Alloc=2785683344:462  15632 bytes  625 allocs  total memory=19 MB
+Alloc=2785699024:462  15632 bytes  626 allocs  total memory=19 MB
+Alloc=2785714704:462  15632 bytes  627 allocs  total memory=19 MB
+Alloc=2785730384:462  15632 bytes  628 allocs  total memory=19 MB
+Alloc=2785857360:462  15632 bytes  629 allocs  total memory=19 MB
+Free=2768274992:462  628 allocs  total memory=19 MB
+Free=2768291424:462  627 allocs  total memory=19 MB
+Free=2768324240:462  626 allocs  total memory=18 MB
+Free=2768184592:462  625 allocs  total memory=18 MB
+Free=2768357056:462  624 allocs  total memory=18 MB
+Free=2768217408:462  623 allocs  total memory=18 MB
+Free=2768455600:462  622 allocs  total memory=18 MB
+Free=2768472032:462  621 allocs  total memory=18 MB
+Free=2768504848:462  620 allocs  total memory=18 MB
+Free=2768537664:462  619 allocs  total memory=18 MB
+Free=2768389872:462  618 allocs  total memory=18 MB
+Free=2768570480:462  617 allocs  total memory=18 MB
+Free=2768636160:462  616 allocs  total memory=18 MB
+Free=2768652592:462  615 allocs  total memory=18 MB
+Free=2768685408:462  614 allocs  total memory=18 MB
+Free=2768718224:462  613 allocs  total memory=18 MB
+Free=2768422688:462  612 allocs  total memory=18 MB
+Free=2768751040:462  611 allocs  total memory=18 MB
+Free=2768816720:462  610 allocs  total memory=18 MB
+Free=2768833152:462  609 allocs  total memory=18 MB
+Free=2768865968:462  608 allocs  total memory=18 MB
+Free=2768898784:462  607 allocs  total memory=18 MB
+Free=2768603296:462  606 allocs  total memory=18 MB
+Free=2768931600:462  605 allocs  total memory=18 MB
+Free=2768997280:462  604 allocs  total memory=18 MB
+Free=2769013712:462  603 allocs  total memory=18 MB
+Free=2769046528:462  602 allocs  total memory=18 MB
+Free=2769079344:462  601 allocs  total memory=18 MB
+Free=2768783856:462  600 allocs  total memory=18 MB
+Free=2769112160:462  599 allocs  total memory=18 MB
+Free=2769189072:462  598 allocs  total memory=18 MB
+Free=2763391120:462  597 allocs  total memory=18 MB
+Free=2763423936:462  596 allocs  total memory=18 MB
+Free=2763456752:462  595 allocs  total memory=18 MB
+Free=2768964416:462  594 allocs  total memory=18 MB
+Free=2763489568:462  593 allocs  total memory=18 MB
+Free=2763555248:462  592 allocs  total memory=18 MB
+Free=2763571680:462  591 allocs  total memory=17 MB
+Free=2763604496:462  590 allocs  total memory=17 MB
+Free=2763637312:462  589 allocs  total memory=17 MB
+Free=2763670128:462  588 allocs  total memory=17 MB
+Free=2769156208:462  587 allocs  total memory=17 MB
+Free=2763735808:462  586 allocs  total memory=17 MB
+Free=2763752240:462  585 allocs  total memory=17 MB
+Free=2763785056:462  584 allocs  total memory=17 MB
+Free=2763817872:462  583 allocs  total memory=17 MB
+Free=2763850688:462  582 allocs  total memory=17 MB
+Free=2763522384:462  581 allocs  total memory=17 MB
+Free=2763916368:462  580 allocs  total memory=17 MB
+Free=2763932800:462  579 allocs  total memory=17 MB
+Free=2763965616:462  578 allocs  total memory=17 MB
+Free=2763998432:462  577 allocs  total memory=17 MB
+Free=2763702944:462  576 allocs  total memory=17 MB
+Free=2764031248:462  575 allocs  total memory=17 MB
+Free=2764096928:462  574 allocs  total memory=17 MB
+Free=2764113360:462  573 allocs  total memory=17 MB
+Free=2764146176:462  572 allocs  total memory=17 MB
+Free=2764178992:462  571 allocs  total memory=17 MB
+Free=2764211808:462  570 allocs  total memory=17 MB
+Free=2763883504:462  569 allocs  total memory=17 MB
+Free=2764277488:462  568 allocs  total memory=17 MB
+Free=2764293920:462  567 allocs  total memory=17 MB
+Free=2764326736:462  566 allocs  total memory=17 MB
+Free=2764359552:462  565 allocs  total memory=17 MB
+Free=2769223824:462  564 allocs  total memory=17 MB
+Free=2764064064:462  563 allocs  total memory=17 MB
+Free=2769256640:462  562 allocs  total memory=17 MB
+Free=2769273072:462  561 allocs  total memory=17 MB
+Free=2769305888:462  560 allocs  total memory=17 MB
+Free=2769338704:462  559 allocs  total memory=17 MB
+Free=2764244624:462  558 allocs  total memory=17 MB
+Free=2769371520:462  557 allocs  total memory=17 MB
+Free=2769437200:462  556 allocs  total memory=16 MB
+Free=2769453632:462  555 allocs  total memory=16 MB
+Free=2769486448:462  554 allocs  total memory=16 MB
+Free=2769519264:462  553 allocs  total memory=16 MB
+Free=2769552080:462  552 allocs  total memory=16 MB
+Free=2764392368:462  551 allocs  total memory=16 MB
+Free=2769617760:462  550 allocs  total memory=16 MB
+Free=2769634192:462  549 allocs  total memory=16 MB
+Free=2769667008:462  548 allocs  total memory=16 MB
+Free=2769699824:462  547 allocs  total memory=16 MB
+Free=2769404336:462  546 allocs  total memory=16 MB
+Free=2769732640:462  545 allocs  total memory=16 MB
+Free=2769798320:462  544 allocs  total memory=16 MB
+Free=2769814752:462  543 allocs  total memory=16 MB
+Free=2769847568:462  542 allocs  total memory=16 MB
+Free=2769880384:462  541 allocs  total memory=16 MB
+Free=2769913200:462  540 allocs  total memory=16 MB
+Free=2769584896:462  539 allocs  total memory=16 MB
+Free=2769978880:462  538 allocs  total memory=16 MB
+Free=2769995312:462  537 allocs  total memory=16 MB
+Free=2770028128:462  536 allocs  total memory=16 MB
+Free=2770060944:462  535 allocs  total memory=16 MB
+Free=2770093760:462  534 allocs  total memory=16 MB
+Free=2769765456:462  533 allocs  total memory=16 MB
+Free=2770159440:462  532 allocs  total memory=16 MB
+Free=2770175872:462  531 allocs  total memory=16 MB
+Free=2770208688:462  530 allocs  total memory=16 MB
+Free=2770241504:462  529 allocs  total memory=16 MB
+Free=2770274320:462  528 allocs  total memory=16 MB
+Free=2769946016:462  527 allocs  total memory=16 MB
+Free=2770340000:462  526 allocs  total memory=16 MB
+Free=2770356432:462  525 allocs  total memory=16 MB
+Free=2770389248:462  524 allocs  total memory=16 MB
+Free=2770422064:462  523 allocs  total memory=16 MB
+Free=2770454880:462  522 allocs  total memory=16 MB
+Free=2770126576:462  521 allocs  total memory=15 MB
+Free=2770520560:462  520 allocs  total memory=15 MB
+Free=2770536992:462  519 allocs  total memory=15 MB
+Free=2770569808:462  518 allocs  total memory=15 MB
+Free=2770602624:462  517 allocs  total memory=15 MB
+Free=2770307136:462  516 allocs  total memory=15 MB
+Free=2770635440:462  515 allocs  total memory=15 MB
+Free=2770701120:462  514 allocs  total memory=15 MB
+Free=2770717552:462  513 allocs  total memory=15 MB
+Free=2770750368:462  512 allocs  total memory=15 MB
+Free=2770783184:462  511 allocs  total memory=15 MB
+Free=2770816000:462  510 allocs  total memory=15 MB
+Free=2770487696:462  509 allocs  total memory=15 MB
+Free=2770881680:462  508 allocs  total memory=15 MB
+Free=2770898112:462  507 allocs  total memory=15 MB
+Free=2770930928:462  506 allocs  total memory=15 MB
+Free=2770963744:462  505 allocs  total memory=15 MB
+Free=2770996560:462  504 allocs  total memory=15 MB
+Free=2770668256:462  503 allocs  total memory=15 MB
+Free=2771062240:462  502 allocs  total memory=15 MB
+Free=2771078672:462  501 allocs  total memory=15 MB
+Free=2771111488:462  500 allocs  total memory=15 MB
+Free=2771144304:462  499 allocs  total memory=15 MB
+Free=2771177120:462  498 allocs  total memory=15 MB
+Free=2770848816:462  497 allocs  total memory=15 MB
+Free=2771242800:462  496 allocs  total memory=15 MB
+Free=2771259232:462  495 allocs  total memory=15 MB
+Free=2771320976:462  494 allocs  total memory=15 MB
+Free=2771353792:462  493 allocs  total memory=15 MB
+Free=2771386608:462  492 allocs  total memory=15 MB
+Free=2771029376:462  491 allocs  total memory=15 MB
+Free=2771435856:462  490 allocs  total memory=15 MB
+Free=2771452288:462  489 allocs  total memory=15 MB
+Free=2771485104:462  488 allocs  total memory=15 MB
+Free=2771517920:462  487 allocs  total memory=15 MB
+Free=2771550736:462  486 allocs  total memory=14 MB
+Free=2771209936:462  485 allocs  total memory=14 MB
+Free=2771616416:462  484 allocs  total memory=14 MB
+Free=2771632848:462  483 allocs  total memory=14 MB
+Free=2771665664:462  482 allocs  total memory=14 MB
+Free=2771698480:462  481 allocs  total memory=14 MB
+Free=2771731296:462  480 allocs  total memory=14 MB
+Free=2771764112:462  479 allocs  total memory=14 MB
+Free=2771599984:462  478 allocs  total memory=14 MB
+Free=2771813360:462  477 allocs  total memory=14 MB
+Free=2771846176:462  476 allocs  total memory=14 MB
+Free=2771878992:462  475 allocs  total memory=14 MB
+Free=2771911808:462  474 allocs  total memory=14 MB
+Free=2771944624:462  473 allocs  total memory=14 MB
+Free=2772108528:462  472 allocs  total memory=14 MB
+Free=2772124960:462  471 allocs  total memory=14 MB
+Free=2772157776:462  470 allocs  total memory=14 MB
+Free=2772190592:462  469 allocs  total memory=14 MB
+Free=2772223408:462  468 allocs  total memory=14 MB
+Free=2772256224:462  467 allocs  total memory=14 MB
+Free=2772289040:462  466 allocs  total memory=14 MB
+Free=2772305472:462  465 allocs  total memory=14 MB
+Free=2772338288:462  464 allocs  total memory=14 MB
+Free=2772371104:462  463 allocs  total memory=14 MB
+Free=2772403920:462  462 allocs  total memory=14 MB
+Free=2772436736:462  461 allocs  total memory=14 MB
+Free=2772469552:462  460 allocs  total memory=14 MB
+Free=2772485984:462  459 allocs  total memory=14 MB
+Free=2772518800:462  458 allocs  total memory=14 MB
+Free=2772551616:462  457 allocs  total memory=14 MB
+Free=2772584432:462  456 allocs  total memory=14 MB
+Free=2772617248:462  455 allocs  total memory=14 MB
+Free=2772650064:462  454 allocs  total memory=14 MB
+Free=2772666496:462  453 allocs  total memory=14 MB
+Free=2772699312:462  452 allocs  total memory=14 MB
+Free=2772732128:462  451 allocs  total memory=13 MB
+Free=2772764944:462  450 allocs  total memory=13 MB
+Free=2772797760:462  449 allocs  total memory=13 MB
+Free=2772830576:462  448 allocs  total memory=13 MB
+Free=2772847008:462  447 allocs  total memory=13 MB
+Free=2772879824:462  446 allocs  total memory=13 MB
+Free=2772912640:462  445 allocs  total memory=13 MB
+Free=2772945456:462  444 allocs  total memory=13 MB
+Free=2772978272:462  443 allocs  total memory=13 MB
+Free=2773011088:462  442 allocs  total memory=13 MB
+Free=2773027520:462  441 allocs  total memory=13 MB
+Free=2773060336:462  440 allocs  total memory=13 MB
+Free=2773093152:462  439 allocs  total memory=13 MB
+Free=2773125968:462  438 allocs  total memory=13 MB
+Free=2773158784:462  437 allocs  total memory=13 MB
+Free=2773191600:462  436 allocs  total memory=13 MB
+Free=2773208032:462  435 allocs  total memory=13 MB
+Free=2773240848:462  434 allocs  total memory=13 MB
+Free=2773273664:462  433 allocs  total memory=13 MB
+Free=2773306480:462  432 allocs  total memory=13 MB
+Free=2773339296:462  431 allocs  total memory=13 MB
+Free=2773372112:462  430 allocs  total memory=13 MB
+Free=2773388544:462  429 allocs  total memory=13 MB
+Free=2773421360:462  428 allocs  total memory=13 MB
+Free=2773454176:462  427 allocs  total memory=13 MB
+Free=2773486992:462  426 allocs  total memory=13 MB
+Free=2773519808:462  425 allocs  total memory=13 MB
+Free=2773552624:462  424 allocs  total memory=13 MB
+Free=2773569056:462  423 allocs  total memory=13 MB
+Free=2773601872:462  422 allocs  total memory=13 MB
+Free=2773634688:462  421 allocs  total memory=13 MB
+Free=2773667504:462  420 allocs  total memory=13 MB
+Free=2773700320:462  419 allocs  total memory=13 MB
+Free=2773733136:462  418 allocs  total memory=13 MB
+Free=2773749568:462  417 allocs  total memory=13 MB
+Free=2773782384:462  416 allocs  total memory=12 MB
+Free=2773815200:462  415 allocs  total memory=12 MB
+Free=2773848016:462  414 allocs  total memory=12 MB
+Free=2773880832:462  413 allocs  total memory=12 MB
+Free=2773913648:462  412 allocs  total memory=12 MB
+Free=2773930080:462  411 allocs  total memory=12 MB
+Free=2773962896:462  410 allocs  total memory=12 MB
+Free=2773995712:462  409 allocs  total memory=12 MB
+Free=2774028528:462  408 allocs  total memory=12 MB
+Free=2774061344:462  407 allocs  total memory=12 MB
+Free=2774094160:462  406 allocs  total memory=12 MB
+Free=2774110592:462  405 allocs  total memory=12 MB
+Free=2774143408:462  404 allocs  total memory=12 MB
+Free=2774176224:462  403 allocs  total memory=12 MB
+Free=2774209040:462  402 allocs  total memory=12 MB
+Free=2774241856:462  401 allocs  total memory=12 MB
+Free=2774274672:462  400 allocs  total memory=12 MB
+Free=2774291104:462  399 allocs  total memory=12 MB
+Free=2774323920:462  398 allocs  total memory=12 MB
+Free=2774356736:462  397 allocs  total memory=12 MB
+Free=2774389552:462  396 allocs  total memory=12 MB
+Free=2774422368:462  395 allocs  total memory=12 MB
+Free=2774455184:462  394 allocs  total memory=12 MB
+Free=2774471616:462  393 allocs  total memory=12 MB
+Free=2774504432:462  392 allocs  total memory=12 MB
+Free=2774537248:462  391 allocs  total memory=12 MB
+Free=2774570064:462  390 allocs  total memory=12 MB
+Free=2774602880:462  389 allocs  total memory=12 MB
+Free=2774635696:462  388 allocs  total memory=12 MB
+Free=2774652128:462  387 allocs  total memory=12 MB
+Free=2774684944:462  386 allocs  total memory=12 MB
+Free=2774717760:462  385 allocs  total memory=12 MB
+Free=2774750576:462  384 allocs  total memory=12 MB
+Free=2774783392:462  383 allocs  total memory=12 MB
+Free=2774816208:462  382 allocs  total memory=12 MB
+Free=2774832640:462  381 allocs  total memory=11 MB
+Free=2774865456:462  380 allocs  total memory=11 MB
+Free=2774898272:462  379 allocs  total memory=11 MB
+Free=2774931088:462  378 allocs  total memory=11 MB
+Free=2774963904:462  377 allocs  total memory=11 MB
+Free=2774996720:462  376 allocs  total memory=11 MB
+Free=2775013152:462  375 allocs  total memory=11 MB
+Free=2775045968:462  374 allocs  total memory=11 MB
+Free=2775078784:462  373 allocs  total memory=11 MB
+Free=2775111600:462  372 allocs  total memory=11 MB
+Free=2775144416:462  371 allocs  total memory=11 MB
+Free=2775177232:462  370 allocs  total memory=11 MB
+Free=2775193664:462  369 allocs  total memory=11 MB
+Free=2775226480:462  368 allocs  total memory=11 MB
+Free=2775259296:462  367 allocs  total memory=11 MB
+Free=2775292112:462  366 allocs  total memory=11 MB
+Free=2775324928:462  365 allocs  total memory=11 MB
+Free=2775357744:462  364 allocs  total memory=11 MB
+Free=2775374176:462  363 allocs  total memory=11 MB
+Free=2775406992:462  362 allocs  total memory=11 MB
+Free=2775439808:462  361 allocs  total memory=11 MB
+Free=2775472624:462  360 allocs  total memory=11 MB
+Free=2775515280:462  359 allocs  total memory=11 MB
+Free=2775548096:462  358 allocs  total memory=11 MB
+Free=2775564528:462  357 allocs  total memory=11 MB
+Free=2775597344:462  356 allocs  total memory=11 MB
+Free=2775630160:462  355 allocs  total memory=11 MB
+Free=2775662976:462  354 allocs  total memory=11 MB
+Free=2775695792:462  353 allocs  total memory=11 MB
+Free=2775728608:462  352 allocs  total memory=11 MB
+Free=2775745040:462  351 allocs  total memory=11 MB
+Free=2775777856:462  350 allocs  total memory=11 MB
+Free=2775810672:462  349 allocs  total memory=11 MB
+Free=2775843488:462  348 allocs  total memory=11 MB
+Free=2775876304:462  347 allocs  total memory=10 MB
+Free=2775909120:462  346 allocs  total memory=10 MB
+Free=2775925552:462  345 allocs  total memory=10 MB
+Free=2775958368:462  344 allocs  total memory=10 MB
+Free=2775991184:462  343 allocs  total memory=10 MB
+Free=2776024000:462  342 allocs  total memory=10 MB
+Free=2776056816:462  341 allocs  total memory=10 MB
+Free=2776089632:462  340 allocs  total memory=10 MB
+Free=2776106064:462  339 allocs  total memory=10 MB
+Free=2776138880:462  338 allocs  total memory=10 MB
+Free=2776171696:462  337 allocs  total memory=10 MB
+Free=2776204512:462  336 allocs  total memory=10 MB
+Free=2776237328:462  335 allocs  total memory=10 MB
+Free=2776270144:462  334 allocs  total memory=10 MB
+Free=2776286576:462  333 allocs  total memory=10 MB
+Free=2776319392:462  332 allocs  total memory=10 MB
+Free=2776352208:462  331 allocs  total memory=10 MB
+Free=2776385024:462  330 allocs  total memory=10 MB
+Free=2776417840:462  329 allocs  total memory=10 MB
+Free=2776450656:462  328 allocs  total memory=10 MB
+Free=2776467088:462  327 allocs  total memory=10 MB
+Free=2776499904:462  326 allocs  total memory=10 MB
+Free=2776532720:462  325 allocs  total memory=10 MB
+Free=2776565536:462  324 allocs  total memory=10 MB
+Free=2776598352:462  323 allocs  total memory=10 MB
+Free=2776631168:462  322 allocs  total memory=10 MB
+Free=2776647600:462  321 allocs  total memory=10 MB
+Free=2776680416:462  320 allocs  total memory=10 MB
+Free=2776713232:462  319 allocs  total memory=10 MB
+Free=2776746048:462  318 allocs  total memory=10 MB
+Free=2776778864:462  317 allocs  total memory=10 MB
+Free=2776811680:462  316 allocs  total memory=10 MB
+Free=2776828112:462  315 allocs  total memory=10 MB
+Free=2776860928:462  314 allocs  total memory=10 MB
+Free=2776893744:462  313 allocs  total memory=10 MB
+Free=2776926560:462  312 allocs  total memory=9 MB
+Free=2776959376:462  311 allocs  total memory=9 MB
+Free=2776992192:462  310 allocs  total memory=9 MB
+Free=2777008624:462  309 allocs  total memory=9 MB
+Free=2777041440:462  308 allocs  total memory=9 MB
+Free=2777074256:462  307 allocs  total memory=9 MB
+Free=2777107072:462  306 allocs  total memory=9 MB
+Free=2777139888:462  305 allocs  total memory=9 MB
+Free=2777172704:462  304 allocs  total memory=9 MB
+Free=2777189136:462  303 allocs  total memory=9 MB
+Free=2777221952:462  302 allocs  total memory=9 MB
+Free=2777254768:462  301 allocs  total memory=9 MB
+Free=2777287584:462  300 allocs  total memory=9 MB
+Free=2777320400:462  299 allocs  total memory=9 MB
+Free=2777353216:462  298 allocs  total memory=9 MB
+Free=2777369648:462  297 allocs  total memory=9 MB
+Free=2777402464:462  296 allocs  total memory=9 MB
+Free=2777435280:462  295 allocs  total memory=9 MB
+Free=2777468096:462  294 allocs  total memory=9 MB
+Free=2777500912:462  293 allocs  total memory=9 MB
+Free=2777533728:462  292 allocs  total memory=9 MB
+Free=2777550160:462  291 allocs  total memory=9 MB
+Free=2777582976:462  290 allocs  total memory=9 MB
+Free=2777615792:462  289 allocs  total memory=9 MB
+Free=2777648608:462  288 allocs  total memory=9 MB
+Free=2777681424:462  287 allocs  total memory=9 MB
+Free=2777714240:462  286 allocs  total memory=9 MB
+Free=2777730672:462  285 allocs  total memory=9 MB
+Free=2777763488:462  284 allocs  total memory=9 MB
+Free=2777796304:462  283 allocs  total memory=9 MB
+Free=2777829120:462  282 allocs  total memory=9 MB
+Free=2777861936:462  281 allocs  total memory=9 MB
+Free=2777894752:462  280 allocs  total memory=9 MB
+Free=2777911184:462  279 allocs  total memory=9 MB
+Free=2777944000:462  278 allocs  total memory=9 MB
+Free=2777976816:462  277 allocs  total memory=8 MB
+Free=2778009632:462  276 allocs  total memory=8 MB
+Free=2778042448:462  275 allocs  total memory=8 MB
+Free=2778075264:462  274 allocs  total memory=8 MB
+Free=2778091696:462  273 allocs  total memory=8 MB
+Free=2778124512:462  272 allocs  total memory=8 MB
+Free=2778157328:462  271 allocs  total memory=8 MB
+Free=2778190144:462  270 allocs  total memory=8 MB
+Free=2778222960:462  269 allocs  total memory=8 MB
+Free=2778255776:462  268 allocs  total memory=8 MB
+Free=2778272208:462  267 allocs  total memory=8 MB
+Free=2778305024:462  266 allocs  total memory=8 MB
+Free=2778337840:462  265 allocs  total memory=8 MB
+Free=2778370656:462  264 allocs  total memory=8 MB
+Free=2778403472:462  263 allocs  total memory=8 MB
+Free=2778436288:462  262 allocs  total memory=8 MB
+Free=2778452720:462  261 allocs  total memory=8 MB
+Free=2778485536:462  260 allocs  total memory=8 MB
+Free=2778518352:462  259 allocs  total memory=8 MB
+Free=2778551168:462  258 allocs  total memory=8 MB
+Free=2778583984:462  257 allocs  total memory=8 MB
+Free=2778616800:462  256 allocs  total memory=8 MB
+Free=2778633232:462  255 allocs  total memory=8 MB
+Free=2778666048:462  254 allocs  total memory=8 MB
+Free=2778698864:462  253 allocs  total memory=8 MB
+Free=2778731680:462  252 allocs  total memory=8 MB
+Free=2778764496:462  251 allocs  total memory=8 MB
+Free=2778797312:462  250 allocs  total memory=8 MB
+Free=2778813744:462  249 allocs  total memory=8 MB
+Free=2778846560:462  248 allocs  total memory=8 MB
+Free=2778879376:462  247 allocs  total memory=8 MB
+Free=2778912192:462  246 allocs  total memory=8 MB
+Free=2778945008:462  245 allocs  total memory=8 MB
+Free=2778977824:462  244 allocs  total memory=8 MB
+Free=2778994256:462  243 allocs  total memory=8 MB
+Free=2779027072:462  242 allocs  total memory=7 MB
+Free=2779059888:462  241 allocs  total memory=7 MB
+Free=2779092704:462  240 allocs  total memory=7 MB
+Free=2779125520:462  239 allocs  total memory=7 MB
+Free=2779158336:462  238 allocs  total memory=7 MB
+Free=2779174768:462  237 allocs  total memory=7 MB
+Free=2779207584:462  236 allocs  total memory=7 MB
+Free=2779240400:462  235 allocs  total memory=7 MB
+Free=2779273216:462  234 allocs  total memory=7 MB
+Free=2779306032:462  233 allocs  total memory=7 MB
+Free=2779338848:462  232 allocs  total memory=7 MB
+Free=2779355280:462  231 allocs  total memory=7 MB
+Free=2779388096:462  230 allocs  total memory=7 MB
+Free=2779420912:462  229 allocs  total memory=7 MB
+Free=2779453728:462  228 allocs  total memory=7 MB
+Free=2779486544:462  227 allocs  total memory=7 MB
+Free=2779519360:462  226 allocs  total memory=7 MB
+Free=2779535792:462  225 allocs  total memory=7 MB
+Free=2779568608:462  224 allocs  total memory=7 MB
+Free=2779601424:462  223 allocs  total memory=7 MB
+Free=2779634240:462  222 allocs  total memory=7 MB
+Free=2779667056:462  221 allocs  total memory=7 MB
+Free=2779699872:462  220 allocs  total memory=7 MB
+Free=2779716304:462  219 allocs  total memory=7 MB
+Free=2779749120:462  218 allocs  total memory=7 MB
+Free=2779781936:462  217 allocs  total memory=7 MB
+Free=2779814752:462  216 allocs  total memory=7 MB
+Free=2779847568:462  215 allocs  total memory=7 MB
+Free=2779880384:462  214 allocs  total memory=7 MB
+Free=2779896816:462  213 allocs  total memory=7 MB
+Free=2779929632:462  212 allocs  total memory=7 MB
+Free=2779962448:462  211 allocs  total memory=7 MB
+Free=2779995264:462  210 allocs  total memory=7 MB
+Free=2780028080:462  209 allocs  total memory=7 MB
+Free=2780060896:462  208 allocs  total memory=7 MB
+Free=2780077328:462  207 allocs  total memory=6 MB
+Free=2780110144:462  206 allocs  total memory=6 MB
+Free=2780142960:462  205 allocs  total memory=6 MB
+Free=2780175776:462  204 allocs  total memory=6 MB
+Free=2780208592:462  203 allocs  total memory=6 MB
+Free=2780241408:462  202 allocs  total memory=6 MB
+Free=2780257840:462  201 allocs  total memory=6 MB
+Free=2780290656:462  200 allocs  total memory=6 MB
+Free=2780323472:462  199 allocs  total memory=6 MB
+Free=2780356288:462  198 allocs  total memory=6 MB
+Free=2780389104:462  197 allocs  total memory=6 MB
+Free=2780421920:462  196 allocs  total memory=6 MB
+Free=2780438352:462  195 allocs  total memory=6 MB
+Free=2780471168:462  194 allocs  total memory=6 MB
+Free=2780503984:462  193 allocs  total memory=6 MB
+Free=2780536800:462  192 allocs  total memory=6 MB
+Free=2780569616:462  191 allocs  total memory=6 MB
+Free=2780602432:462  190 allocs  total memory=6 MB
+Free=2780618864:462  189 allocs  total memory=6 MB
+Free=2780651680:462  188 allocs  total memory=6 MB
+Free=2780684496:462  187 allocs  total memory=6 MB
+Free=2780717312:462  186 allocs  total memory=6 MB
+Free=2780750128:462  185 allocs  total memory=6 MB
+Free=2780782944:462  184 allocs  total memory=6 MB
+Free=2780799376:462  183 allocs  total memory=6 MB
+Free=2780832192:462  182 allocs  total memory=6 MB
+Free=2780865008:462  181 allocs  total memory=6 MB
+Free=2780897824:462  180 allocs  total memory=6 MB
+Free=2780930640:462  179 allocs  total memory=6 MB
+Free=2780963456:462  178 allocs  total memory=6 MB
+Free=2780979888:462  177 allocs  total memory=6 MB
+Free=2781012704:462  176 allocs  total memory=6 MB
+Free=2781045520:462  175 allocs  total memory=6 MB
+Free=2781078336:462  174 allocs  total memory=6 MB
+Free=2781111152:462  173 allocs  total memory=6 MB
+Free=2781143968:462  172 allocs  total memory=5 MB
+Free=2781160400:462  171 allocs  total memory=5 MB
+Free=2781193216:462  170 allocs  total memory=5 MB
+Free=2781226032:462  169 allocs  total memory=5 MB
+Free=2781258848:462  168 allocs  total memory=5 MB
+Free=2781291664:462  167 allocs  total memory=5 MB
+Free=2781324480:462  166 allocs  total memory=5 MB
+Free=2781340912:462  165 allocs  total memory=5 MB
+Free=2781373728:462  164 allocs  total memory=5 MB
+Free=2781406544:462  163 allocs  total memory=5 MB
+Free=2781439360:462  162 allocs  total memory=5 MB
+Free=2781472176:462  161 allocs  total memory=5 MB
+Free=2781504992:462  160 allocs  total memory=5 MB
+Free=2781521424:462  159 allocs  total memory=5 MB
+Free=2781554240:462  158 allocs  total memory=5 MB
+Free=2781587056:462  157 allocs  total memory=5 MB
+Free=2781619872:462  156 allocs  total memory=5 MB
+Free=2781652688:462  155 allocs  total memory=5 MB
+Free=2781685504:462  154 allocs  total memory=5 MB
+Free=2781701936:462  153 allocs  total memory=5 MB
+Free=2781734752:462  152 allocs  total memory=5 MB
+Free=2781767568:462  151 allocs  total memory=5 MB
+Free=2781800384:462  150 allocs  total memory=5 MB
+Free=2781833200:462  149 allocs  total memory=5 MB
+Free=2781866016:462  148 allocs  total memory=5 MB
+Free=2781882448:462  147 allocs  total memory=5 MB
+Free=2781915264:462  146 allocs  total memory=5 MB
+Free=2781948080:462  145 allocs  total memory=5 MB
+Free=2781980896:462  144 allocs  total memory=5 MB
+Free=2782013712:462  143 allocs  total memory=5 MB
+Free=2782046528:462  142 allocs  total memory=5 MB
+Free=2782062960:462  141 allocs  total memory=5 MB
+Free=2782095776:462  140 allocs  total memory=5 MB
+Free=2782128592:462  139 allocs  total memory=5 MB
+Free=2782161408:462  138 allocs  total memory=5 MB
+Free=2782194224:462  137 allocs  total memory=4 MB
+Free=2782227040:462  136 allocs  total memory=4 MB
+Free=2782243472:462  135 allocs  total memory=4 MB
+Free=2782276288:462  134 allocs  total memory=4 MB
+Free=2782309104:462  133 allocs  total memory=4 MB
+Free=2782341920:462  132 allocs  total memory=4 MB
+Free=2782374736:462  131 allocs  total memory=4 MB
+Free=2782407552:462  130 allocs  total memory=4 MB
+Free=2782423984:462  129 allocs  total memory=4 MB
+Free=2782456800:462  128 allocs  total memory=4 MB
+Free=2782489616:462  127 allocs  total memory=4 MB
+Free=2782522432:462  126 allocs  total memory=4 MB
+Free=2782555248:462  125 allocs  total memory=4 MB
+Free=2782588064:462  124 allocs  total memory=4 MB
+Free=2782604496:462  123 allocs  total memory=4 MB
+Free=2782637312:462  122 allocs  total memory=4 MB
+Free=2782670128:462  121 allocs  total memory=4 MB
+Free=2782702944:462  120 allocs  total memory=4 MB
+Free=2782735760:462  119 allocs  total memory=4 MB
+Free=2782768576:462  118 allocs  total memory=4 MB
+Free=2782785008:462  117 allocs  total memory=4 MB
+Free=2782817824:462  116 allocs  total memory=4 MB
+Free=2782850640:462  115 allocs  total memory=4 MB
+Free=2782883456:462  114 allocs  total memory=4 MB
+Free=2782916272:462  113 allocs  total memory=4 MB
+Free=2782949088:462  112 allocs  total memory=4 MB
+Free=2782965520:462  111 allocs  total memory=4 MB
+Free=2782998336:462  110 allocs  total memory=4 MB
+Free=2783031152:462  109 allocs  total memory=4 MB
+Free=2783063968:462  108 allocs  total memory=4 MB
+Free=2783096784:462  107 allocs  total memory=4 MB
+Free=2768250224:462  106 allocs  total memory=4 MB
+Free=2783146032:462  105 allocs  total memory=4 MB
+Free=2783178848:462  104 allocs  total memory=4 MB
+Free=2783211664:462  103 allocs  total memory=4 MB
+Free=2783244480:462  102 allocs  total memory=3 MB
+Free=2783277296:462  101 allocs  total memory=3 MB
+Free=2783310112:462  100 allocs  total memory=3 MB
+Free=2783326544:462  99 allocs  total memory=3 MB
+Free=2783359360:462  98 allocs  total memory=3 MB
+Free=2783392176:462  97 allocs  total memory=3 MB
+Free=2783424992:462  96 allocs  total memory=3 MB
+Free=2783457808:462  95 allocs  total memory=3 MB
+Free=2783490624:462  94 allocs  total memory=3 MB
+Free=2783507056:462  93 allocs  total memory=3 MB
+Free=2783539872:462  92 allocs  total memory=3 MB
+Free=2783572688:462  91 allocs  total memory=3 MB
+Free=2783605504:462  90 allocs  total memory=3 MB
+Free=2783638320:462  89 allocs  total memory=3 MB
+Free=2783671136:462  88 allocs  total memory=3 MB
+Free=2783687568:462  87 allocs  total memory=3 MB
+Free=2783720384:462  86 allocs  total memory=3 MB
+Free=2783753200:462  85 allocs  total memory=3 MB
+Free=2783786016:462  84 allocs  total memory=3 MB
+Free=2783818832:462  83 allocs  total memory=3 MB
+Free=2772029840:462  82 allocs  total memory=3 MB
+Free=2771419424:462  81 allocs  total memory=3 MB
+Free=2771796928:462  80 allocs  total memory=3 MB
+Free=2771583552:462  79 allocs  total memory=3 MB
+Free=2783129600:462  78 allocs  total memory=3 MB
+Free=2771292048:462  77 allocs  total memory=3 MB
+Free=2783953184:462  76 allocs  total memory=3 MB
+Free=2783969616:462  75 allocs  total memory=3 MB
+Free=2784002432:462  74 allocs  total memory=3 MB
+Free=2783851648:462  73 allocs  total memory=3 MB
+Free=2784035248:462  72 allocs  total memory=3 MB
+Free=2783903888:462  71 allocs  total memory=3 MB
+Free=2784133792:462  70 allocs  total memory=3 MB
+Free=2784150224:462  69 allocs  total memory=3 MB
+Free=2784183040:462  68 allocs  total memory=3 MB
+Free=2784215856:462  67 allocs  total memory=3 MB
+Free=2784068064:462  66 allocs  total memory=3 MB
+Free=2784248672:462  65 allocs  total memory=3 MB
+Free=2784314352:462  64 allocs  total memory=2 MB
+Free=2784330784:462  63 allocs  total memory=2 MB
+Free=2784363600:462  62 allocs  total memory=2 MB
+Free=2784396416:462  61 allocs  total memory=2 MB
+Free=2784429232:462  60 allocs  total memory=2 MB
+Free=2784100880:462  59 allocs  total memory=2 MB
+Free=2784494912:462  58 allocs  total memory=2 MB
+Free=2784511344:462  57 allocs  total memory=2 MB
+Free=2784544160:462  56 allocs  total memory=2 MB
+Free=2784576976:462  55 allocs  total memory=2 MB
+Free=2784281488:462  54 allocs  total memory=2 MB
+Free=2784609792:462  53 allocs  total memory=2 MB
+Free=2784675472:462  52 allocs  total memory=2 MB
+Free=2784691904:462  51 allocs  total memory=2 MB
+Free=2784724720:462  50 allocs  total memory=2 MB
+Free=2784757536:462  49 allocs  total memory=2 MB
+Free=2784790352:462  48 allocs  total memory=2 MB
+Free=2784462048:462  47 allocs  total memory=2 MB
+Free=2784856032:462  46 allocs  total memory=2 MB
+Free=2784872464:462  45 allocs  total memory=2 MB
+Free=2784905280:462  44 allocs  total memory=2 MB
+Free=2784938096:462  43 allocs  total memory=2 MB
+Free=2784970912:462  42 allocs  total memory=2 MB
+Free=2784642608:462  41 allocs  total memory=2 MB
+Free=2785036592:462  40 allocs  total memory=2 MB
+Free=2785053024:462  39 allocs  total memory=2 MB
+Free=2785085840:462  38 allocs  total memory=2 MB
+Free=2785118656:462  37 allocs  total memory=2 MB
+Free=2785151472:462  36 allocs  total memory=2 MB
+Free=2784823168:462  35 allocs  total memory=2 MB
+Free=2785217152:462  34 allocs  total memory=2 MB
+Free=2785233584:462  33 allocs  total memory=2 MB
+Free=2785266400:462  32 allocs  total memory=2 MB
+Free=2785299216:462  31 allocs  total memory=2 MB
+Free=2785332032:462  30 allocs  total memory=2 MB
+Free=2785003728:462  29 allocs  total memory=1 MB
+Free=2768111456:462  28 allocs  total memory=1 MB
+Free=2768126864:462  27 allocs  total memory=1 MB
+Free=2768143392:462  26 allocs  total memory=1 MB
+Free=2768151632:462  25 allocs  total memory=1 MB
+Free=2768159872:462  24 allocs  total memory=1 MB
+Free=2768168112:462  23 allocs  total memory=1 MB
+Free=2768176352:462  22 allocs  total memory=1 MB
+Free=2783936704:462  21 allocs  total memory=1 MB
+Free=2785184288:462  20 allocs  total memory=1 MB
+Free=2785199968:462  19 allocs  total memory=1 MB
+Free=2785364848:462  18 allocs  total memory=1 MB
+Free=2800492624:462  17 allocs  total memory=0 MB
+Free=2785380528:462  16 allocs  total memory=0 MB
+Free=2785460576:462  15 allocs  total memory=0 MB
+Free=2783952384:462  14 allocs  total memory=0 MB
+Free=2785542224:462  13 allocs  total memory=0 MB
+Free=2785557904:462  12 allocs  total memory=0 MB
+Free=2785573584:462  11 allocs  total memory=0 MB
+Free=2785589264:462  10 allocs  total memory=0 MB
+Free=2785604944:462  9 allocs  total memory=0 MB
+Free=2785620624:462  8 allocs  total memory=0 MB
+Free=2785636304:462  7 allocs  total memory=0 MB
+Free=2785651984:462  6 allocs  total memory=0 MB
+Free=2785667664:462  5 allocs  total memory=0 MB
+Free=2785683344:462  4 allocs  total memory=0 MB
+Free=2785699024:462  3 allocs  total memory=0 MB
+Free=2785714704:462  2 allocs  total memory=0 MB
+Free=2785730384:462  1 allocs  total memory=0 MB
+Free=2785857360:462  0 allocs  total memory=0 MB
+Max memory use=19 MB  Dangling allocs=0

@@ -1,0 +1,290 @@
+How to run it, from the TimothyMasters folder (the paths in MarketListNames.txt are relative to it):
+
+  from anaconda prompt:
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python -m pymult DATA_MULTI\MarketListNames.txt DATA_MULTI\MULT_DEMO2.TXT -o OUTVARS.TXT
+  From Python, pymult.compute(...) takes the list file, a {name: DataFrame or path} dict, or already-merged markets. It
+  returns the values, the statistics table and the merged data as DataFrames.
+
+
+=====
+How do I use the MULTI program in a notebook or script? 
+ You use the pymult package directly. The only setup is making Python find it, since it isn't installed.
+──
+  1. Setup (first cell)
+
+  Use the py3.11_AI_EXTENDED kernel, then:
+
+  import os, sys
+  from pathlib import Path
+
+  ROOT = Path(r"C:\Users\Vincenzo\Downloads\TimothyMasters")
+  sys.path.insert(0, str(ROOT))   # so "import pymult" works from any folder
+  os.chdir(ROOT)                  # MarketListNames.txt uses paths relative to this folder
+
+  import pymult
+
+  If you'd rather not do this in every notebook, install the package once in that env with pip install -e
+  C:\Users\Vincenzo\Downloads\TimothyMasters. After that, import pymult works anywhere. You still need os.chdir(ROOT)
+  when you use the list file, because of its relative paths.
+
+  2. Run a script
+
+  res = pymult.compute(r"DATA_MULTI\MarketListNames.txt",
+                       Path(r"DATA_MULTI\MULT_DEMO2.TXT"))
+
+  Watch out: a script file must be passed as a Path. A plain string is read as the script text itself, which is handy
+  for quick tests:
+
+  res = pymult.compute(r"DATA_MULTI\MarketListNames.txt",
+                       "J_IDX: JANUS INDEX MARKET 100\n"
+                       "COH:   COHERENCE 120\n")
+
+  You can also pass a list of lines.
+
+  3. What you get back
+
+  res.outvars        # DataFrame of exactly the rows in OUTVARS.TXT (valid for every variable)
+  res.values         # every merged date; warm-up rows are 0, as in the C++
+  res.summary        # the statistics table (n_cases, first_date, mean, min, max, iqr, ...)
+  res.first_valid    # {variable name: first valid row number}
+  res.front_bad      # first row valid for all variables
+  res.merged.names   # market names, in list order
+  res.merged.date    # merged dates as YYYYMMDD integers
+  res.merged.close   # array of shape (n_markets, n_dates); also .open .high .low .volume
+  res.write_outvars("OUTVARS.TXT")   # the same file the C++ writes
+
+  The DataFrames have a DatetimeIndex named Date, so plotting is direct, e.g. res.outvars["J_INDEX_MKT"].plot().
+
+  4. Tips for repeated runs
+
+  - Load the markets once. Reading 100 files takes about 3.5 s, so reuse the merged data when you try different scripts:
+  mg = pymult.load_markets(r"DATA_MULTI\MarketListNames.txt")
+  r1 = pymult.compute(mg, "A: COHERENCE 120\n")
+  r2 = pymult.compute(mg, "B: COHERENCE 250\n")
+  - Use your own data. Pass a dict instead of a list file:
+  import pandas as pd
+  mkts = {"AAPL": pd.read_csv(r"DATA_MULTI\AAPL.csv"),     # columns Date, Open, High, Low, Close[, Volume]
+          "MSFT": r"DATA_MULTI\MSFT.txt"}      # or a file path, or a pymult.Market
+  res = pymult.compute(mkts, "TR: TREND RANK 20 50\n")
+    Names must be at most 14 characters. Markets are merged to their common dates, as in the C++.
+  - The first call is slow. It takes about 35 s once while numba compiles; the compiled code is cached on disk, so later
+    sessions start fast.
+  - Errors raise exceptions instead of printing and exiting:
+  try:
+      pymult.compute(mg, "D: DELTA COHERENCE 60 5\n")
+  except pymult.LookbackError as e:    # lookback shorter than the number of markets
+      print(e)
+    pymult.ScriptError covers all script problems and pymult.MarketDataError covers bad files or no common dates.
+
+  5. In a plain .py script
+
+  It's the same code: the sys.path and os.chdir lines, then compute. Or skip Python code entirely and call the command
+  line from the TimothyMasters folder:
+
+  python -m pymult DATA_MULTI\MarketListNames.txt DATA_MULTI\MULT_DEMO2.TXT -o OUTVARS.TXT
+
+  The valid script keywords are listed in pymult.KEYWORDS.
+
+
+====
+
+The indicators MULT computes
+
+  MULT has 40 indicators. DATA_MULTI\MULT_DEMO2.TXT uses five of them (marked [MULT_DEMO2] below);
+  C_PROGRAMS\MISC\MULT_DEMO.TXT, Masters' sample script, uses all 40, and its lines are used as the examples here. Each script line is
+
+      NAME: KEYWORD parameters
+
+  and NAME becomes a column of OUTVARS.TXT. The explanations come from Masters' code
+  (C_PROGRAMS\Mult\COMP_VAR.CPP, TREND_CMMA.CPP and JANUS.CPP). The ranges are the minimum and maximum MULT printed for the 100 markets of
+  DATA_MULTI\MarketListNames.txt, 2015 to 2023.
+
+  Terms used below:
+    - Return: the daily log change of a market's close, log(close today / close yesterday).
+    - Market number: some indicators take a market's position in MarketListNames.txt (1 = the first line).
+      In your list 1 is AAPL, 24 is AVGO, 37 is VZ and 100 is DUK. (Masters' own list had OEX as 37 and IBM as 24,
+      hence the names in MULT_DEMO.TXT.)
+    - The "target" market: the RANK indicators describe the first market of the list (AAPL in yours).
+    - All markets are first aligned to the dates that every one of them has (MULT does this when it reads them).
+    - Lookback: the number of most recent days an indicator looks at. MULT refuses a COHERENCE, DELTA COHERENCE,
+      ABS RATIO or ABS SHIFT lookback shorter than the number of markets, and a MAHAL lookback that is not at
+      least 10 longer (see "DELTA COHERENCE 60" in section 4 above).
+
+  Cross-section of TREND and CMMA (the first parameter is the lookback, the second the ATR length)
+
+  For every market, MULT first computes one of two single-market indicators, exactly as SINGLE does:
+    TREND  the straight line fitted to the last 20 log closes; its rise divided by what 19 days of average true
+           range (252-day ATR of log prices) would give, times the R-square of the fit; compressed to -50..50.
+           This is SINGLE's LINEAR TREND 20 252.
+    CMMA   today's log close minus the mean log close of the previous 20 days, divided by the 252-day ATR times
+           sqrt(20 + 1); compressed to -50..50. This is SINGLE's CLOSE MINUS MOVING AVERAGE 20 252.
+  Then it summarizes the 100 values of each day:
+
+  TRND_RNK_20: TREND RANK 20 252
+  CMMA_RNK_20: CMMA RANK 20 252
+    Where the first market's value ranks among all markets: the percentage of markets with a value at or below
+    it, minus 50. +50 means the first market has the strongest trend (or CMMA) of all, -50 the weakest.
+    Range -50 to 50.
+
+  TRND_MED_20: TREND MEDIAN 20 252
+  CMMA_MED_20: CMMA MEDIAN 20 252
+    The median of the markets' values: how the typical market is trending. Range -50 to 50
+    (TREND: -45.2 to 27.6; CMMA: -49.1 to 33.6).
+
+  TRND_RNG_20: TREND RANGE 20 252
+  CMMA_RNG_20: CMMA RANGE 20 252
+    The highest value minus the lowest: how far apart the most extreme markets are. Range 0 to 100
+    (TREND: 27.6 to 91.3; CMMA: 29.9 to 96.4).
+
+  TRND_IQR_20: TREND IQR 20 252
+  CMMA_IQR_20: CMMA IQR 20 252
+    The interquartile range (75th minus 25th percentile) of the values: how spread out the middle half of the
+    markets is. Small means the markets move together (TREND: 1.5 to 31.5; CMMA: 4.8 to 40.5).
+
+  TRND_CLP_20: TREND CLUMP 20 252
+  CMMA_CLP_20: CMMA CLUMP 20 252
+    A consensus measure ("clumped 60"). If at least 60% of the markets are positive, it is the 40th percentile
+    of the values (positive); if at least 60% are negative, the 60th percentile (negative); otherwise 0.
+    Far from 0 means most markets agree on the direction (TREND: -39.4 to 24.3; CMMA: -47.7 to 31.1).
+
+  Covariance and correlation of the markets' returns
+
+  MAHAL_252_5: MAHAL 252 5
+    Mahalanobis distance: how unusual today's set of returns of all the markets is, compared with the means and
+    the covariance of their returns over the previous 252 days. It allows for the markets' usual co-movement,
+    so a day on which normally related markets go different ways counts as unusual. The distance is converted
+    to a probability with the F distribution, then to log odds; days below the median distance give 0. It is
+    smoothed with an EMA(5). Range 0 to 11.5; high means an unusual day.
+
+  ABS_RAT_252: ABS RATIO 252 0.2
+    Absorption ratio: the percentage of the total variance of the markets' returns over the last 252 days that
+    the largest 20% (0.2 * 100 = 20) of the eigenvalues of their covariance matrix explain, smoothed with an
+    EMA of 126 (half the lookback). High means a few common factors drive all the markets, as in a crisis.
+    Range 0 to 100 (71.9 to 88.4).
+
+  ABS_SHFT_252: ABS SHIFT 252 0.2 252 10
+    How much the absorption ratio (parameters 1 and 2, as above) has changed recently: its mean over the last 10
+    days minus its mean over the last 252 days, divided by its standard deviation over those 252 days. Positive
+    means the markets have recently become more tied together (-2.8 to 3.7).
+
+  COHER_252: COHERENCE 252
+    How strongly the markets move together, from the eigenvalues of the correlation matrix of their returns over
+    the last 252 days: the eigenvalues are weighted from +1 (largest) to -1 (smallest) and divided by their sum,
+    then rescaled. 100 would mean the markets move as one, -100 that they are unrelated (20.7 to 72.6).
+
+  DCOHER_60_5: DELTA COHERENCE 60 5
+    COHERENCE 60 minus its value 5 days earlier: whether the markets are becoming more or less tied together.
+    With 100 markets the lookback must be at least 100, so this line stops MULT (see section 4); with 100 instead
+    of 60, -7.4 to 16.0.
+
+  JANUS (Gary Anderson's JANUS family; the first parameter is always the lookback)
+
+  All the JANUS indicators come from one calculation:
+    - The index: each day, the median return of all the markets.
+    - Relative strength (RS) of a market: over the lookback window, the days on which the index was at or above
+      its median are "offensive" days and the others "defensive" days. A market's RS compares its excess return
+      on offensive days with the index's, and on defensive days with the index's:
+          RS = 70.71 * (market offensive / index offensive - market defensive / index defensive)
+      It is positive for a market that gains more than the index when the index rises and loses less when it
+      falls. Limited to -200..200.
+    - RS fractile: the market's RS rank among all markets, from 0 (lowest RS) to 1 (highest).
+    - RS spread: the average distance between the top 10% and the bottom 10% of the markets' RS.
+    - DOM and DOE: a market's cumulative return counted only on the days when the RS spread widened (DOM) or
+      narrowed (DOE).
+    - Relative momentum (RM): the RS calculation applied to the daily changes of DOM instead of to returns.
+      Limited to -300..300.
+    - Leaders and laggards: each day, the markets are ranked by their RS (or RM) computed up to yesterday, and
+      the top 10% (leaders) and bottom 10% (laggards) are taken. Their average return today is out of sample.
+  Indicators whose name ends in EQUITY, ADVANTAGE, PS, INDEX, OOS or AVG are running sums of daily log returns,
+  that is equity curves starting at 0 (0.5 is a gain of exp(0.5) - 1 = 65%).
+
+  J_INDEX_MKT: JANUS INDEX MARKET 252
+    [MULT_DEMO2, with lookback 100]
+    The equity curve of the index: the running sum of the daily median return of all markets (-0.01 to 0.82).
+
+  J_INDEX_DOM_252: JANUS INDEX DOM 252
+    The running sum of the daily median change of the markets' DOM (-0.01 to 0.61).
+
+  J_RS_OEX_100: JANUS RAW RS 100 37
+    The relative strength of market 37 (VZ in your list) over the last 100 days (-120 to 55).
+
+  J_FR_RS_OEX_100: JANUS FRACTILE RS 100 37
+    [MULT_DEMO2: J_FR_RS_1 to J_FR_RS_100]
+    The RS fractile of market 37: 0 if it has the lowest RS of all the markets, 1 if the highest. MULT_DEMO2 has
+    one line for each of the 100 markets (J_FR_RS_1 is AAPL, J_FR_RS_100 is DUK), with a 100-day lookback.
+    Range 0 to 1.
+
+  J_DRS_IBM252_5: JANUS DELTA FRACTILE RS 252 24 5
+    The RS fractile of market 24 (AVGO in your list) minus its value 5 days earlier (-0.56 to 0.44).
+
+  J_RSS_100: JANUS RSS 100 0
+    The RS spread: the average gap between the strongest 10% and the weakest 10% of the markets. The second
+    parameter smooths it with an EMA (0 or 1 = no smoothing). High means the markets are diverging (37 to 263).
+
+  J_D_RSS_100: JANUS DELTA RSS 100 0
+    The day-to-day change of the RS spread, optionally smoothed (-25.9 to 23.6).
+
+  J_DOM_IBM_252: JANUS DOM 252 24
+    [MULT_DEMO2: J_DOM_M0_100: JANUS DOM 100 0]
+    The DOM of market 24: its cumulative return on the days when the RS spread widened. Market number 0 gives the
+    DOM of the index instead (the running sum of the index's return on those days), as in MULT_DEMO2's
+    J_DOM_M0_100 (-0.12 to 0.59).
+
+  J_DOE_IBM_252: JANUS DOE 252 24
+    The same on the days when the RS spread narrowed; 0 gives the index's DOE (-0.61 to 0.65).
+
+  J_RM_IBM_252: JANUS RAW RM 252 24
+    The relative momentum of market 24 (-106 to 186).
+
+  J_FR_RM_IBM_252: JANUS FRACTILE RM 252 24
+    The RM rank of market 24 among the markets, from 0 to 1.
+
+  J_DRM_IBM252_5: JANUS DELTA FRACTILE RM 252 24 5
+    The RM fractile of market 24 minus its value 5 days earlier (-0.24 to 0.19).
+
+  J_RS_LEADEQ_252: JANUS RS LEADER EQUITY 252
+    [MULT_DEMO2, with lookback 100]
+    The equity curve of holding, each day, the 10% of the markets with the highest RS as of the day before
+    (equal weights). Out of sample: tomorrow's leaders are chosen with today's data (-0.17 to 1.51 with 100 days).
+
+  J_RS_LAGEQ_252: JANUS RS LAGGARD EQUITY 252
+    [MULT_DEMO2, with lookback 100]
+    The same for the 10% with the lowest RS (-0.19 to 1.02 with 100 days).
+
+  J_RS_LEADAD_252: JANUS RS LEADER ADVANTAGE 252
+    The leaders' equity minus the equity of all the markets equally weighted: what picking the RS leaders added
+    (-0.001 to 0.42).
+
+  J_RS_LAGAD_252: JANUS RS LAGGARD ADVANTAGE 252
+    The laggards' equity minus that of all the markets (-0.28 to 0.15).
+
+  J_RS_PS_252: JANUS RS PS 252
+    The performance spread: the leaders' equity minus the laggards'. Rising means the RS ranking is working
+    (-0.09 to 0.60).
+
+  J_RM_LEADEQ_252: JANUS RM LEADER EQUITY 252
+  J_RM_LAGEQ_252: JANUS RM LAGGARD EQUITY 252
+  J_RM_LEADAD_252: JANUS RM LEADER ADVANTAGE 252
+  J_RM_LAGAD_252: JANUS RM LAGGARD ADVANTAGE 252
+  J_RM_PS_252: JANUS RM PS 252
+    The same five with the markets ranked by relative momentum (RM) instead of RS.
+
+  J_CMA_OOS: JANUS CMA OOS 252
+    A market-timing equity curve: hold all the markets (equally weighted) only on days when the index's DOM is
+    above its exponential moving average, otherwise stay out. The moving-average length (20 to 60 days) is
+    re-chosen every day as the one that would have made the most so far, and is applied to the next day only, so
+    the curve is out of sample. Flat while out (0 to 0.57).
+
+  J_LCMA_OOS: JANUS LEADER CMA OOS 252
+    The same timing, but holding only the 10% of the markets with the highest RM as of the day before
+    (0 to 0.89).
+
+  J_OOS_AVG: JANUS OOS AVG 252
+    The equity curve of holding all the markets equally weighted, every day: the benchmark for the curves above
+    (-0.01 to 0.92).
+
+  Note that the equity curves (and DOM, DOE and the index) are running sums: they trend and are not stationary,
+  so they are mostly for charts and comparisons. As inputs to a model or to ROC, the ranks, fractiles,
+  spreads, COHERENCE and MAHAL are better suited.

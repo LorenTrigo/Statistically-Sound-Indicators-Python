@@ -1,0 +1,96 @@
+How to run it, from the TimothyMasters folder (the three file paths on the command line are relative to it):
+
+  from anaconda prompt:
+  cd C:\Users\Vincenzo\Downloads\TimothyMasters
+  conda activate py3.11_AI_EXTENDED
+  python -m pypaired DATA_PAIRED\AAPL.txt DATA_PAIRED\OEX.txt DATA_PAIRED\PAIRED_DEMO.TXT -o OUTVARS.TXT
+
+====
+How do I use the PAIRED program in a notebook or script?
+In a notebook (py3.11_AI_EXTENDED kernel), first make Python find pypaired and the data:
+  import os, sys
+  from pathlib import Path
+
+  ROOT = Path(r"C:\Users\Vincenzo\Downloads\TimothyMasters")
+  sys.path.insert(0, str(ROOT))   # so "import pypaired" works from any folder
+  os.chdir(ROOT)                  # the DATA_PAIRED paths below are relative to this folder
+
+  import pypaired
+  res = pypaired.compute(r"DATA_PAIRED\AAPL.txt", r"DATA_PAIRED\OEX.txt",
+                         Path(r"DATA_PAIRED\PAIRED_DEMO.TXT"))
+  res.outvars   # same rows as OUTVARS.TXT
+  res.summary   # the statistics table
+  Each market can also be a DataFrame with Date/Open/High/Low/Close columns. As with pymult, the whole script is checked
+  before anything is computed, there's no "press any key" wait, and errors raise exceptions.
+
+
+====
+
+The indicators PAIRED computes
+
+  PAIRED has 7 indicators, each describing market 1 (the first file on the command line, AAPL here) relative to
+  market 2 (the second file, the OEX index here). DATA_PAIRED\PAIRED_DEMO.TXT uses six of them (all but PURIFY,
+  which it uses in its LOG PURIFY form). Each script line is
+
+      NAME: KEYWORD parameters
+
+  and NAME becomes a column of OUTVARS.TXT. The explanations come from Masters' code
+  (C_PROGRAMS\Paired\COMP_VAR.CPP, SPEARMAN.CPP, PURIFY.CPP and TREND_CMMA.CPP). The ranges are the minimum and maximum PAIRED printed for AAPL
+  against the OEX, 2013 to 2023.
+
+  Terms used below:
+    - The two markets are first aligned to the dates both have.
+    - "Compressed": the raw value x is turned into 100 * normal_cdf(c * x) - 50, which runs from -50 to 50 and is
+      0 when x is 0.
+    - EMA(n): exponential moving average with smoothing 2 / (n + 1).
+
+  CORR_63: CORRELATION 63
+    Spearman rank correlation of the two markets' closes over the last 63 days, times 50. It uses the price
+    levels, not the daily changes, so it measures whether the two have been trending together: +50 when AAPL's
+    closes rise and fall in step with the OEX's, -50 when they move in opposite directions.
+    Range -50 to 50 (-32.1 to 49.5).
+
+  DCORR_63: DELTA CORRELATION 63 63
+    CORRELATION 63 minus its value 63 days earlier: whether the two markets are moving more or less together
+    than a quarter ago. Range -100 to 100 (-65.6 to 71.6).
+
+  DEV_20: DEVIATION 20 0
+    How far AAPL is from where the OEX says it should be. Over the last 20 days, log(AAPL) is regressed on
+    log(OEX); the output is today's residual (actual minus fitted) divided by the RMS residual of the 20 days,
+    scaled by 1 / 20^(1/6), then compressed. Positive means AAPL is above its usual relation to the OEX
+    (relatively expensive). The second parameter is an EMA smoothing; 0 or 1 means none.
+    Range -50 to 50 (-48.9 to 49.2).
+
+  SDEV_20_3: DEVIATION 20 3
+    The same, smoothed with an EMA(3) (-44.4 to 44.0).
+
+  PUR_126: LOG PURIFY 126 20 20 30
+    AAPL with the part that the OEX's behavior explains removed. Three predictors are computed from the OEX's
+    log closes for each day (a parameter of 0 leaves that predictor out; at least one must be non-zero):
+      trend        over 20 days (parameter 2): the linear Legendre coefficient of the OEX's log closes
+      acceleration over 20 days (parameter 3): the quadratic Legendre coefficient (curvature)
+      volatility   over 30 days (parameter 4): the mean absolute daily log change of the OEX
+    Over the last 126 days (parameter 1), log(AAPL) is regressed on these predictors (by singular value
+    decomposition). The output is today's residual divided by the RMS residual of the 126 days, compressed.
+    Positive means AAPL is higher than the OEX's trend, acceleration and volatility predict.
+    Range -50 to 50 (-48.6 to 47.9).
+    One quirk kept from the C++: the Legendre weights are computed for the 126-day window and only their first
+    20 values are used, so the trend and acceleration predictors are not exactly a 20-day trend and curvature.
+
+  PURIFY 50 10 0 0 (not in PAIRED_DEMO.TXT)
+    PURIFY is LOG PURIFY applied to AAPL's close itself instead of its log. Range -50 to 50 (PURIFY 50 10 0 0:
+    -48.5 to 48.8).
+
+  TRND_DIFF_20: TREND DIFF 20 252
+    AAPL's trend minus the OEX's. Each trend is the straight line fitted to the last 20 log closes: its rise
+    divided by what 19 days of average true range (252-day ATR of log prices) would give, times the R-square of
+    the fit, compressed to -50..50 (SINGLE's LINEAR TREND 20 252, MULT's TREND). Positive means AAPL is trending
+    up more strongly than the OEX. Range -100 to 100 (-43.7 to 32.4).
+
+  CMMA_DIFF_20: CMMA DIFF 20 252
+    AAPL's CMMA minus the OEX's. Each CMMA is today's log close minus the mean log close of the previous 20 days,
+    divided by the 252-day ATR times sqrt(20 + 1), compressed to -50..50 (SINGLE's CLOSE MINUS MOVING AVERAGE
+    20 252). Positive means AAPL is further above its recent average than the OEX is.
+    Range -100 to 100 (-58.4 to 45.8).
+
+  Swapping the two market files on the command line describes the OEX relative to AAPL instead.

@@ -1,0 +1,213 @@
+# macOS Apple Silicon (osx-arm64) port of py3.11_AI_EXTENDED
+#
+# Create with:   conda env create -f py3.11_AI_EXTENDED_osx-arm64.yml
+# Requires macOS 14 (Sonoma) or newer: torch 2.14.0 only ships macosx_14_0_arm64 wheels.
+#
+# Changes vs. the Windows export:
+#   - Build strings removed (they are platform-specific); versions kept.
+#   - Low-level libraries (openssl, zlib, qt-main, libpng, ...) left to the solver.
+#   - Windows-only packages dropped: pywin32, pywin32-ctypes, pywinpty, winpty,
+#     win_inet_pton, vc/vc14_runtime/vs2015_runtime, ucrt, m2w64-*, msys2-conda-epoch.
+#   - Intel MKL stack dropped (mkl, mkl-service, mkl_fft, mkl_random, intel-openmp,
+#     icc_rt, blas=*=mkl). BLAS comes from conda-forge (OpenBLAS by default).
+#     For Apple's Accelerate instead, add:  - libblas=*=*accelerate
+#   - metatrader5 removed: Windows-only, no macOS build exists.
+#   - cplex moved to pip (IBM channel has no osx-arm64 build) and bumped to 22.1.2.1,
+#     the first 22.1.x with an Apple Silicon wheel. ecos moved from pip to conda.
+#   - cvxpy 1.6.4->1.6.7, psutil 5.9.0->5.9.8, yapf 0.40.2->0.40.1 (exact pins not
+#     built for osx-arm64 on conda-forge).
+#   - tensorflow-io-gcs-filesystem 0.31.0->0.37.1 (TF 2.19 requires it on py3.11;
+#     0.31.0 has no Apple Silicon wheel).
+#   - Single channel (conda-forge) to avoid defaults/conda-forge mixing on arm64.
+name: py3.11_AI_EXTENDED
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+
+  # --- Core numerics / data ---
+  - numpy=2.0.1
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - numba=0.61.2
+  - llvmlite=0.44.0
+  - numexpr=2.10.1
+  - bottleneck=1.4.2
+  - cython=3.0.11
+  - patsy=1.0.1
+  - python-dateutil=2.9.0
+  - pytz=2024.1
+  - python-tzdata=2023.3
+
+  # --- Stats / ML / forecasting ---
+  - scikit-learn=1.6.1
+  - statsmodels=0.14.4
+  - pmdarima=2.0.4
+  - xgboost=2.1.3
+  - joblib=1.4.2
+  - threadpoolctl=3.5.0
+
+  # --- Optimization ---
+  - cvxpy=1.6.7            # 1.6.4 not built for osx-arm64; nearest patch release
+  - clarabel=0.10.0
+  - osqp=0.6.7.post3
+  - scs=3.2.7
+  - ecos=2.0.14             # moved from pip: no arm64 wheel on PyPI
+  - qdldl-python=0.1.7.post5
+
+  # --- Technical analysis ---
+  - ta-lib=0.5.1
+
+  # --- Plotting ---
+  - matplotlib=3.9.1
+  - seaborn=0.13.2
+  - contourpy=1.3.1
+  - pillow=11.1.0
+
+  # --- Networking / web / data access ---
+  - aiohttp=3.11.10
+  - requests=2.32.3
+  - httpx=0.27.0
+  - websocket-client=1.8.0
+  - beautifulsoup4=4.12.3
+  - lxml=5.3.0
+  - html5lib=1.1
+  - multitasking=0.0.9
+  - peewee=3.17.9
+  - frozendict=2.4.2
+  - asyncssh=2.17.0
+  - pygithub=2.4.0
+  - pyjwt=2.10.1
+  - cryptography=44.0.1
+  - pynacl=1.5.0
+  - keyring=24.3.1
+
+  # --- Jupyter ---
+  - jupyter=1.1.1
+  - jupyterlab=4.3.4
+  - notebook=7.3.2
+  - ipykernel=6.29.5
+  - ipython=8.30.0
+  - ipywidgets=8.1.5
+  - nbconvert=7.16.6
+  - pandoc
+
+  # --- Spyder IDE ---
+  - spyder=6.0.3
+  - spyder-kernels=3.0.3
+  - pyqt=5.15.10
+  - qdarkstyle=3.2.3
+
+  # --- Dev tooling ---
+  - black=24.10.0
+  - flake8=7.1.1
+  - pylint=3.3.5
+  - isort=6.0.1
+  - autopep8=2.0.4
+  - yapf=0.40.1             # 0.40.2 not on conda-forge
+  - rope=1.13.0
+  - python-lsp-server=1.12.2
+  - python-lsp-black=2.0.0
+  - sphinx=7.3.7
+  - numpydoc=1.7.0
+  - cookiecutter=2.6.0
+
+  # --- Misc utilities ---
+  - rich=13.9.4
+  - tabulate=0.9.0
+  - pyyaml=6.0.2
+  - ujson=5.10.0
+  - psutil=5.9.8           # 5.9.0 not built for osx-arm64
+  - watchdog=4.0.2
+  - dill=0.3.8
+  - cloudpickle=3.0.0
+  - rtree=1.0.1
+  - jellyfish=1.1.3
+  - textdistance=4.6.3
+  - unidecode=1.3.8
+  - sortedcontainers=2.4.0
+  - intervaltree=3.1.0
+
+  - pip:
+      - absl-py==2.2.2
+      - annotated-doc==0.0.5
+      - annotated-types==0.8.0
+      - anyio==4.15.1
+      - arch==8.0.0
+      - astunparse==1.6.3
+      - brotli==1.2.0
+      - category-encoders==2.11.2
+      - click==8.5.0
+      - cot-reports==0.1.3
+      - cplex==22.1.2.1         # first 22.1.x release with an osx-arm64 wheel
+      - curl-cffi==0.11.1
+      - filelock==3.32.6
+      - flatbuffers==25.2.10
+      - fracdiff-modern==1.0.0
+      - fsspec==2026.7.0
+      - gast==0.6.0
+      - google-pasta==0.2.0
+      - grpcio==1.71.0
+      - h11==0.16.0
+      - h5py==3.13.0
+      - hf-xet==1.6.0
+      - hmmlearn==0.3.3
+      - httpcore==1.0.9
+      - httpcore2==2.12.0
+      - httpx2==2.12.0
+      - huggingface-hub==1.31.0
+      - idna==3.19
+      - jiter==0.16.0
+      - kagglehub==0.3.12
+      - keras==3.9.2
+      - keras-hub==0.20.0
+      - keras-nlp==0.20.0
+      - libclang==18.1.1
+      - markdown==3.8
+      - matplotlib-inline==0.1.7
+      - mixed-naive-bayes==0.0.3
+      - ml-dtypes==0.5.1
+      - mpmath==1.3.0
+      - namex==0.0.9
+      - networkx==3.6.1
+      - openai==3.13.0
+      - opt-einsum==3.4.0
+      - optree==0.15.0
+      - pandas-datareader==0.11.1
+      - phik==0.12.5
+      - plotly==5.24.1
+      - protobuf==5.29.4
+      - pydantic==2.13.5
+      - pydantic-core==2.46.5
+      - pyportfolioopt==1.5.6
+      - python-docx==1.2.0
+      - python-dotenv==1.2.3
+      - pywavelets==1.9.0
+      - regex==2026.9.10
+      - safetensors==0.8.0
+      - sentence-transformers==6.0.1
+      - setuptools==84.0.0
+      - shap==0.51.0
+      - shellingham==1.5.4
+      - slicer==0.0.8
+      - sympy==1.14.0
+      - tenacity==9.1.2
+      - tensorboard==2.19.0
+      - tensorboard-data-server==0.7.2
+      - tensorflow==2.19.0
+      - tensorflow-io-gcs-filesystem==0.37.1
+      # - tensorflow-metal        # optional: Apple GPU acceleration for TF
+      - termcolor==3.0.1
+      - tokenizers==0.23.2
+      - torch==2.14.0           # macOS wheels include MPS (Apple GPU) support
+      - tqdm==4.67.1
+      - transformers==5.17.0
+      - truststore==0.10.4
+      - typer==0.27.2
+      - typing-extensions==4.16.0
+      - typing-inspection==0.4.4
+      - websockets==15.0.1
+      - werkzeug==3.1.3
+      - yfinance==0.2.61

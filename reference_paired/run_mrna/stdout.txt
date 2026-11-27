@@ -1,0 +1,19 @@
+
+Reading market file...
+Market price history read; 1090 cases from 20181207 to 20230406
+Reading market file...
+Market price history read; 2579 cases from 20130109 to 20230406
+Final dataset has 1090 dates ranging from 20181207 through 20230406
+
+VarNum      Variable  N cases    First date   Last date          Mean       Minimum       Maximum    IQ Range     Rng/IQR  Rel Entropy
+   1         CORR_63    1028      20190311     20230406        19.415       -38.366        48.049     33.721       2.563     0.906
+   2        DCORR_63     965      20190610     20230406        -2.965       -75.888        78.406     57.023       2.706     0.986
+   3          DEV_20    1071      20190107     20230406         1.773       -48.698        48.280     41.734       2.324     0.984
+   4       SDEV_20_3    1071      20190107     20230406         1.752       -42.808        42.386     36.314       2.346     0.985
+   5         PUR_126     935      20190723     20230406         3.208       -49.225        49.455     40.023       2.466     0.967
+   6    TRND_DIFF_20     838      20191209     20230406         0.682       -45.087        66.751     20.964       5.335     0.732
+   7    CMMA_DIFF_20     838      20191209     20230406         0.316       -64.714        81.719     24.221       6.046     0.661
+Finished processing variable script file.  Writing output file...
+Success
+
+Press any key...

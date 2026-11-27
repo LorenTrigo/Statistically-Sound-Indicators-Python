@@ -1,0 +1,23 @@
+
+
+******************************************************************
+*                                                                *
+* Computing stationarity test for break in means                 *
+*     1 predictor candidates                                     *
+*     5 Minimum recent history cases                             *
+*    50 Maximum recent history cases                             *
+*    10 Multiple comparisons                                     *
+*   100 replications of complete Monte-Carlo Permutation Test    *
+*                                                                *
+******************************************************************
+
+
+------------------------------> Mean break test <------------------------------
+
+Z(U) refers to the maximum break across the user's specified range.
+Nrecent is the number of most recent cases this side of the break.
+Solo pval takes into account all tries across the specified range.
+
+       Variable        Z(U)      Nrecent      Solo pval
+
+              X       1.4413        19         0.9100

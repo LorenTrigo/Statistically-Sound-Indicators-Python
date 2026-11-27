@@ -1,0 +1,55 @@
+ROC memory log C:\Users\Vincenzo\Downloads\TimothyMasters\reference_roc\run_edge\MEM.LOG  11/26/26  14:42:02
+Alloc=955909984:480  8192 bytes  1 allocs  total memory=0 MB
+Alloc=955918224:480  8192 bytes  2 allocs  total memory=0 MB
+Alloc=955926464:480  16384 bytes  3 allocs  total memory=0 MB
+Alloc=955942896:480  16384 bytes  4 allocs  total memory=0 MB
+Alloc=955959328:480  16384 bytes  5 allocs  total memory=0 MB
+Alloc=955975760:480  16384 bytes  6 allocs  total memory=0 MB
+Alloc=955992192:480  16384 bytes  7 allocs  total memory=0 MB
+Alloc=956008624:480  16384 bytes  8 allocs  total memory=0 MB
+Alloc=956025056:480  16384 bytes  9 allocs  total memory=0 MB
+Alloc=956041488:480  16384 bytes  10 allocs  total memory=0 MB
+Alloc=956057920:480  16384 bytes  11 allocs  total memory=0 MB
+Alloc=956074352:480  16384 bytes  12 allocs  total memory=0 MB
+Realloc=955909984:480 (956090784:480)  16384 bytes  total=0 MB
+Realloc=955926464:480 (956107216:480)  32768 bytes  total=0 MB
+Realloc=955942896:480 (956140032:480)  32768 bytes  total=0 MB
+Realloc=955959328:480 (955926464:480)  32768 bytes  total=0 MB
+Realloc=955975760:480 (956172848:480)  32768 bytes  total=0 MB
+Realloc=956090784:480 (955959280:480)  24576 bytes  total=0 MB
+Realloc=956107216:480 (956205664:480)  49152 bytes  total=0 MB
+Realloc=956140032:480 (956090784:480)  49152 bytes  total=0 MB
+Realloc=955926464:480 (956254864:480)  49152 bytes  total=0 MB
+Realloc=956172848:480 (956304064:480)  49152 bytes  total=0 MB
+Realloc=955959280:480 (955959280:480)  32768 bytes  total=0 MB
+Realloc=956205664:480 (956139984:480)  65536 bytes  total=0 MB
+Realloc=956090784:480 (956353264:480)  65536 bytes  total=0 MB
+Realloc=956254864:480 (956418848:480)  65536 bytes  total=0 MB
+Realloc=956304064:480 (956205568:480)  65536 bytes  total=0 MB
+Realloc=955918224:480 (955918224:480)  16384 bytes  total=0 MB
+Realloc=955992192:480 (956090784:480)  32768 bytes  total=0 MB
+Realloc=956008624:480 (956271152:480)  32768 bytes  total=0 MB
+Realloc=956025056:480 (955992096:480)  32768 bytes  total=0 MB
+Realloc=956041488:480 (956303968:480)  32768 bytes  total=0 MB
+Realloc=956057920:480 (956024912:480)  32768 bytes  total=0 MB
+Realloc=956074352:480 (956484432:480)  32768 bytes  total=0 MB
+Realloc=955918224:480 (955918224:480)  24576 bytes  total=0 MB
+Realloc=956090784:480 (956090784:480)  49152 bytes  total=0 MB
+Realloc=956271152:480 (956517248:480)  49152 bytes  total=0 MB
+Realloc=955992096:480 (956566448:480)  49152 bytes  total=0 MB
+Realloc=956303968:480 (956303968:480)  49152 bytes  total=0 MB
+Realloc=956024912:480 (956024912:480)  49152 bytes  total=0 MB
+Realloc=956484432:480 (956615648:480)  49152 bytes  total=0 MB
+Free=955959280:480  11 allocs  total memory=0 MB
+Free=955918224:480  10 allocs  total memory=0 MB
+Free=956139984:480  9 allocs  total memory=0 MB
+Free=956353264:480  8 allocs  total memory=0 MB
+Free=956418848:480  7 allocs  total memory=0 MB
+Free=956205568:480  6 allocs  total memory=0 MB
+Free=956090784:480  5 allocs  total memory=0 MB
+Free=956517248:480  4 allocs  total memory=0 MB
+Free=956566448:480  3 allocs  total memory=0 MB
+Free=956303968:480  2 allocs  total memory=0 MB
+Free=956024912:480  1 allocs  total memory=0 MB
+Free=956615648:480  0 allocs  total memory=0 MB
+Max memory use=0 MB  Dangling allocs=0
